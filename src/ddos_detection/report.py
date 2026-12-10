@@ -29,7 +29,9 @@ def headline_table(summary: pd.DataFrame) -> str:
             "Attack flows caught": _pct(flagged / attacks),
             "Worst attack type": (f"{g.loc[g['worst_family_recall'].idxmin(), 'worst_family']} "
                                   f"{_pct(g['worst_family_recall'].min())}"),
-            "Benign flagged": f"{int(g['benign_flagged'].sum())} of {int(g['benign_test'].sum()):,}",
+            "Benign flagged": (f"{int(g['benign_flagged'].sum())} of {int(g['benign_test'].sum()):,}" if len(g) == 1
+                               else f"{int(g['benign_flagged'].min())}-{int(g['benign_flagged'].max())} of "
+                                    f"{int(g['benign_test'].iloc[0]):,} per fold"),
             "ROC-AUC": f"{g['roc_auc'].mean():.4f}",
         })
     return pd.DataFrame(rows).to_markdown(index=False)

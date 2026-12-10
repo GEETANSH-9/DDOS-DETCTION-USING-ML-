@@ -21,7 +21,7 @@ IDENTIFIERS = (
 # TCP window sizes chosen by the lab machines' operating systems; -1 for every non-TCP flow.
 HOST_STACK = ("Init_Win_bytes_forward", "Init_Win_bytes_backward")
 # Header-length columns as written by CICFlowMeter-V3. A UDP header is always 8 bytes, yet in 92.6% of
-# sampled day-1 UDP flows these columns are not 8 bytes per packet, and in 8,661 flows they hold the
+# sampled day-1 UDP flows these columns are not 8 bytes per packet, and in 8,650 flows they hold the
 # address 192.168.50.1 read as a signed 32-bit integer (-1062718975). "Fwd Header Length.1" is a copy.
 CORRUPT_IN_CICFLOWMETER_V3 = ("Fwd Header Length", "Bwd Header Length", "Fwd Header Length.1",
                               "min_seg_size_forward")
