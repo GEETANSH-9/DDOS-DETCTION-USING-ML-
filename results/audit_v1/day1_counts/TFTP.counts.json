@@ -1,0 +1,13 @@
+{
+  "file": "TFTP.csv",
+  "segments": 10,
+  "flows_per_label": {
+    "TFTP": 20082580,
+    "BENIGN": 25247
+  },
+  "flows_passing_pipeline_filters": {
+    "TFTP": 10611686,
+    "BENIGN": 7707
+  },
+  "malformed_lines_skipped": 0
+}

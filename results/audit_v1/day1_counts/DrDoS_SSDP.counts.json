@@ -1,0 +1,13 @@
+{
+  "file": "DrDoS_SSDP.csv",
+  "segments": 1,
+  "flows_per_label": {
+    "DrDoS_SSDP": 2610611,
+    "BENIGN": 763
+  },
+  "flows_passing_pipeline_filters": {
+    "DrDoS_SSDP": 1285295,
+    "BENIGN": 333
+  },
+  "malformed_lines_skipped": 0
+}

@@ -1,0 +1,33 @@
+,,benign_lab,benign_real
+Min Packet Length,count,1965.0,750.0
+Min Packet Length,mean,3.912468193384224,57.52
+Min Packet Length,std,32.15245747457589,16.24385269367395
+Min Packet Length,min,0.0,54.0
+Min Packet Length,5%,0.0,54.0
+Min Packet Length,50%,0.0,54.0
+Min Packet Length,95%,0.0,72.0
+Min Packet Length,max,300.0,356.0
+Fwd Packet Length Min,count,1965.0,750.0
+Fwd Packet Length Min,mean,5.487022900763359,68.36266666666667
+Fwd Packet Length Min,std,54.52678726153923,110.25751720263102
+Fwd Packet Length Min,min,0.0,54.0
+Fwd Packet Length Min,5%,0.0,54.0
+Fwd Packet Length Min,50%,0.0,54.0
+Fwd Packet Length Min,95%,1.0,84.0
+Fwd Packet Length Min,max,1383.0,1242.0
+Bwd Header Length,count,1965.0,750.0
+Bwd Header Length,mean,254.1150127226463,29.26020835047783
+Bwd Header Length,std,1129.4722867973073,7.724616915328215
+Bwd Header Length,min,0.0,8.0
+Bwd Header Length,5%,0.0,8.0
+Bwd Header Length,50%,64.0,32.285714285714285
+Bwd Header Length,95%,888.0,33.0
+Bwd Header Length,max,37144.0,40.0
+Init_Win_bytes_forward,count,1965.0,750.0
+Init_Win_bytes_forward,mean,12072.481933842239,57758.18
+Init_Win_bytes_forward,std,19040.356207151646,21207.891666693202
+Init_Win_bytes_forward,min,-1.0,0.0
+Init_Win_bytes_forward,5%,-1.0,0.0
+Init_Win_bytes_forward,50%,8192.0,65535.0
+Init_Win_bytes_forward,95%,64240.0,65535.0
+Init_Win_bytes_forward,max,65535.0,65535.0

@@ -1,0 +1,13 @@
+{
+  "file": "DrDoS_LDAP.csv",
+  "segments": 1,
+  "flows_per_label": {
+    "DrDoS_LDAP": 2179930,
+    "BENIGN": 1612
+  },
+  "flows_passing_pipeline_filters": {
+    "DrDoS_LDAP": 3702,
+    "BENIGN": 506
+  },
+  "malformed_lines_skipped": 0
+}

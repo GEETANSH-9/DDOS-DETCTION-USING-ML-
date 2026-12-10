@@ -1,0 +1,93 @@
+{
+  "test_file": "UDPLag.csv",
+  "train_rows": 4680,
+  "test_rows": 87247,
+  "all_23_features": [
+    {
+      "label": "BENIGN",
+      "protocol": 0,
+      "flows": 36,
+      "share_flagged_as_attack": 0.0
+    },
+    {
+      "label": "BENIGN",
+      "protocol": 6,
+      "flows": 996,
+      "share_flagged_as_attack": 0.0
+    },
+    {
+      "label": "BENIGN",
+      "protocol": 17,
+      "flows": 15,
+      "share_flagged_as_attack": 0.0
+    },
+    {
+      "label": "UDP-lag",
+      "protocol": 0,
+      "flows": 13,
+      "share_flagged_as_attack": 0.0
+    },
+    {
+      "label": "UDP-lag",
+      "protocol": 6,
+      "flows": 64820,
+      "share_flagged_as_attack": 0.0
+    },
+    {
+      "label": "UDP-lag",
+      "protocol": 17,
+      "flows": 21221,
+      "share_flagged_as_attack": 1.0
+    },
+    {
+      "label": "WebDDoS",
+      "protocol": 6,
+      "flows": 146,
+      "share_flagged_as_attack": 0.0
+    }
+  ],
+  "without_identifiers": [
+    {
+      "label": "BENIGN",
+      "protocol": 0,
+      "flows": 36,
+      "share_flagged_as_attack": 0.0
+    },
+    {
+      "label": "BENIGN",
+      "protocol": 6,
+      "flows": 996,
+      "share_flagged_as_attack": 0.0
+    },
+    {
+      "label": "BENIGN",
+      "protocol": 17,
+      "flows": 15,
+      "share_flagged_as_attack": 0.0
+    },
+    {
+      "label": "UDP-lag",
+      "protocol": 0,
+      "flows": 13,
+      "share_flagged_as_attack": 0.0
+    },
+    {
+      "label": "UDP-lag",
+      "protocol": 6,
+      "flows": 64820,
+      "share_flagged_as_attack": 0.0
+    },
+    {
+      "label": "UDP-lag",
+      "protocol": 17,
+      "flows": 21221,
+      "share_flagged_as_attack": 1.0
+    },
+    {
+      "label": "WebDDoS",
+      "protocol": 6,
+      "flows": 146,
+      "share_flagged_as_attack": 0.0
+    }
+  ]
+}

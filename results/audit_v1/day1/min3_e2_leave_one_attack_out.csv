@@ -1,0 +1,17 @@
+held_out_attack,features,test_flows,recall,false_alarm_rate
+DrDoS_DNS,all_23_features,57,1.0,0.0
+DrDoS_DNS,without_identifiers,57,0.9825,0.0
+DrDoS_NTP,all_23_features,18980,0.9996,0.0
+DrDoS_NTP,without_identifiers,18980,0.9925,0.0
+DrDoS_SSDP,all_23_features,9893,1.0,0.0
+DrDoS_SSDP,without_identifiers,9893,0.9994,0.0
+DrDoS_UDP,all_23_features,9999,0.9998,0.0
+DrDoS_UDP,without_identifiers,9999,0.9996,0.0
+Syn,all_23_features,1944,1.0,0.0
+Syn,without_identifiers,1944,0.9933,0.0
+TFTP,all_23_features,10540,1.0,0.0
+TFTP,without_identifiers,10540,0.9996,0.0
+UDP-lag,all_23_features,4652,0.9983,0.0
+UDP-lag,without_identifiers,4652,0.992,0.0
+WebDDoS,all_23_features,146,0.089,0.0
+WebDDoS,without_identifiers,146,0.1644,0.0

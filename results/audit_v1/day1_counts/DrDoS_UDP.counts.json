@@ -1,0 +1,13 @@
+{
+  "file": "DrDoS_UDP.csv",
+  "segments": 2,
+  "flows_per_label": {
+    "DrDoS_UDP": 3134645,
+    "BENIGN": 2157
+  },
+  "flows_passing_pipeline_filters": {
+    "DrDoS_UDP": 1579072,
+    "BENIGN": 851
+  },
+  "malformed_lines_skipped": 0
+}

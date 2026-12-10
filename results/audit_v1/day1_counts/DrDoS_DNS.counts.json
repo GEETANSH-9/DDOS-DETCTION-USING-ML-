@@ -1,0 +1,13 @@
+{
+  "file": "DrDoS_DNS.csv",
+  "segments": 2,
+  "flows_per_label": {
+    "DrDoS_DNS": 5071011,
+    "BENIGN": 3402
+  },
+  "flows_passing_pipeline_filters": {
+    "DrDoS_DNS": 15704,
+    "BENIGN": 1141
+  },
+  "malformed_lines_skipped": 0
+}

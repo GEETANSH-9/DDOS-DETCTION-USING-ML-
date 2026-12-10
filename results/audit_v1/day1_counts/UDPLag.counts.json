@@ -1,0 +1,15 @@
+{
+  "file": "UDPLag.csv",
+  "segments": 1,
+  "flows_per_label": {
+    "UDP-lag": 366461,
+    "BENIGN": 3705,
+    "WebDDoS": 439
+  },
+  "flows_passing_pipeline_filters": {
+    "UDP-lag": 86054,
+    "BENIGN": 1047,
+    "WebDDoS": 146
+  },
+  "malformed_lines_skipped": 0
+}

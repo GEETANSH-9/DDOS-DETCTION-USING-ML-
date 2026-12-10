@@ -1,0 +1,14 @@
+label,seen_in_training,flows,share_flagged_p>0.5,share_flagged_p>0.8,tcp_share
+BENIGN,False,14628,0.0001,0.0,0.9078
+DrDoS_DNS,True,57,1.0,0.8246,0.0
+DrDoS_LDAP,True,36,0.9722,0.9722,0.0278
+DrDoS_MSSQL,False,17,1.0,1.0,0.0
+DrDoS_NTP,False,18980,0.9988,0.8321,0.0007
+DrDoS_NetBIOS,True,23,0.8696,0.8696,0.0
+DrDoS_SNMP,False,20,0.85,0.85,0.1
+DrDoS_SSDP,False,9893,1.0,0.9997,0.0
+DrDoS_UDP,True,9999,0.9998,0.9995,0.0001
+Syn,False,1944,0.0,0.0,1.0
+TFTP,False,10540,0.9985,0.9955,0.0013
+UDP-lag,False,4652,0.2386,0.2386,0.7612
+WebDDoS,False,146,0.0,0.0,1.0

@@ -1,0 +1,13 @@
+Label,share_with_fewer_than_3_fwd_packets
+DrDoS_DNS,0.9971
+DrDoS_LDAP,0.9982
+DrDoS_MSSQL,0.9991
+DrDoS_NTP,0.051
+DrDoS_NetBIOS,0.9989
+DrDoS_SNMP,0.999
+DrDoS_SSDP,0.5053
+DrDoS_UDP,0.5
+Syn,0.9028
+TFTP,0.473
+UDP-lag,0.7674
+WebDDoS,0.6674
