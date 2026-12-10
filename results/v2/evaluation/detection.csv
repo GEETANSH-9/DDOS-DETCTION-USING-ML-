@@ -1,0 +1,897 @@
+run,split,feature_set,model,group,flows,flagged,share_flagged,ci_low,ci_high
+random_split,random_split,behavioural,hgb,BENIGN,11373,4,0.00035171,0.000136781,0.000904057
+random_split,random_split,behavioural,hgb,DNS,4000,3949,0.98725,0.983276,0.990289
+random_split,random_split,behavioural,hgb,LDAP,4000,4000,1,0.999041,1
+random_split,random_split,behavioural,hgb,MSSQL,4000,4000,1,0.999041,1
+random_split,random_split,behavioural,hgb,NTP,4000,3975,0.99375,0.99079,0.995763
+random_split,random_split,behavioural,hgb,NetBIOS,4000,3997,0.99925,0.997797,0.999745
+random_split,random_split,behavioural,hgb,SNMP,4000,4000,1,0.999041,1
+random_split,random_split,behavioural,hgb,SSDP,4000,3999,0.99975,0.998585,0.999956
+random_split,random_split,behavioural,hgb,SYN,4000,1580,0.395,0.379958,0.410243
+random_split,random_split,behavioural,hgb,TFTP,4000,3975,0.99375,0.99079,0.995763
+random_split,random_split,behavioural,hgb,UDP,4000,4000,1,0.999041,1
+random_split,random_split,behavioural,hgb,UDP-lag,4000,2209,0.55225,0.536797,0.567603
+random_split,random_split,behavioural,hgb,WebDDoS,88,43,0.488636,0.386879,0.591345
+random_split,random_split,behavioural,hgb,BENIGN/TCP,6739,3,0.00044517,0.000151409,0.00130813
+random_split,random_split,behavioural,hgb,BENIGN/UDP,4325,1,0.000231214,4.08161e-05,0.00130861
+random_split,random_split,behavioural,hgb,BENIGN/other,309,0,0,8.67362e-19,0.0122793
+random_split,random_split,behavioural,rf_v1,BENIGN,11373,2,0.000175855,4.82271e-05,0.00064102
+random_split,random_split,behavioural,rf_v1,DNS,4000,3913,0.97825,0.97325,0.982333
+random_split,random_split,behavioural,rf_v1,LDAP,4000,3992,0.998,0.996058,0.998986
+random_split,random_split,behavioural,rf_v1,MSSQL,4000,3994,0.9985,0.996731,0.999312
+random_split,random_split,behavioural,rf_v1,NTP,4000,3951,0.98775,0.983843,0.990721
+random_split,random_split,behavioural,rf_v1,NetBIOS,4000,3986,0.9965,0.994133,0.997914
+random_split,random_split,behavioural,rf_v1,SNMP,4000,3998,0.9995,0.998179,0.999863
+random_split,random_split,behavioural,rf_v1,SSDP,4000,3997,0.99925,0.997797,0.999745
+random_split,random_split,behavioural,rf_v1,SYN,4000,1461,0.36525,0.350464,0.380294
+random_split,random_split,behavioural,rf_v1,TFTP,4000,3972,0.993,0.989902,0.995152
+random_split,random_split,behavioural,rf_v1,UDP,4000,3998,0.9995,0.998179,0.999863
+random_split,random_split,behavioural,rf_v1,UDP-lag,4000,2062,0.5155,0.500005,0.530965
+random_split,random_split,behavioural,rf_v1,WebDDoS,88,0,0,0,0.0418271
+random_split,random_split,behavioural,rf_v1,BENIGN/TCP,6739,2,0.00029678,8.13915e-05,0.00108154
+random_split,random_split,behavioural,rf_v1,BENIGN/UDP,4325,0,0,0,0.00088741
+random_split,random_split,behavioural,rf_v1,BENIGN/other,309,0,0,8.67362e-19,0.0122793
+random_split,random_split,behavioural,logreg,BENIGN,11373,4,0.00035171,0.000136781,0.000904057
+random_split,random_split,behavioural,logreg,DNS,4000,3915,0.97875,0.9738,0.982781
+random_split,random_split,behavioural,logreg,LDAP,4000,4000,1,0.999041,1
+random_split,random_split,behavioural,logreg,MSSQL,4000,4000,1,0.999041,1
+random_split,random_split,behavioural,logreg,NTP,4000,3833,0.95825,0.951599,0.964021
+random_split,random_split,behavioural,logreg,NetBIOS,4000,3481,0.87025,0.85948,0.880309
+random_split,random_split,behavioural,logreg,SNMP,4000,3974,0.9935,0.990493,0.99556
+random_split,random_split,behavioural,logreg,SSDP,4000,3998,0.9995,0.998179,0.999863
+random_split,random_split,behavioural,logreg,SYN,4000,940,0.235,0.222118,0.24839
+random_split,random_split,behavioural,logreg,TFTP,4000,3957,0.98925,0.985552,0.992009
+random_split,random_split,behavioural,logreg,UDP,4000,3997,0.99925,0.997797,0.999745
+random_split,random_split,behavioural,logreg,UDP-lag,4000,1645,0.41125,0.396093,0.426577
+random_split,random_split,behavioural,logreg,WebDDoS,88,0,0,0,0.0418271
+random_split,random_split,behavioural,logreg,BENIGN/TCP,6739,3,0.00044517,0.000151409,0.00130813
+random_split,random_split,behavioural,logreg,BENIGN/UDP,4325,1,0.000231214,4.08161e-05,0.00130861
+random_split,random_split,behavioural,logreg,BENIGN/other,309,0,0,8.67362e-19,0.0122793
+random_split,random_split,behavioural,threshold:Flow Packets/s,BENIGN,11373,0,0,0,0.000337656
+random_split,random_split,behavioural,threshold:Flow Packets/s,DNS,4000,0,0,5.42101e-20,0.000959443
+random_split,random_split,behavioural,threshold:Flow Packets/s,LDAP,4000,0,0,5.42101e-20,0.000959443
+random_split,random_split,behavioural,threshold:Flow Packets/s,MSSQL,4000,0,0,5.42101e-20,0.000959443
+random_split,random_split,behavioural,threshold:Flow Packets/s,NTP,4000,0,0,5.42101e-20,0.000959443
+random_split,random_split,behavioural,threshold:Flow Packets/s,NetBIOS,4000,0,0,5.42101e-20,0.000959443
+random_split,random_split,behavioural,threshold:Flow Packets/s,SNMP,4000,0,0,5.42101e-20,0.000959443
+random_split,random_split,behavioural,threshold:Flow Packets/s,SSDP,4000,0,0,5.42101e-20,0.000959443
+random_split,random_split,behavioural,threshold:Flow Packets/s,SYN,4000,0,0,5.42101e-20,0.000959443
+random_split,random_split,behavioural,threshold:Flow Packets/s,TFTP,4000,0,0,5.42101e-20,0.000959443
+random_split,random_split,behavioural,threshold:Flow Packets/s,UDP,4000,0,0,5.42101e-20,0.000959443
+random_split,random_split,behavioural,threshold:Flow Packets/s,UDP-lag,4000,0,0,5.42101e-20,0.000959443
+random_split,random_split,behavioural,threshold:Flow Packets/s,WebDDoS,88,0,0,0,0.0418271
+random_split,random_split,behavioural,threshold:Flow Packets/s,BENIGN/TCP,6739,0,0,0,0.000569709
+random_split,random_split,behavioural,threshold:Flow Packets/s,BENIGN/UDP,4325,0,0,0,0.00088741
+random_split,random_split,behavioural,threshold:Flow Packets/s,BENIGN/other,309,0,0,8.67362e-19,0.0122793
+random_split,random_split,behavioural,threshold:Min Packet Length,BENIGN,11373,0,0,0,0.000337656
+random_split,random_split,behavioural,threshold:Min Packet Length,DNS,4000,3873,0.96825,0.962351,0.97325
+random_split,random_split,behavioural,threshold:Min Packet Length,LDAP,4000,4000,1,0.999041,1
+random_split,random_split,behavioural,threshold:Min Packet Length,MSSQL,4000,4000,1,0.999041,1
+random_split,random_split,behavioural,threshold:Min Packet Length,NTP,4000,2714,0.6785,0.663861,0.692797
+random_split,random_split,behavioural,threshold:Min Packet Length,NetBIOS,4000,59,0.01475,0.0114526,0.0189785
+random_split,random_split,behavioural,threshold:Min Packet Length,SNMP,4000,3828,0.957,0.950263,0.96286
+random_split,random_split,behavioural,threshold:Min Packet Length,SSDP,4000,3962,0.9905,0.986988,0.993071
+random_split,random_split,behavioural,threshold:Min Packet Length,SYN,4000,0,0,5.42101e-20,0.000959443
+random_split,random_split,behavioural,threshold:Min Packet Length,TFTP,4000,3960,0.99,0.986412,0.992647
+random_split,random_split,behavioural,threshold:Min Packet Length,UDP,4000,3981,0.99525,0.992593,0.996957
+random_split,random_split,behavioural,threshold:Min Packet Length,UDP-lag,4000,548,0.137,0.126692,0.148005
+random_split,random_split,behavioural,threshold:Min Packet Length,WebDDoS,88,0,0,0,0.0418271
+random_split,random_split,behavioural,threshold:Min Packet Length,BENIGN/TCP,6739,0,0,0,0.000569709
+random_split,random_split,behavioural,threshold:Min Packet Length,BENIGN/UDP,4325,0,0,0,0.00088741
+random_split,random_split,behavioural,threshold:Min Packet Length,BENIGN/other,309,0,0,8.67362e-19,0.0122793
+random_split,random_split,v1_23,hgb,BENIGN,11373,11,0.000967203,0.000540172,0.00173124
+random_split,random_split,v1_23,hgb,DNS,4000,4000,1,0.999041,1
+random_split,random_split,v1_23,hgb,LDAP,4000,4000,1,0.999041,1
+random_split,random_split,v1_23,hgb,MSSQL,4000,4000,1,0.999041,1
+random_split,random_split,v1_23,hgb,NTP,4000,4000,1,0.999041,1
+random_split,random_split,v1_23,hgb,NetBIOS,4000,4000,1,0.999041,1
+random_split,random_split,v1_23,hgb,SNMP,4000,4000,1,0.999041,1
+random_split,random_split,v1_23,hgb,SSDP,4000,4000,1,0.999041,1
+random_split,random_split,v1_23,hgb,SYN,4000,4000,1,0.999041,1
+random_split,random_split,v1_23,hgb,TFTP,4000,4000,1,0.999041,1
+random_split,random_split,v1_23,hgb,UDP,4000,4000,1,0.999041,1
+random_split,random_split,v1_23,hgb,UDP-lag,4000,4000,1,0.999041,1
+random_split,random_split,v1_23,hgb,WebDDoS,88,88,1,0.958173,1
+random_split,random_split,v1_23,hgb,BENIGN/TCP,6739,2,0.00029678,8.13915e-05,0.00108154
+random_split,random_split,v1_23,hgb,BENIGN/UDP,4325,5,0.00115607,0.000493902,0.0027036
+random_split,random_split,v1_23,hgb,BENIGN/other,309,4,0.012945,0.00504526,0.0328061
+random_split,random_split,v1_23,rf_v1,BENIGN,11373,15,0.00131891,0.00079947,0.00217512
+random_split,random_split,v1_23,rf_v1,DNS,4000,4000,1,0.999041,1
+random_split,random_split,v1_23,rf_v1,LDAP,4000,4000,1,0.999041,1
+random_split,random_split,v1_23,rf_v1,MSSQL,4000,4000,1,0.999041,1
+random_split,random_split,v1_23,rf_v1,NTP,4000,4000,1,0.999041,1
+random_split,random_split,v1_23,rf_v1,NetBIOS,4000,4000,1,0.999041,1
+random_split,random_split,v1_23,rf_v1,SNMP,4000,4000,1,0.999041,1
+random_split,random_split,v1_23,rf_v1,SSDP,4000,4000,1,0.999041,1
+random_split,random_split,v1_23,rf_v1,SYN,4000,4000,1,0.999041,1
+random_split,random_split,v1_23,rf_v1,TFTP,4000,4000,1,0.999041,1
+random_split,random_split,v1_23,rf_v1,UDP,4000,4000,1,0.999041,1
+random_split,random_split,v1_23,rf_v1,UDP-lag,4000,4000,1,0.999041,1
+random_split,random_split,v1_23,rf_v1,WebDDoS,88,88,1,0.958173,1
+random_split,random_split,v1_23,rf_v1,BENIGN/TCP,6739,11,0.00163229,0.000911712,0.00292072
+random_split,random_split,v1_23,rf_v1,BENIGN/UDP,4325,4,0.000924855,0.000359715,0.00237576
+random_split,random_split,v1_23,rf_v1,BENIGN/other,309,0,0,8.67362e-19,0.0122793
+random_split,random_split,v1_23,logreg,BENIGN,11373,11,0.000967203,0.000540172,0.00173124
+random_split,random_split,v1_23,logreg,DNS,4000,3998,0.9995,0.998179,0.999863
+random_split,random_split,v1_23,logreg,LDAP,4000,3999,0.99975,0.998585,0.999956
+random_split,random_split,v1_23,logreg,MSSQL,4000,4000,1,0.999041,1
+random_split,random_split,v1_23,logreg,NTP,4000,3991,0.99775,0.995729,0.998816
+random_split,random_split,v1_23,logreg,NetBIOS,4000,3998,0.9995,0.998179,0.999863
+random_split,random_split,v1_23,logreg,SNMP,4000,4000,1,0.999041,1
+random_split,random_split,v1_23,logreg,SSDP,4000,3999,0.99975,0.998585,0.999956
+random_split,random_split,v1_23,logreg,SYN,4000,3990,0.9975,0.995404,0.998641
+random_split,random_split,v1_23,logreg,TFTP,4000,3998,0.9995,0.998179,0.999863
+random_split,random_split,v1_23,logreg,UDP,4000,3998,0.9995,0.998179,0.999863
+random_split,random_split,v1_23,logreg,UDP-lag,4000,3985,0.99625,0.993822,0.997726
+random_split,random_split,v1_23,logreg,WebDDoS,88,7,0.0795455,0.0390649,0.155199
+random_split,random_split,v1_23,logreg,BENIGN/TCP,6739,3,0.00044517,0.000151409,0.00130813
+random_split,random_split,v1_23,logreg,BENIGN/UDP,4325,8,0.00184971,0.000937582,0.00364597
+random_split,random_split,v1_23,logreg,BENIGN/other,309,0,0,8.67362e-19,0.0122793
+random_split,random_split,v1_23,threshold:Min Packet Length,BENIGN,11373,0,0,0,0.000337656
+random_split,random_split,v1_23,threshold:Min Packet Length,DNS,4000,3873,0.96825,0.962351,0.97325
+random_split,random_split,v1_23,threshold:Min Packet Length,LDAP,4000,4000,1,0.999041,1
+random_split,random_split,v1_23,threshold:Min Packet Length,MSSQL,4000,4000,1,0.999041,1
+random_split,random_split,v1_23,threshold:Min Packet Length,NTP,4000,2714,0.6785,0.663861,0.692797
+random_split,random_split,v1_23,threshold:Min Packet Length,NetBIOS,4000,59,0.01475,0.0114526,0.0189785
+random_split,random_split,v1_23,threshold:Min Packet Length,SNMP,4000,3828,0.957,0.950263,0.96286
+random_split,random_split,v1_23,threshold:Min Packet Length,SSDP,4000,3962,0.9905,0.986988,0.993071
+random_split,random_split,v1_23,threshold:Min Packet Length,SYN,4000,0,0,5.42101e-20,0.000959443
+random_split,random_split,v1_23,threshold:Min Packet Length,TFTP,4000,3960,0.99,0.986412,0.992647
+random_split,random_split,v1_23,threshold:Min Packet Length,UDP,4000,3981,0.99525,0.992593,0.996957
+random_split,random_split,v1_23,threshold:Min Packet Length,UDP-lag,4000,548,0.137,0.126692,0.148005
+random_split,random_split,v1_23,threshold:Min Packet Length,WebDDoS,88,0,0,0,0.0418271
+random_split,random_split,v1_23,threshold:Min Packet Length,BENIGN/TCP,6739,0,0,0,0.000569709
+random_split,random_split,v1_23,threshold:Min Packet Length,BENIGN/UDP,4325,0,0,0,0.00088741
+random_split,random_split,v1_23,threshold:Min Packet Length,BENIGN/other,309,0,0,8.67362e-19,0.0122793
+leave_one_attack_out,DNS,behavioural,hgb,BENIGN,17059,1,5.86201e-05,1.0348e-05,0.000332002
+leave_one_attack_out,DNS,behavioural,hgb,DNS,20000,19609,0.98045,0.978437,0.982279
+leave_one_attack_out,DNS,behavioural,hgb,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,DNS,behavioural,hgb,BENIGN/UDP,7184,1,0.000139198,2.45723e-05,0.000788114
+leave_one_attack_out,DNS,behavioural,hgb,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,DNS,behavioural,rf_v1,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,DNS,behavioural,rf_v1,DNS,20000,19455,0.97275,0.970401,0.974917
+leave_one_attack_out,DNS,behavioural,rf_v1,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,DNS,behavioural,rf_v1,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,DNS,behavioural,rf_v1,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,DNS,behavioural,logreg,BENIGN,17059,3,0.00017586,5.98101e-05,0.000516967
+leave_one_attack_out,DNS,behavioural,logreg,DNS,20000,19634,0.9817,0.979748,0.983467
+leave_one_attack_out,DNS,behavioural,logreg,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,DNS,behavioural,logreg,BENIGN/UDP,7184,3,0.000417595,0.00014203,0.00122715
+leave_one_attack_out,DNS,behavioural,logreg,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,DNS,behavioural,threshold:Flow Packets/s,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,DNS,behavioural,threshold:Flow Packets/s,DNS,20000,0,0,0,0.000192036
+leave_one_attack_out,DNS,behavioural,threshold:Flow Packets/s,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,DNS,behavioural,threshold:Flow Packets/s,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,DNS,behavioural,threshold:Flow Packets/s,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,DNS,behavioural,threshold:Min Packet Length,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,DNS,behavioural,threshold:Min Packet Length,DNS,20000,19433,0.97165,0.969258,0.973861
+leave_one_attack_out,DNS,behavioural,threshold:Min Packet Length,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,DNS,behavioural,threshold:Min Packet Length,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,DNS,behavioural,threshold:Min Packet Length,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,DNS,v1_23,hgb,BENIGN,17059,11,0.000644821,0.000360107,0.00115438
+leave_one_attack_out,DNS,v1_23,hgb,DNS,20000,20000,1,0.999808,1
+leave_one_attack_out,DNS,v1_23,hgb,BENIGN/TCP,9621,2,0.000207879,5.70097e-05,0.000757701
+leave_one_attack_out,DNS,v1_23,hgb,BENIGN/UDP,7184,4,0.000556793,0.000216547,0.00143088
+leave_one_attack_out,DNS,v1_23,hgb,BENIGN/other,254,5,0.019685,0.00843687,0.0452452
+leave_one_attack_out,DNS,v1_23,rf_v1,BENIGN,17059,7,0.000410341,0.000198786,0.000846846
+leave_one_attack_out,DNS,v1_23,rf_v1,DNS,20000,20000,1,0.999808,1
+leave_one_attack_out,DNS,v1_23,rf_v1,BENIGN/TCP,9621,6,0.000623636,0.000285848,0.00136004
+leave_one_attack_out,DNS,v1_23,rf_v1,BENIGN/UDP,7184,1,0.000139198,2.45723e-05,0.000788114
+leave_one_attack_out,DNS,v1_23,rf_v1,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,DNS,v1_23,logreg,BENIGN,17059,16,0.000937921,0.00057743,0.00152313
+leave_one_attack_out,DNS,v1_23,logreg,DNS,20000,19993,0.99965,0.999278,0.99983
+leave_one_attack_out,DNS,v1_23,logreg,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,DNS,v1_23,logreg,BENIGN/UDP,7184,16,0.00222717,0.00137141,0.00361499
+leave_one_attack_out,DNS,v1_23,logreg,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,DNS,v1_23,threshold:Min Packet Length,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,DNS,v1_23,threshold:Min Packet Length,DNS,20000,19433,0.97165,0.969258,0.973861
+leave_one_attack_out,DNS,v1_23,threshold:Min Packet Length,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,DNS,v1_23,threshold:Min Packet Length,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,DNS,v1_23,threshold:Min Packet Length,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,LDAP,behavioural,hgb,BENIGN,17059,1,5.86201e-05,1.0348e-05,0.000332002
+leave_one_attack_out,LDAP,behavioural,hgb,LDAP,20000,19997,0.99985,0.999559,0.999949
+leave_one_attack_out,LDAP,behavioural,hgb,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,LDAP,behavioural,hgb,BENIGN/UDP,7184,1,0.000139198,2.45723e-05,0.000788114
+leave_one_attack_out,LDAP,behavioural,hgb,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,LDAP,behavioural,rf_v1,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,LDAP,behavioural,rf_v1,LDAP,20000,19996,0.9998,0.999486,0.999922
+leave_one_attack_out,LDAP,behavioural,rf_v1,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,LDAP,behavioural,rf_v1,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,LDAP,behavioural,rf_v1,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,LDAP,behavioural,logreg,BENIGN,17059,3,0.00017586,5.98101e-05,0.000516967
+leave_one_attack_out,LDAP,behavioural,logreg,LDAP,20000,19997,0.99985,0.999559,0.999949
+leave_one_attack_out,LDAP,behavioural,logreg,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,LDAP,behavioural,logreg,BENIGN/UDP,7184,3,0.000417595,0.00014203,0.00122715
+leave_one_attack_out,LDAP,behavioural,logreg,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,LDAP,behavioural,threshold:Flow Packets/s,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,LDAP,behavioural,threshold:Flow Packets/s,LDAP,20000,0,0,0,0.000192036
+leave_one_attack_out,LDAP,behavioural,threshold:Flow Packets/s,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,LDAP,behavioural,threshold:Flow Packets/s,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,LDAP,behavioural,threshold:Flow Packets/s,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,LDAP,behavioural,threshold:Min Packet Length,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,LDAP,behavioural,threshold:Min Packet Length,LDAP,20000,19997,0.99985,0.999559,0.999949
+leave_one_attack_out,LDAP,behavioural,threshold:Min Packet Length,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,LDAP,behavioural,threshold:Min Packet Length,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,LDAP,behavioural,threshold:Min Packet Length,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,LDAP,v1_23,hgb,BENIGN,17059,11,0.000644821,0.000360107,0.00115438
+leave_one_attack_out,LDAP,v1_23,hgb,LDAP,20000,20000,1,0.999808,1
+leave_one_attack_out,LDAP,v1_23,hgb,BENIGN/TCP,9621,2,0.000207879,5.70097e-05,0.000757701
+leave_one_attack_out,LDAP,v1_23,hgb,BENIGN/UDP,7184,4,0.000556793,0.000216547,0.00143088
+leave_one_attack_out,LDAP,v1_23,hgb,BENIGN/other,254,5,0.019685,0.00843687,0.0452452
+leave_one_attack_out,LDAP,v1_23,rf_v1,BENIGN,17059,414,0.0242687,0.0220644,0.0266872
+leave_one_attack_out,LDAP,v1_23,rf_v1,LDAP,20000,20000,1,0.999808,1
+leave_one_attack_out,LDAP,v1_23,rf_v1,BENIGN/TCP,9621,413,0.0429269,0.0390559,0.0471628
+leave_one_attack_out,LDAP,v1_23,rf_v1,BENIGN/UDP,7184,1,0.000139198,2.45723e-05,0.000788114
+leave_one_attack_out,LDAP,v1_23,rf_v1,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,LDAP,v1_23,logreg,BENIGN,17059,16,0.000937921,0.00057743,0.00152313
+leave_one_attack_out,LDAP,v1_23,logreg,LDAP,20000,19995,0.99975,0.999415,0.999893
+leave_one_attack_out,LDAP,v1_23,logreg,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,LDAP,v1_23,logreg,BENIGN/UDP,7184,16,0.00222717,0.00137141,0.00361499
+leave_one_attack_out,LDAP,v1_23,logreg,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,LDAP,v1_23,threshold:Min Packet Length,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,LDAP,v1_23,threshold:Min Packet Length,LDAP,20000,19997,0.99985,0.999559,0.999949
+leave_one_attack_out,LDAP,v1_23,threshold:Min Packet Length,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,LDAP,v1_23,threshold:Min Packet Length,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,LDAP,v1_23,threshold:Min Packet Length,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,MSSQL,behavioural,hgb,BENIGN,17059,1,5.86201e-05,1.0348e-05,0.000332002
+leave_one_attack_out,MSSQL,behavioural,hgb,MSSQL,20000,20000,1,0.999808,1
+leave_one_attack_out,MSSQL,behavioural,hgb,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,MSSQL,behavioural,hgb,BENIGN/UDP,7184,1,0.000139198,2.45723e-05,0.000788114
+leave_one_attack_out,MSSQL,behavioural,hgb,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,MSSQL,behavioural,rf_v1,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,MSSQL,behavioural,rf_v1,MSSQL,20000,19986,0.9993,0.998825,0.999583
+leave_one_attack_out,MSSQL,behavioural,rf_v1,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,MSSQL,behavioural,rf_v1,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,MSSQL,behavioural,rf_v1,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,MSSQL,behavioural,logreg,BENIGN,17059,3,0.00017586,5.98101e-05,0.000516967
+leave_one_attack_out,MSSQL,behavioural,logreg,MSSQL,20000,19998,0.9999,0.999635,0.999973
+leave_one_attack_out,MSSQL,behavioural,logreg,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,MSSQL,behavioural,logreg,BENIGN/UDP,7184,3,0.000417595,0.00014203,0.00122715
+leave_one_attack_out,MSSQL,behavioural,logreg,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,MSSQL,behavioural,threshold:Flow Packets/s,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,MSSQL,behavioural,threshold:Flow Packets/s,MSSQL,20000,0,0,0,0.000192036
+leave_one_attack_out,MSSQL,behavioural,threshold:Flow Packets/s,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,MSSQL,behavioural,threshold:Flow Packets/s,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,MSSQL,behavioural,threshold:Flow Packets/s,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,MSSQL,behavioural,threshold:Min Packet Length,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,MSSQL,behavioural,threshold:Min Packet Length,MSSQL,20000,20000,1,0.999808,1
+leave_one_attack_out,MSSQL,behavioural,threshold:Min Packet Length,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,MSSQL,behavioural,threshold:Min Packet Length,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,MSSQL,behavioural,threshold:Min Packet Length,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,MSSQL,v1_23,hgb,BENIGN,17059,9,0.000527581,0.000277594,0.00100247
+leave_one_attack_out,MSSQL,v1_23,hgb,MSSQL,20000,20000,1,0.999808,1
+leave_one_attack_out,MSSQL,v1_23,hgb,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,MSSQL,v1_23,hgb,BENIGN/UDP,7184,4,0.000556793,0.000216547,0.00143088
+leave_one_attack_out,MSSQL,v1_23,hgb,BENIGN/other,254,5,0.019685,0.00843687,0.0452452
+leave_one_attack_out,MSSQL,v1_23,rf_v1,BENIGN,17059,405,0.0237411,0.0215615,0.0261352
+leave_one_attack_out,MSSQL,v1_23,rf_v1,MSSQL,20000,20000,1,0.999808,1
+leave_one_attack_out,MSSQL,v1_23,rf_v1,BENIGN/TCP,9621,404,0.0419915,0.0381631,0.0461854
+leave_one_attack_out,MSSQL,v1_23,rf_v1,BENIGN/UDP,7184,1,0.000139198,2.45723e-05,0.000788114
+leave_one_attack_out,MSSQL,v1_23,rf_v1,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,MSSQL,v1_23,logreg,BENIGN,17059,16,0.000937921,0.00057743,0.00152313
+leave_one_attack_out,MSSQL,v1_23,logreg,MSSQL,20000,20000,1,0.999808,1
+leave_one_attack_out,MSSQL,v1_23,logreg,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,MSSQL,v1_23,logreg,BENIGN/UDP,7184,16,0.00222717,0.00137141,0.00361499
+leave_one_attack_out,MSSQL,v1_23,logreg,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,MSSQL,v1_23,threshold:Min Packet Length,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,MSSQL,v1_23,threshold:Min Packet Length,MSSQL,20000,20000,1,0.999808,1
+leave_one_attack_out,MSSQL,v1_23,threshold:Min Packet Length,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,MSSQL,v1_23,threshold:Min Packet Length,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,MSSQL,v1_23,threshold:Min Packet Length,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,NTP,behavioural,hgb,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,NTP,behavioural,hgb,NTP,20000,19446,0.9723,0.969933,0.974485
+leave_one_attack_out,NTP,behavioural,hgb,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,NTP,behavioural,hgb,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,NTP,behavioural,hgb,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,NTP,behavioural,rf_v1,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,NTP,behavioural,rf_v1,NTP,20000,11844,0.5922,0.585372,0.598992
+leave_one_attack_out,NTP,behavioural,rf_v1,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,NTP,behavioural,rf_v1,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,NTP,behavioural,rf_v1,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,NTP,behavioural,logreg,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,NTP,behavioural,logreg,NTP,20000,7633,0.38165,0.374941,0.388405
+leave_one_attack_out,NTP,behavioural,logreg,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,NTP,behavioural,logreg,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,NTP,behavioural,logreg,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,NTP,behavioural,threshold:Flow Packets/s,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,NTP,behavioural,threshold:Flow Packets/s,NTP,20000,6,0.0003,0.0001375,0.000654421
+leave_one_attack_out,NTP,behavioural,threshold:Flow Packets/s,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,NTP,behavioural,threshold:Flow Packets/s,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,NTP,behavioural,threshold:Flow Packets/s,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,NTP,behavioural,threshold:Min Packet Length,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,NTP,behavioural,threshold:Min Packet Length,NTP,20000,13343,0.66715,0.660588,0.673648
+leave_one_attack_out,NTP,behavioural,threshold:Min Packet Length,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,NTP,behavioural,threshold:Min Packet Length,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,NTP,behavioural,threshold:Min Packet Length,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,NTP,v1_23,hgb,BENIGN,17059,16,0.000937921,0.00057743,0.00152313
+leave_one_attack_out,NTP,v1_23,hgb,NTP,20000,19999,0.99995,0.999717,0.999991
+leave_one_attack_out,NTP,v1_23,hgb,BENIGN/TCP,9621,4,0.000415757,0.000161691,0.00106861
+leave_one_attack_out,NTP,v1_23,hgb,BENIGN/UDP,7184,7,0.000974388,0.00047208,0.00201009
+leave_one_attack_out,NTP,v1_23,hgb,BENIGN/other,254,5,0.019685,0.00843687,0.0452452
+leave_one_attack_out,NTP,v1_23,rf_v1,BENIGN,17059,10,0.000586201,0.000318453,0.00107882
+leave_one_attack_out,NTP,v1_23,rf_v1,NTP,20000,19999,0.99995,0.999717,0.999991
+leave_one_attack_out,NTP,v1_23,rf_v1,BENIGN/TCP,9621,9,0.000935454,0.000492236,0.00177704
+leave_one_attack_out,NTP,v1_23,rf_v1,BENIGN/UDP,7184,1,0.000139198,2.45723e-05,0.000788114
+leave_one_attack_out,NTP,v1_23,rf_v1,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,NTP,v1_23,logreg,BENIGN,17059,1,5.86201e-05,1.0348e-05,0.000332002
+leave_one_attack_out,NTP,v1_23,logreg,NTP,20000,19627,0.98135,0.979381,0.983135
+leave_one_attack_out,NTP,v1_23,logreg,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,NTP,v1_23,logreg,BENIGN/UDP,7184,1,0.000139198,2.45723e-05,0.000788114
+leave_one_attack_out,NTP,v1_23,logreg,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,NTP,v1_23,threshold:Min Packet Length,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,NTP,v1_23,threshold:Min Packet Length,NTP,20000,13343,0.66715,0.660588,0.673648
+leave_one_attack_out,NTP,v1_23,threshold:Min Packet Length,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,NTP,v1_23,threshold:Min Packet Length,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,NTP,v1_23,threshold:Min Packet Length,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,NetBIOS,behavioural,hgb,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,NetBIOS,behavioural,hgb,NetBIOS,20000,19935,0.99675,0.99586,0.997449
+leave_one_attack_out,NetBIOS,behavioural,hgb,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,NetBIOS,behavioural,hgb,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,NetBIOS,behavioural,hgb,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,NetBIOS,behavioural,rf_v1,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,NetBIOS,behavioural,rf_v1,NetBIOS,20000,19104,0.9552,0.952245,0.957981
+leave_one_attack_out,NetBIOS,behavioural,rf_v1,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,NetBIOS,behavioural,rf_v1,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,NetBIOS,behavioural,rf_v1,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,NetBIOS,behavioural,logreg,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,NetBIOS,behavioural,logreg,NetBIOS,20000,17329,0.86645,0.861665,0.871094
+leave_one_attack_out,NetBIOS,behavioural,logreg,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,NetBIOS,behavioural,logreg,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,NetBIOS,behavioural,logreg,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,NetBIOS,behavioural,threshold:Flow Packets/s,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,NetBIOS,behavioural,threshold:Flow Packets/s,NetBIOS,20000,0,0,0,0.000192036
+leave_one_attack_out,NetBIOS,behavioural,threshold:Flow Packets/s,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,NetBIOS,behavioural,threshold:Flow Packets/s,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,NetBIOS,behavioural,threshold:Flow Packets/s,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,NetBIOS,behavioural,threshold:Min Packet Length,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,NetBIOS,behavioural,threshold:Min Packet Length,NetBIOS,20000,320,0.016,0.0143517,0.0178342
+leave_one_attack_out,NetBIOS,behavioural,threshold:Min Packet Length,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,NetBIOS,behavioural,threshold:Min Packet Length,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,NetBIOS,behavioural,threshold:Min Packet Length,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,NetBIOS,v1_23,hgb,BENIGN,17059,11,0.000644821,0.000360107,0.00115438
+leave_one_attack_out,NetBIOS,v1_23,hgb,NetBIOS,20000,19999,0.99995,0.999717,0.999991
+leave_one_attack_out,NetBIOS,v1_23,hgb,BENIGN/TCP,9621,2,0.000207879,5.70097e-05,0.000757701
+leave_one_attack_out,NetBIOS,v1_23,hgb,BENIGN/UDP,7184,4,0.000556793,0.000216547,0.00143088
+leave_one_attack_out,NetBIOS,v1_23,hgb,BENIGN/other,254,5,0.019685,0.00843687,0.0452452
+leave_one_attack_out,NetBIOS,v1_23,rf_v1,BENIGN,17059,7,0.000410341,0.000198786,0.000846846
+leave_one_attack_out,NetBIOS,v1_23,rf_v1,NetBIOS,20000,20000,1,0.999808,1
+leave_one_attack_out,NetBIOS,v1_23,rf_v1,BENIGN/TCP,9621,6,0.000623636,0.000285848,0.00136004
+leave_one_attack_out,NetBIOS,v1_23,rf_v1,BENIGN/UDP,7184,1,0.000139198,2.45723e-05,0.000788114
+leave_one_attack_out,NetBIOS,v1_23,rf_v1,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,NetBIOS,v1_23,logreg,BENIGN,17059,16,0.000937921,0.00057743,0.00152313
+leave_one_attack_out,NetBIOS,v1_23,logreg,NetBIOS,20000,19981,0.99905,0.998517,0.999392
+leave_one_attack_out,NetBIOS,v1_23,logreg,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,NetBIOS,v1_23,logreg,BENIGN/UDP,7184,16,0.00222717,0.00137141,0.00361499
+leave_one_attack_out,NetBIOS,v1_23,logreg,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,NetBIOS,v1_23,threshold:Min Packet Length,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,NetBIOS,v1_23,threshold:Min Packet Length,NetBIOS,20000,320,0.016,0.0143517,0.0178342
+leave_one_attack_out,NetBIOS,v1_23,threshold:Min Packet Length,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,NetBIOS,v1_23,threshold:Min Packet Length,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,NetBIOS,v1_23,threshold:Min Packet Length,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,SNMP,behavioural,hgb,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,SNMP,behavioural,hgb,SNMP,20000,19991,0.99955,0.999145,0.999763
+leave_one_attack_out,SNMP,behavioural,hgb,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,SNMP,behavioural,hgb,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,SNMP,behavioural,hgb,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,SNMP,behavioural,rf_v1,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,SNMP,behavioural,rf_v1,SNMP,20000,19988,0.9994,0.998951,0.999657
+leave_one_attack_out,SNMP,behavioural,rf_v1,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,SNMP,behavioural,rf_v1,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,SNMP,behavioural,rf_v1,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,SNMP,behavioural,logreg,BENIGN,17059,4,0.00023448,9.11885e-05,0.000602803
+leave_one_attack_out,SNMP,behavioural,logreg,SNMP,20000,19877,0.99385,0.992668,0.994843
+leave_one_attack_out,SNMP,behavioural,logreg,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,SNMP,behavioural,logreg,BENIGN/UDP,7184,4,0.000556793,0.000216547,0.00143088
+leave_one_attack_out,SNMP,behavioural,logreg,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,SNMP,behavioural,threshold:Flow Packets/s,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,SNMP,behavioural,threshold:Flow Packets/s,SNMP,20000,0,0,0,0.000192036
+leave_one_attack_out,SNMP,behavioural,threshold:Flow Packets/s,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,SNMP,behavioural,threshold:Flow Packets/s,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,SNMP,behavioural,threshold:Flow Packets/s,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,SNMP,behavioural,threshold:Min Packet Length,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,SNMP,behavioural,threshold:Min Packet Length,SNMP,20000,19109,0.95545,0.952502,0.958223
+leave_one_attack_out,SNMP,behavioural,threshold:Min Packet Length,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,SNMP,behavioural,threshold:Min Packet Length,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,SNMP,behavioural,threshold:Min Packet Length,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,SNMP,v1_23,hgb,BENIGN,17059,11,0.000644821,0.000360107,0.00115438
+leave_one_attack_out,SNMP,v1_23,hgb,SNMP,20000,20000,1,0.999808,1
+leave_one_attack_out,SNMP,v1_23,hgb,BENIGN/TCP,9621,2,0.000207879,5.70097e-05,0.000757701
+leave_one_attack_out,SNMP,v1_23,hgb,BENIGN/UDP,7184,4,0.000556793,0.000216547,0.00143088
+leave_one_attack_out,SNMP,v1_23,hgb,BENIGN/other,254,5,0.019685,0.00843687,0.0452452
+leave_one_attack_out,SNMP,v1_23,rf_v1,BENIGN,17059,5,0.0002931,0.000125201,0.000686004
+leave_one_attack_out,SNMP,v1_23,rf_v1,SNMP,20000,20000,1,0.999808,1
+leave_one_attack_out,SNMP,v1_23,rf_v1,BENIGN/TCP,9621,4,0.000415757,0.000161691,0.00106861
+leave_one_attack_out,SNMP,v1_23,rf_v1,BENIGN/UDP,7184,1,0.000139198,2.45723e-05,0.000788114
+leave_one_attack_out,SNMP,v1_23,rf_v1,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,SNMP,v1_23,logreg,BENIGN,17059,16,0.000937921,0.00057743,0.00152313
+leave_one_attack_out,SNMP,v1_23,logreg,SNMP,20000,19993,0.99965,0.999278,0.99983
+leave_one_attack_out,SNMP,v1_23,logreg,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,SNMP,v1_23,logreg,BENIGN/UDP,7184,16,0.00222717,0.00137141,0.00361499
+leave_one_attack_out,SNMP,v1_23,logreg,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,SNMP,v1_23,threshold:Min Packet Length,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,SNMP,v1_23,threshold:Min Packet Length,SNMP,20000,19109,0.95545,0.952502,0.958223
+leave_one_attack_out,SNMP,v1_23,threshold:Min Packet Length,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,SNMP,v1_23,threshold:Min Packet Length,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,SNMP,v1_23,threshold:Min Packet Length,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,SSDP,behavioural,hgb,BENIGN,17059,1,5.86201e-05,1.0348e-05,0.000332002
+leave_one_attack_out,SSDP,behavioural,hgb,SSDP,20000,19991,0.99955,0.999145,0.999763
+leave_one_attack_out,SSDP,behavioural,hgb,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,SSDP,behavioural,hgb,BENIGN/UDP,7184,1,0.000139198,2.45723e-05,0.000788114
+leave_one_attack_out,SSDP,behavioural,hgb,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,SSDP,behavioural,rf_v1,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,SSDP,behavioural,rf_v1,SSDP,20000,19982,0.9991,0.998578,0.999431
+leave_one_attack_out,SSDP,behavioural,rf_v1,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,SSDP,behavioural,rf_v1,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,SSDP,behavioural,rf_v1,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,SSDP,behavioural,logreg,BENIGN,17059,3,0.00017586,5.98101e-05,0.000516967
+leave_one_attack_out,SSDP,behavioural,logreg,SSDP,20000,19981,0.99905,0.998517,0.999392
+leave_one_attack_out,SSDP,behavioural,logreg,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,SSDP,behavioural,logreg,BENIGN/UDP,7184,3,0.000417595,0.00014203,0.00122715
+leave_one_attack_out,SSDP,behavioural,logreg,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,SSDP,behavioural,threshold:Flow Packets/s,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,SSDP,behavioural,threshold:Flow Packets/s,SSDP,20000,0,0,0,0.000192036
+leave_one_attack_out,SSDP,behavioural,threshold:Flow Packets/s,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,SSDP,behavioural,threshold:Flow Packets/s,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,SSDP,behavioural,threshold:Flow Packets/s,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,SSDP,behavioural,threshold:Min Packet Length,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,SSDP,behavioural,threshold:Min Packet Length,SSDP,20000,19833,0.99165,0.990291,0.99282
+leave_one_attack_out,SSDP,behavioural,threshold:Min Packet Length,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,SSDP,behavioural,threshold:Min Packet Length,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,SSDP,behavioural,threshold:Min Packet Length,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,SSDP,v1_23,hgb,BENIGN,17059,15,0.000879301,0.000532961,0.00145038
+leave_one_attack_out,SSDP,v1_23,hgb,SSDP,20000,20000,1,0.999808,1
+leave_one_attack_out,SSDP,v1_23,hgb,BENIGN/TCP,9621,3,0.000311818,0.000106052,0.000916454
+leave_one_attack_out,SSDP,v1_23,hgb,BENIGN/UDP,7184,7,0.000974388,0.00047208,0.00201009
+leave_one_attack_out,SSDP,v1_23,hgb,BENIGN/other,254,5,0.019685,0.00843687,0.0452452
+leave_one_attack_out,SSDP,v1_23,rf_v1,BENIGN,17059,464,0.0271997,0.0248631,0.0297492
+leave_one_attack_out,SSDP,v1_23,rf_v1,SSDP,20000,20000,1,0.999808,1
+leave_one_attack_out,SSDP,v1_23,rf_v1,BENIGN/TCP,9621,463,0.0481239,0.0440246,0.0525839
+leave_one_attack_out,SSDP,v1_23,rf_v1,BENIGN/UDP,7184,1,0.000139198,2.45723e-05,0.000788114
+leave_one_attack_out,SSDP,v1_23,rf_v1,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,SSDP,v1_23,logreg,BENIGN,17059,16,0.000937921,0.00057743,0.00152313
+leave_one_attack_out,SSDP,v1_23,logreg,SSDP,20000,19999,0.99995,0.999717,0.999991
+leave_one_attack_out,SSDP,v1_23,logreg,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,SSDP,v1_23,logreg,BENIGN/UDP,7184,16,0.00222717,0.00137141,0.00361499
+leave_one_attack_out,SSDP,v1_23,logreg,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,SSDP,v1_23,threshold:Min Packet Length,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,SSDP,v1_23,threshold:Min Packet Length,SSDP,20000,19833,0.99165,0.990291,0.99282
+leave_one_attack_out,SSDP,v1_23,threshold:Min Packet Length,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,SSDP,v1_23,threshold:Min Packet Length,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,SSDP,v1_23,threshold:Min Packet Length,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,SYN,behavioural,hgb,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,SYN,behavioural,hgb,SYN,20000,7749,0.38745,0.380721,0.394223
+leave_one_attack_out,SYN,behavioural,hgb,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,SYN,behavioural,hgb,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,SYN,behavioural,hgb,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,SYN,behavioural,rf_v1,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,SYN,behavioural,rf_v1,SYN,20000,6077,0.30385,0.297514,0.310261
+leave_one_attack_out,SYN,behavioural,rf_v1,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,SYN,behavioural,rf_v1,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,SYN,behavioural,rf_v1,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,SYN,behavioural,logreg,BENIGN,17059,15,0.000879301,0.000532961,0.00145038
+leave_one_attack_out,SYN,behavioural,logreg,SYN,20000,5912,0.2956,0.289316,0.301963
+leave_one_attack_out,SYN,behavioural,logreg,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,SYN,behavioural,logreg,BENIGN/UDP,7184,15,0.00208797,0.00126579,0.00344237
+leave_one_attack_out,SYN,behavioural,logreg,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,SYN,behavioural,threshold:Flow Packets/s,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,SYN,behavioural,threshold:Flow Packets/s,SYN,20000,0,0,0,0.000192036
+leave_one_attack_out,SYN,behavioural,threshold:Flow Packets/s,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,SYN,behavioural,threshold:Flow Packets/s,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,SYN,behavioural,threshold:Flow Packets/s,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,SYN,behavioural,threshold:Min Packet Length,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,SYN,behavioural,threshold:Min Packet Length,SYN,20000,0,0,0,0.000192036
+leave_one_attack_out,SYN,behavioural,threshold:Min Packet Length,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,SYN,behavioural,threshold:Min Packet Length,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,SYN,behavioural,threshold:Min Packet Length,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,SYN,v1_23,hgb,BENIGN,17059,4,0.00023448,9.11885e-05,0.000602803
+leave_one_attack_out,SYN,v1_23,hgb,SYN,20000,20000,1,0.999808,1
+leave_one_attack_out,SYN,v1_23,hgb,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,SYN,v1_23,hgb,BENIGN/UDP,7184,4,0.000556793,0.000216547,0.00143088
+leave_one_attack_out,SYN,v1_23,hgb,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,SYN,v1_23,rf_v1,BENIGN,17059,449,0.0263204,0.0240227,0.0288314
+leave_one_attack_out,SYN,v1_23,rf_v1,SYN,20000,20000,1,0.999808,1
+leave_one_attack_out,SYN,v1_23,rf_v1,BENIGN/TCP,9621,448,0.0465648,0.0425324,0.0509591
+leave_one_attack_out,SYN,v1_23,rf_v1,BENIGN/UDP,7184,1,0.000139198,2.45723e-05,0.000788114
+leave_one_attack_out,SYN,v1_23,rf_v1,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,SYN,v1_23,logreg,BENIGN,17059,16,0.000937921,0.00057743,0.00152313
+leave_one_attack_out,SYN,v1_23,logreg,SYN,20000,19884,0.9942,0.993049,0.995162
+leave_one_attack_out,SYN,v1_23,logreg,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,SYN,v1_23,logreg,BENIGN/UDP,7184,16,0.00222717,0.00137141,0.00361499
+leave_one_attack_out,SYN,v1_23,logreg,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,SYN,v1_23,threshold:Min Packet Length,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,SYN,v1_23,threshold:Min Packet Length,SYN,20000,0,0,0,0.000192036
+leave_one_attack_out,SYN,v1_23,threshold:Min Packet Length,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,SYN,v1_23,threshold:Min Packet Length,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,SYN,v1_23,threshold:Min Packet Length,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,TFTP,behavioural,hgb,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,TFTP,behavioural,hgb,TFTP,20000,19866,0.9933,0.992071,0.99434
+leave_one_attack_out,TFTP,behavioural,hgb,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,TFTP,behavioural,hgb,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,TFTP,behavioural,hgb,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,TFTP,behavioural,rf_v1,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,TFTP,behavioural,rf_v1,TFTP,20000,9367,0.46835,0.461441,0.475271
+leave_one_attack_out,TFTP,behavioural,rf_v1,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,TFTP,behavioural,rf_v1,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,TFTP,behavioural,rf_v1,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,TFTP,behavioural,logreg,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,TFTP,behavioural,logreg,TFTP,20000,9319,0.46595,0.459044,0.472869
+leave_one_attack_out,TFTP,behavioural,logreg,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,TFTP,behavioural,logreg,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,TFTP,behavioural,logreg,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,TFTP,behavioural,threshold:Flow Packets/s,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,TFTP,behavioural,threshold:Flow Packets/s,TFTP,20000,0,0,0,0.000192036
+leave_one_attack_out,TFTP,behavioural,threshold:Flow Packets/s,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,TFTP,behavioural,threshold:Flow Packets/s,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,TFTP,behavioural,threshold:Flow Packets/s,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,TFTP,behavioural,threshold:Min Packet Length,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,TFTP,behavioural,threshold:Min Packet Length,TFTP,20000,19810,0.9905,0.989058,0.991753
+leave_one_attack_out,TFTP,behavioural,threshold:Min Packet Length,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,TFTP,behavioural,threshold:Min Packet Length,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,TFTP,behavioural,threshold:Min Packet Length,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,TFTP,v1_23,hgb,BENIGN,17059,10,0.000586201,0.000318453,0.00107882
+leave_one_attack_out,TFTP,v1_23,hgb,TFTP,20000,20000,1,0.999808,1
+leave_one_attack_out,TFTP,v1_23,hgb,BENIGN/TCP,9621,1,0.000103939,1.83481e-05,0.000588567
+leave_one_attack_out,TFTP,v1_23,hgb,BENIGN/UDP,7184,4,0.000556793,0.000216547,0.00143088
+leave_one_attack_out,TFTP,v1_23,hgb,BENIGN/other,254,5,0.019685,0.00843687,0.0452452
+leave_one_attack_out,TFTP,v1_23,rf_v1,BENIGN,17059,288,0.0168826,0.0150552,0.0189275
+leave_one_attack_out,TFTP,v1_23,rf_v1,TFTP,20000,20000,1,0.999808,1
+leave_one_attack_out,TFTP,v1_23,rf_v1,BENIGN/TCP,9621,286,0.0297266,0.0265162,0.0333124
+leave_one_attack_out,TFTP,v1_23,rf_v1,BENIGN/UDP,7184,2,0.000278396,7.63497e-05,0.00101458
+leave_one_attack_out,TFTP,v1_23,rf_v1,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,TFTP,v1_23,logreg,BENIGN,17059,16,0.000937921,0.00057743,0.00152313
+leave_one_attack_out,TFTP,v1_23,logreg,TFTP,20000,19993,0.99965,0.999278,0.99983
+leave_one_attack_out,TFTP,v1_23,logreg,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,TFTP,v1_23,logreg,BENIGN/UDP,7184,16,0.00222717,0.00137141,0.00361499
+leave_one_attack_out,TFTP,v1_23,logreg,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,TFTP,v1_23,threshold:Min Packet Length,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,TFTP,v1_23,threshold:Min Packet Length,TFTP,20000,19810,0.9905,0.989058,0.991753
+leave_one_attack_out,TFTP,v1_23,threshold:Min Packet Length,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,TFTP,v1_23,threshold:Min Packet Length,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,TFTP,v1_23,threshold:Min Packet Length,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,UDP,behavioural,hgb,BENIGN,17059,1,5.86201e-05,1.0348e-05,0.000332002
+leave_one_attack_out,UDP,behavioural,hgb,UDP,20000,19990,0.9995,0.99908,0.999728
+leave_one_attack_out,UDP,behavioural,hgb,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,UDP,behavioural,hgb,BENIGN/UDP,7184,1,0.000139198,2.45723e-05,0.000788114
+leave_one_attack_out,UDP,behavioural,hgb,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,UDP,behavioural,rf_v1,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,UDP,behavioural,rf_v1,UDP,20000,19982,0.9991,0.998578,0.999431
+leave_one_attack_out,UDP,behavioural,rf_v1,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,UDP,behavioural,rf_v1,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,UDP,behavioural,rf_v1,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,UDP,behavioural,logreg,BENIGN,17059,3,0.00017586,5.98101e-05,0.000516967
+leave_one_attack_out,UDP,behavioural,logreg,UDP,20000,19963,0.99815,0.997451,0.998657
+leave_one_attack_out,UDP,behavioural,logreg,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,UDP,behavioural,logreg,BENIGN/UDP,7184,3,0.000417595,0.00014203,0.00122715
+leave_one_attack_out,UDP,behavioural,logreg,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,UDP,behavioural,threshold:Flow Packets/s,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,UDP,behavioural,threshold:Flow Packets/s,UDP,20000,0,0,0,0.000192036
+leave_one_attack_out,UDP,behavioural,threshold:Flow Packets/s,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,UDP,behavioural,threshold:Flow Packets/s,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,UDP,behavioural,threshold:Flow Packets/s,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,UDP,behavioural,threshold:Min Packet Length,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,UDP,behavioural,threshold:Min Packet Length,UDP,20000,19883,0.99415,0.992994,0.995116
+leave_one_attack_out,UDP,behavioural,threshold:Min Packet Length,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,UDP,behavioural,threshold:Min Packet Length,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,UDP,behavioural,threshold:Min Packet Length,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,UDP,v1_23,hgb,BENIGN,17059,16,0.000937921,0.00057743,0.00152313
+leave_one_attack_out,UDP,v1_23,hgb,UDP,20000,20000,1,0.999808,1
+leave_one_attack_out,UDP,v1_23,hgb,BENIGN/TCP,9621,4,0.000415757,0.000161691,0.00106861
+leave_one_attack_out,UDP,v1_23,hgb,BENIGN/UDP,7184,7,0.000974388,0.00047208,0.00201009
+leave_one_attack_out,UDP,v1_23,hgb,BENIGN/other,254,5,0.019685,0.00843687,0.0452452
+leave_one_attack_out,UDP,v1_23,rf_v1,BENIGN,17059,432,0.0253239,0.023071,0.0277905
+leave_one_attack_out,UDP,v1_23,rf_v1,UDP,20000,19999,0.99995,0.999717,0.999991
+leave_one_attack_out,UDP,v1_23,rf_v1,BENIGN/TCP,9621,431,0.0447978,0.0408429,0.0491161
+leave_one_attack_out,UDP,v1_23,rf_v1,BENIGN/UDP,7184,1,0.000139198,2.45723e-05,0.000788114
+leave_one_attack_out,UDP,v1_23,rf_v1,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,UDP,v1_23,logreg,BENIGN,17059,16,0.000937921,0.00057743,0.00152313
+leave_one_attack_out,UDP,v1_23,logreg,UDP,20000,19989,0.99945,0.999015,0.999693
+leave_one_attack_out,UDP,v1_23,logreg,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,UDP,v1_23,logreg,BENIGN/UDP,7184,16,0.00222717,0.00137141,0.00361499
+leave_one_attack_out,UDP,v1_23,logreg,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,UDP,v1_23,threshold:Min Packet Length,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,UDP,v1_23,threshold:Min Packet Length,UDP,20000,19883,0.99415,0.992994,0.995116
+leave_one_attack_out,UDP,v1_23,threshold:Min Packet Length,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,UDP,v1_23,threshold:Min Packet Length,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,UDP,v1_23,threshold:Min Packet Length,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,UDP-lag,behavioural,hgb,BENIGN,17059,1,5.86201e-05,1.0348e-05,0.000332002
+leave_one_attack_out,UDP-lag,behavioural,hgb,UDP-lag,20000,10837,0.54185,0.534937,0.548747
+leave_one_attack_out,UDP-lag,behavioural,hgb,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,UDP-lag,behavioural,hgb,BENIGN/UDP,7184,1,0.000139198,2.45723e-05,0.000788114
+leave_one_attack_out,UDP-lag,behavioural,hgb,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,UDP-lag,behavioural,rf_v1,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,UDP-lag,behavioural,rf_v1,UDP-lag,20000,7311,0.36555,0.358902,0.37225
+leave_one_attack_out,UDP-lag,behavioural,rf_v1,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,UDP-lag,behavioural,rf_v1,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,UDP-lag,behavioural,rf_v1,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,UDP-lag,behavioural,logreg,BENIGN,17059,15,0.000879301,0.000532961,0.00145038
+leave_one_attack_out,UDP-lag,behavioural,logreg,UDP-lag,20000,7767,0.38835,0.381618,0.395125
+leave_one_attack_out,UDP-lag,behavioural,logreg,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,UDP-lag,behavioural,logreg,BENIGN/UDP,7184,15,0.00208797,0.00126579,0.00344237
+leave_one_attack_out,UDP-lag,behavioural,logreg,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,UDP-lag,behavioural,threshold:Flow Packets/s,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,UDP-lag,behavioural,threshold:Flow Packets/s,UDP-lag,20000,0,0,0,0.000192036
+leave_one_attack_out,UDP-lag,behavioural,threshold:Flow Packets/s,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,UDP-lag,behavioural,threshold:Flow Packets/s,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,UDP-lag,behavioural,threshold:Flow Packets/s,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,UDP-lag,behavioural,threshold:Min Packet Length,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,UDP-lag,behavioural,threshold:Min Packet Length,UDP-lag,20000,2654,0.1327,0.128069,0.137472
+leave_one_attack_out,UDP-lag,behavioural,threshold:Min Packet Length,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,UDP-lag,behavioural,threshold:Min Packet Length,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,UDP-lag,behavioural,threshold:Min Packet Length,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,UDP-lag,v1_23,hgb,BENIGN,17059,14,0.000820681,0.000488944,0.00137719
+leave_one_attack_out,UDP-lag,v1_23,hgb,UDP-lag,20000,20000,1,0.999808,1
+leave_one_attack_out,UDP-lag,v1_23,hgb,BENIGN/TCP,9621,2,0.000207879,5.70097e-05,0.000757701
+leave_one_attack_out,UDP-lag,v1_23,hgb,BENIGN/UDP,7184,7,0.000974388,0.00047208,0.00201009
+leave_one_attack_out,UDP-lag,v1_23,hgb,BENIGN/other,254,5,0.019685,0.00843687,0.0452452
+leave_one_attack_out,UDP-lag,v1_23,rf_v1,BENIGN,17059,436,0.0255584,0.0232948,0.0280355
+leave_one_attack_out,UDP-lag,v1_23,rf_v1,UDP-lag,20000,20000,1,0.999808,1
+leave_one_attack_out,UDP-lag,v1_23,rf_v1,BENIGN/TCP,9621,435,0.0452136,0.0412403,0.0495499
+leave_one_attack_out,UDP-lag,v1_23,rf_v1,BENIGN/UDP,7184,1,0.000139198,2.45723e-05,0.000788114
+leave_one_attack_out,UDP-lag,v1_23,rf_v1,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,UDP-lag,v1_23,logreg,BENIGN,17059,16,0.000937921,0.00057743,0.00152313
+leave_one_attack_out,UDP-lag,v1_23,logreg,UDP-lag,20000,19867,0.99335,0.992125,0.994386
+leave_one_attack_out,UDP-lag,v1_23,logreg,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,UDP-lag,v1_23,logreg,BENIGN/UDP,7184,16,0.00222717,0.00137141,0.00361499
+leave_one_attack_out,UDP-lag,v1_23,logreg,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,UDP-lag,v1_23,threshold:Min Packet Length,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,UDP-lag,v1_23,threshold:Min Packet Length,UDP-lag,20000,2654,0.1327,0.128069,0.137472
+leave_one_attack_out,UDP-lag,v1_23,threshold:Min Packet Length,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,UDP-lag,v1_23,threshold:Min Packet Length,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,UDP-lag,v1_23,threshold:Min Packet Length,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,WebDDoS,behavioural,hgb,BENIGN,17059,1,5.86201e-05,1.0348e-05,0.000332002
+leave_one_attack_out,WebDDoS,behavioural,hgb,WebDDoS,439,20,0.0455581,0.0296827,0.0693177
+leave_one_attack_out,WebDDoS,behavioural,hgb,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,WebDDoS,behavioural,hgb,BENIGN/UDP,7184,1,0.000139198,2.45723e-05,0.000788114
+leave_one_attack_out,WebDDoS,behavioural,hgb,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,WebDDoS,behavioural,rf_v1,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,WebDDoS,behavioural,rf_v1,WebDDoS,439,0,0,0,0.00867457
+leave_one_attack_out,WebDDoS,behavioural,rf_v1,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,WebDDoS,behavioural,rf_v1,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,WebDDoS,behavioural,rf_v1,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,WebDDoS,behavioural,logreg,BENIGN,17059,10,0.000586201,0.000318453,0.00107882
+leave_one_attack_out,WebDDoS,behavioural,logreg,WebDDoS,439,0,0,0,0.00867457
+leave_one_attack_out,WebDDoS,behavioural,logreg,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,WebDDoS,behavioural,logreg,BENIGN/UDP,7184,10,0.00139198,0.000756292,0.00256062
+leave_one_attack_out,WebDDoS,behavioural,logreg,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,WebDDoS,behavioural,threshold:Flow Packets/s,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,WebDDoS,behavioural,threshold:Flow Packets/s,WebDDoS,439,0,0,0,0.00867457
+leave_one_attack_out,WebDDoS,behavioural,threshold:Flow Packets/s,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,WebDDoS,behavioural,threshold:Flow Packets/s,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,WebDDoS,behavioural,threshold:Flow Packets/s,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,WebDDoS,behavioural,threshold:Min Packet Length,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,WebDDoS,behavioural,threshold:Min Packet Length,WebDDoS,439,0,0,0,0.00867457
+leave_one_attack_out,WebDDoS,behavioural,threshold:Min Packet Length,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,WebDDoS,behavioural,threshold:Min Packet Length,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,WebDDoS,behavioural,threshold:Min Packet Length,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,WebDDoS,v1_23,hgb,BENIGN,17059,12,0.000703441,0.000402457,0.00122924
+leave_one_attack_out,WebDDoS,v1_23,hgb,WebDDoS,439,439,1,0.991325,1
+leave_one_attack_out,WebDDoS,v1_23,hgb,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,WebDDoS,v1_23,hgb,BENIGN/UDP,7184,7,0.000974388,0.00047208,0.00201009
+leave_one_attack_out,WebDDoS,v1_23,hgb,BENIGN/other,254,5,0.019685,0.00843687,0.0452452
+leave_one_attack_out,WebDDoS,v1_23,rf_v1,BENIGN,17059,11,0.000644821,0.000360107,0.00115438
+leave_one_attack_out,WebDDoS,v1_23,rf_v1,WebDDoS,439,439,1,0.991325,1
+leave_one_attack_out,WebDDoS,v1_23,rf_v1,BENIGN/TCP,9621,1,0.000103939,1.83481e-05,0.000588567
+leave_one_attack_out,WebDDoS,v1_23,rf_v1,BENIGN/UDP,7184,5,0.000695991,0.000297321,0.00162836
+leave_one_attack_out,WebDDoS,v1_23,rf_v1,BENIGN/other,254,5,0.019685,0.00843687,0.0452452
+leave_one_attack_out,WebDDoS,v1_23,logreg,BENIGN,17059,17,0.000996541,0.00062231,0.00159546
+leave_one_attack_out,WebDDoS,v1_23,logreg,WebDDoS,439,32,0.0728929,0.052104,0.101092
+leave_one_attack_out,WebDDoS,v1_23,logreg,BENIGN/TCP,9621,1,0.000103939,1.83481e-05,0.000588567
+leave_one_attack_out,WebDDoS,v1_23,logreg,BENIGN/UDP,7184,16,0.00222717,0.00137141,0.00361499
+leave_one_attack_out,WebDDoS,v1_23,logreg,BENIGN/other,254,0,0,0,0.0148985
+leave_one_attack_out,WebDDoS,v1_23,threshold:Min Packet Length,BENIGN,17059,0,0,0,0.000225136
+leave_one_attack_out,WebDDoS,v1_23,threshold:Min Packet Length,WebDDoS,439,0,0,0,0.00867457
+leave_one_attack_out,WebDDoS,v1_23,threshold:Min Packet Length,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+leave_one_attack_out,WebDDoS,v1_23,threshold:Min Packet Length,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+leave_one_attack_out,WebDDoS,v1_23,threshold:Min Packet Length,BENIGN/other,254,0,0,0,0.0148985
+temporal,before_13:04:45,behavioural,hgb,BENIGN,29344,25,0.000851963,0.000577165,0.00125743
+temporal,before_13:04:45,behavioural,hgb,SYN,20000,1963,0.09815,0.0941035,0.102351
+temporal,before_13:04:45,behavioural,hgb,TFTP,20000,19834,0.9917,0.990345,0.992866
+temporal,before_13:04:45,behavioural,hgb,UDP-lag,20000,4110,0.2055,0.199957,0.211156
+temporal,before_13:04:45,behavioural,hgb,WebDDoS,439,242,0.551253,0.504483,0.597134
+temporal,before_13:04:45,behavioural,hgb,BENIGN/TCP,17273,21,0.00121577,0.00079536,0.00185799
+temporal,before_13:04:45,behavioural,hgb,BENIGN/UDP,11455,4,0.000349192,0.000135802,0.000897588
+temporal,before_13:04:45,behavioural,hgb,BENIGN/other,616,0,0,0,0.00619749
+temporal,before_13:04:45,behavioural,rf_v1,BENIGN,29344,13,0.000443021,0.000258933,0.000757887
+temporal,before_13:04:45,behavioural,rf_v1,SYN,20000,4,0.0002,7.77788e-05,0.00051418
+temporal,before_13:04:45,behavioural,rf_v1,TFTP,20000,19811,0.99055,0.989112,0.9918
+temporal,before_13:04:45,behavioural,rf_v1,UDP-lag,20000,2643,0.13215,0.127527,0.136914
+temporal,before_13:04:45,behavioural,rf_v1,WebDDoS,439,0,0,0,0.00867457
+temporal,before_13:04:45,behavioural,rf_v1,BENIGN/TCP,17273,5,0.000289469,0.00012365,0.000677507
+temporal,before_13:04:45,behavioural,rf_v1,BENIGN/UDP,11455,8,0.000698385,0.00035393,0.00137761
+temporal,before_13:04:45,behavioural,rf_v1,BENIGN/other,616,0,0,0,0.00619749
+temporal,before_13:04:45,behavioural,logreg,BENIGN,29344,13,0.000443021,0.000258933,0.000757887
+temporal,before_13:04:45,behavioural,logreg,SYN,20000,0,0,0,0.000192036
+temporal,before_13:04:45,behavioural,logreg,TFTP,20000,10614,0.5307,0.523778,0.53761
+temporal,before_13:04:45,behavioural,logreg,UDP-lag,20000,2643,0.13215,0.127527,0.136914
+temporal,before_13:04:45,behavioural,logreg,WebDDoS,439,0,0,0,0.00867457
+temporal,before_13:04:45,behavioural,logreg,BENIGN/TCP,17273,0,0,0,0.000222347
+temporal,before_13:04:45,behavioural,logreg,BENIGN/UDP,11455,13,0.00113488,0.000663372,0.00194086
+temporal,before_13:04:45,behavioural,logreg,BENIGN/other,616,0,0,0,0.00619749
+temporal,before_13:04:45,behavioural,threshold:Flow Packets/s,BENIGN,29344,0,0,0,0.000130894
+temporal,before_13:04:45,behavioural,threshold:Flow Packets/s,SYN,20000,0,0,0,0.000192036
+temporal,before_13:04:45,behavioural,threshold:Flow Packets/s,TFTP,20000,0,0,0,0.000192036
+temporal,before_13:04:45,behavioural,threshold:Flow Packets/s,UDP-lag,20000,0,0,0,0.000192036
+temporal,before_13:04:45,behavioural,threshold:Flow Packets/s,WebDDoS,439,0,0,0,0.00867457
+temporal,before_13:04:45,behavioural,threshold:Flow Packets/s,BENIGN/TCP,17273,0,0,0,0.000222347
+temporal,before_13:04:45,behavioural,threshold:Flow Packets/s,BENIGN/UDP,11455,0,0,0,0.00033524
+temporal,before_13:04:45,behavioural,threshold:Flow Packets/s,BENIGN/other,616,0,0,0,0.00619749
+temporal,before_13:04:45,behavioural,threshold:Min Packet Length,BENIGN,29344,0,0,0,0.000130894
+temporal,before_13:04:45,behavioural,threshold:Min Packet Length,SYN,20000,0,0,0,0.000192036
+temporal,before_13:04:45,behavioural,threshold:Min Packet Length,TFTP,20000,19810,0.9905,0.989058,0.991753
+temporal,before_13:04:45,behavioural,threshold:Min Packet Length,UDP-lag,20000,2654,0.1327,0.128069,0.137472
+temporal,before_13:04:45,behavioural,threshold:Min Packet Length,WebDDoS,439,0,0,0,0.00867457
+temporal,before_13:04:45,behavioural,threshold:Min Packet Length,BENIGN/TCP,17273,0,0,0,0.000222347
+temporal,before_13:04:45,behavioural,threshold:Min Packet Length,BENIGN/UDP,11455,0,0,0,0.00033524
+temporal,before_13:04:45,behavioural,threshold:Min Packet Length,BENIGN/other,616,0,0,0,0.00619749
+temporal,before_13:04:45,v1_23,hgb,BENIGN,29344,27,0.00092012,0.000632466,0.00133843
+temporal,before_13:04:45,v1_23,hgb,SYN,20000,6959,0.34795,0.341378,0.35458
+temporal,before_13:04:45,v1_23,hgb,TFTP,20000,19880,0.994,0.992831,0.99498
+temporal,before_13:04:45,v1_23,hgb,UDP-lag,20000,8189,0.40945,0.402653,0.416282
+temporal,before_13:04:45,v1_23,hgb,WebDDoS,439,439,1,0.991325,1
+temporal,before_13:04:45,v1_23,hgb,BENIGN/TCP,17273,26,0.00150524,0.00102746,0.00220469
+temporal,before_13:04:45,v1_23,hgb,BENIGN/UDP,11455,1,8.72981e-05,1.54104e-05,0.000494367
+temporal,before_13:04:45,v1_23,hgb,BENIGN/other,616,0,0,0,0.00619749
+temporal,before_13:04:45,v1_23,rf_v1,BENIGN,29344,52,0.00177208,0.00135171,0.00232289
+temporal,before_13:04:45,v1_23,rf_v1,SYN,20000,2654,0.1327,0.128069,0.137472
+temporal,before_13:04:45,v1_23,rf_v1,TFTP,20000,19844,0.9922,0.990883,0.993328
+temporal,before_13:04:45,v1_23,rf_v1,UDP-lag,20000,4781,0.23905,0.23319,0.245011
+temporal,before_13:04:45,v1_23,rf_v1,WebDDoS,439,368,0.838269,0.800916,0.869753
+temporal,before_13:04:45,v1_23,rf_v1,BENIGN/TCP,17273,43,0.00248943,0.0018488,0.00335131
+temporal,before_13:04:45,v1_23,rf_v1,BENIGN/UDP,11455,9,0.000785683,0.000413416,0.00149266
+temporal,before_13:04:45,v1_23,rf_v1,BENIGN/other,616,0,0,0,0.00619749
+temporal,before_13:04:45,v1_23,logreg,BENIGN,29344,4,0.000136314,5.30111e-05,0.000350475
+temporal,before_13:04:45,v1_23,logreg,SYN,20000,14636,0.7318,0.725616,0.737895
+temporal,before_13:04:45,v1_23,logreg,TFTP,20000,19953,0.99765,0.996877,0.998232
+temporal,before_13:04:45,v1_23,logreg,UDP-lag,20000,14308,0.7154,0.709106,0.721612
+temporal,before_13:04:45,v1_23,logreg,WebDDoS,439,0,0,0,0.00867457
+temporal,before_13:04:45,v1_23,logreg,BENIGN/TCP,17273,0,0,0,0.000222347
+temporal,before_13:04:45,v1_23,logreg,BENIGN/UDP,11455,4,0.000349192,0.000135802,0.000897588
+temporal,before_13:04:45,v1_23,logreg,BENIGN/other,616,0,0,0,0.00619749
+temporal,before_13:04:45,v1_23,threshold:Min Packet Length,BENIGN,29344,0,0,0,0.000130894
+temporal,before_13:04:45,v1_23,threshold:Min Packet Length,SYN,20000,0,0,0,0.000192036
+temporal,before_13:04:45,v1_23,threshold:Min Packet Length,TFTP,20000,19810,0.9905,0.989058,0.991753
+temporal,before_13:04:45,v1_23,threshold:Min Packet Length,UDP-lag,20000,2654,0.1327,0.128069,0.137472
+temporal,before_13:04:45,v1_23,threshold:Min Packet Length,WebDDoS,439,0,0,0,0.00867457
+temporal,before_13:04:45,v1_23,threshold:Min Packet Length,BENIGN/TCP,17273,0,0,0,0.000222347
+temporal,before_13:04:45,v1_23,threshold:Min Packet Length,BENIGN/UDP,11455,0,0,0,0.00033524
+temporal,before_13:04:45,v1_23,threshold:Min Packet Length,BENIGN/other,616,0,0,0,0.00619749
+v1_files,file_holdout,behavioural,hgb,BENIGN,47985,139,0.00289674,0.00245405,0.00341902
+v1_files,file_holdout,behavioural,hgb,MSSQL,20000,20000,1,0.999808,1
+v1_files,file_holdout,behavioural,hgb,NTP,20000,19945,0.99725,0.996423,0.997886
+v1_files,file_holdout,behavioural,hgb,SNMP,20000,19997,0.99985,0.999559,0.999949
+v1_files,file_holdout,behavioural,hgb,SSDP,20000,20000,1,0.999808,1
+v1_files,file_holdout,behavioural,hgb,SYN,20000,1924,0.0962,0.0921907,0.100364
+v1_files,file_holdout,behavioural,hgb,TFTP,20000,19832,0.9916,0.990237,0.992774
+v1_files,file_holdout,behavioural,hgb,UDP-lag,20000,4107,0.20535,0.199808,0.211005
+v1_files,file_holdout,behavioural,hgb,WebDDoS,439,3,0.00683371,0.00232675,0.0198967
+v1_files,file_holdout,behavioural,hgb,BENIGN/TCP,28350,96,0.00338624,0.002774,0.00413305
+v1_files,file_holdout,behavioural,hgb,BENIGN/UDP,18467,43,0.00232848,0.00172924,0.00313472
+v1_files,file_holdout,behavioural,hgb,BENIGN/other,1168,0,0,0,0.00327814
+v1_files,file_holdout,behavioural,rf_v1,BENIGN,47985,201,0.00418881,0.00364929,0.00480771
+v1_files,file_holdout,behavioural,rf_v1,MSSQL,20000,20000,1,0.999808,1
+v1_files,file_holdout,behavioural,rf_v1,NTP,20000,19893,0.99465,0.99354,0.99557
+v1_files,file_holdout,behavioural,rf_v1,SNMP,20000,19996,0.9998,0.999486,0.999922
+v1_files,file_holdout,behavioural,rf_v1,SSDP,20000,19999,0.99995,0.999717,0.999991
+v1_files,file_holdout,behavioural,rf_v1,SYN,20000,4,0.0002,7.77788e-05,0.00051418
+v1_files,file_holdout,behavioural,rf_v1,TFTP,20000,19811,0.99055,0.989112,0.9918
+v1_files,file_holdout,behavioural,rf_v1,UDP-lag,20000,2655,0.13275,0.128118,0.137523
+v1_files,file_holdout,behavioural,rf_v1,WebDDoS,439,0,0,0,0.00867457
+v1_files,file_holdout,behavioural,rf_v1,BENIGN/TCP,28350,101,0.00356261,0.00293311,0.00432663
+v1_files,file_holdout,behavioural,rf_v1,BENIGN/UDP,18467,100,0.00541506,0.00445459,0.00658126
+v1_files,file_holdout,behavioural,rf_v1,BENIGN/other,1168,0,0,0,0.00327814
+v1_files,file_holdout,behavioural,logreg,BENIGN,47985,122,0.00254246,0.00212997,0.0030346
+v1_files,file_holdout,behavioural,logreg,MSSQL,20000,20000,1,0.999808,1
+v1_files,file_holdout,behavioural,logreg,NTP,20000,19893,0.99465,0.99354,0.99557
+v1_files,file_holdout,behavioural,logreg,SNMP,20000,19997,0.99985,0.999559,0.999949
+v1_files,file_holdout,behavioural,logreg,SSDP,20000,19999,0.99995,0.999717,0.999991
+v1_files,file_holdout,behavioural,logreg,SYN,20000,3,0.00015,5.10148e-05,0.000440964
+v1_files,file_holdout,behavioural,logreg,TFTP,20000,19813,0.99065,0.989219,0.991893
+v1_files,file_holdout,behavioural,logreg,UDP-lag,20000,2644,0.1322,0.127576,0.136965
+v1_files,file_holdout,behavioural,logreg,WebDDoS,439,0,0,0,0.00867457
+v1_files,file_holdout,behavioural,logreg,BENIGN/TCP,28350,7,0.000246914,0.000119612,0.000509631
+v1_files,file_holdout,behavioural,logreg,BENIGN/UDP,18467,115,0.00622732,0.00519089,0.00746914
+v1_files,file_holdout,behavioural,logreg,BENIGN/other,1168,0,0,0,0.00327814
+v1_files,file_holdout,v1_23,hgb,BENIGN,47985,202,0.00420965,0.0036687,0.00482997
+v1_files,file_holdout,v1_23,hgb,MSSQL,20000,20000,1,0.999808,1
+v1_files,file_holdout,v1_23,hgb,NTP,20000,19963,0.99815,0.997451,0.998657
+v1_files,file_holdout,v1_23,hgb,SNMP,20000,19998,0.9999,0.999635,0.999973
+v1_files,file_holdout,v1_23,hgb,SSDP,20000,20000,1,0.999808,1
+v1_files,file_holdout,v1_23,hgb,SYN,20000,12657,0.63285,0.626145,0.639504
+v1_files,file_holdout,v1_23,hgb,TFTP,20000,19951,0.99755,0.996763,0.998146
+v1_files,file_holdout,v1_23,hgb,UDP-lag,20000,12626,0.6313,0.624589,0.637961
+v1_files,file_holdout,v1_23,hgb,WebDDoS,439,135,0.307517,0.266175,0.352199
+v1_files,file_holdout,v1_23,hgb,BENIGN/TCP,28350,183,0.00645503,0.00558735,0.00745644
+v1_files,file_holdout,v1_23,hgb,BENIGN/UDP,18467,19,0.00102886,0.000658794,0.00160648
+v1_files,file_holdout,v1_23,hgb,BENIGN/other,1168,0,0,0,0.00327814
+v1_files,file_holdout,v1_23,rf_v1,BENIGN,47985,77,0.00160467,0.00128423,0.00200489
+v1_files,file_holdout,v1_23,rf_v1,MSSQL,20000,20000,1,0.999808,1
+v1_files,file_holdout,v1_23,rf_v1,NTP,20000,19946,0.9973,0.996479,0.99793
+v1_files,file_holdout,v1_23,rf_v1,SNMP,20000,19996,0.9998,0.999486,0.999922
+v1_files,file_holdout,v1_23,rf_v1,SSDP,20000,19999,0.99995,0.999717,0.999991
+v1_files,file_holdout,v1_23,rf_v1,SYN,20000,3,0.00015,5.10148e-05,0.000440964
+v1_files,file_holdout,v1_23,rf_v1,TFTP,20000,19813,0.99065,0.989219,0.991893
+v1_files,file_holdout,v1_23,rf_v1,UDP-lag,20000,2654,0.1327,0.128069,0.137472
+v1_files,file_holdout,v1_23,rf_v1,WebDDoS,439,0,0,0,0.00867457
+v1_files,file_holdout,v1_23,rf_v1,BENIGN/TCP,28350,2,7.05467e-05,1.93467e-05,0.000257211
+v1_files,file_holdout,v1_23,rf_v1,BENIGN/UDP,18467,75,0.0040613,0.00324148,0.0050874
+v1_files,file_holdout,v1_23,rf_v1,BENIGN/other,1168,0,0,0,0.00327814
+v1_files,file_holdout,v1_23,logreg,BENIGN,47985,56,0.00116703,0.000898896,0.00151503
+v1_files,file_holdout,v1_23,logreg,MSSQL,20000,20000,1,0.999808,1
+v1_files,file_holdout,v1_23,logreg,NTP,20000,18883,0.94415,0.940881,0.947248
+v1_files,file_holdout,v1_23,logreg,SNMP,20000,19994,0.9997,0.999346,0.999863
+v1_files,file_holdout,v1_23,logreg,SSDP,20000,20000,1,0.999808,1
+v1_files,file_holdout,v1_23,logreg,SYN,20000,13395,0.66975,0.6632,0.676235
+v1_files,file_holdout,v1_23,logreg,TFTP,20000,19933,0.99665,0.995748,0.997361
+v1_files,file_holdout,v1_23,logreg,UDP-lag,20000,13998,0.6999,0.69351,0.706213
+v1_files,file_holdout,v1_23,logreg,WebDDoS,439,99,0.225513,0.188897,0.26689
+v1_files,file_holdout,v1_23,logreg,BENIGN/TCP,28350,17,0.000599647,0.00037444,0.000960174
+v1_files,file_holdout,v1_23,logreg,BENIGN/UDP,18467,39,0.00211188,0.00154534,0.00288551
+v1_files,file_holdout,v1_23,logreg,BENIGN/other,1168,0,0,0,0.00327814
+loao_with_protocol,DNS,behavioural+protocol,hgb,BENIGN,17059,1,5.86201e-05,1.0348e-05,0.000332002
+loao_with_protocol,DNS,behavioural+protocol,hgb,DNS,20000,19610,0.9805,0.978489,0.982326
+loao_with_protocol,DNS,behavioural+protocol,hgb,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+loao_with_protocol,DNS,behavioural+protocol,hgb,BENIGN/UDP,7184,1,0.000139198,2.45723e-05,0.000788114
+loao_with_protocol,DNS,behavioural+protocol,hgb,BENIGN/other,254,0,0,0,0.0148985
+loao_with_protocol,LDAP,behavioural+protocol,hgb,BENIGN,17059,1,5.86201e-05,1.0348e-05,0.000332002
+loao_with_protocol,LDAP,behavioural+protocol,hgb,LDAP,20000,19997,0.99985,0.999559,0.999949
+loao_with_protocol,LDAP,behavioural+protocol,hgb,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+loao_with_protocol,LDAP,behavioural+protocol,hgb,BENIGN/UDP,7184,1,0.000139198,2.45723e-05,0.000788114
+loao_with_protocol,LDAP,behavioural+protocol,hgb,BENIGN/other,254,0,0,0,0.0148985
+loao_with_protocol,MSSQL,behavioural+protocol,hgb,BENIGN,17059,1,5.86201e-05,1.0348e-05,0.000332002
+loao_with_protocol,MSSQL,behavioural+protocol,hgb,MSSQL,20000,20000,1,0.999808,1
+loao_with_protocol,MSSQL,behavioural+protocol,hgb,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+loao_with_protocol,MSSQL,behavioural+protocol,hgb,BENIGN/UDP,7184,1,0.000139198,2.45723e-05,0.000788114
+loao_with_protocol,MSSQL,behavioural+protocol,hgb,BENIGN/other,254,0,0,0,0.0148985
+loao_with_protocol,NTP,behavioural+protocol,hgb,BENIGN,17059,0,0,0,0.000225136
+loao_with_protocol,NTP,behavioural+protocol,hgb,NTP,20000,19580,0.979,0.976919,0.980897
+loao_with_protocol,NTP,behavioural+protocol,hgb,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+loao_with_protocol,NTP,behavioural+protocol,hgb,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+loao_with_protocol,NTP,behavioural+protocol,hgb,BENIGN/other,254,0,0,0,0.0148985
+loao_with_protocol,NetBIOS,behavioural+protocol,hgb,BENIGN,17059,0,0,0,0.000225136
+loao_with_protocol,NetBIOS,behavioural+protocol,hgb,NetBIOS,20000,19927,0.99635,0.995414,0.997096
+loao_with_protocol,NetBIOS,behavioural+protocol,hgb,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+loao_with_protocol,NetBIOS,behavioural+protocol,hgb,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+loao_with_protocol,NetBIOS,behavioural+protocol,hgb,BENIGN/other,254,0,0,0,0.0148985
+loao_with_protocol,SNMP,behavioural+protocol,hgb,BENIGN,17059,0,0,0,0.000225136
+loao_with_protocol,SNMP,behavioural+protocol,hgb,SNMP,20000,19991,0.99955,0.999145,0.999763
+loao_with_protocol,SNMP,behavioural+protocol,hgb,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+loao_with_protocol,SNMP,behavioural+protocol,hgb,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+loao_with_protocol,SNMP,behavioural+protocol,hgb,BENIGN/other,254,0,0,0,0.0148985
+loao_with_protocol,SSDP,behavioural+protocol,hgb,BENIGN,17059,1,5.86201e-05,1.0348e-05,0.000332002
+loao_with_protocol,SSDP,behavioural+protocol,hgb,SSDP,20000,19991,0.99955,0.999145,0.999763
+loao_with_protocol,SSDP,behavioural+protocol,hgb,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+loao_with_protocol,SSDP,behavioural+protocol,hgb,BENIGN/UDP,7184,1,0.000139198,2.45723e-05,0.000788114
+loao_with_protocol,SSDP,behavioural+protocol,hgb,BENIGN/other,254,0,0,0,0.0148985
+loao_with_protocol,SYN,behavioural+protocol,hgb,BENIGN,17059,0,0,0,0.000225136
+loao_with_protocol,SYN,behavioural+protocol,hgb,SYN,20000,7758,0.3879,0.381169,0.394674
+loao_with_protocol,SYN,behavioural+protocol,hgb,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+loao_with_protocol,SYN,behavioural+protocol,hgb,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+loao_with_protocol,SYN,behavioural+protocol,hgb,BENIGN/other,254,0,0,0,0.0148985
+loao_with_protocol,TFTP,behavioural+protocol,hgb,BENIGN,17059,0,0,0,0.000225136
+loao_with_protocol,TFTP,behavioural+protocol,hgb,TFTP,20000,19866,0.9933,0.992071,0.99434
+loao_with_protocol,TFTP,behavioural+protocol,hgb,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+loao_with_protocol,TFTP,behavioural+protocol,hgb,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+loao_with_protocol,TFTP,behavioural+protocol,hgb,BENIGN/other,254,0,0,0,0.0148985
+loao_with_protocol,UDP,behavioural+protocol,hgb,BENIGN,17059,1,5.86201e-05,1.0348e-05,0.000332002
+loao_with_protocol,UDP,behavioural+protocol,hgb,UDP,20000,19990,0.9995,0.99908,0.999728
+loao_with_protocol,UDP,behavioural+protocol,hgb,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+loao_with_protocol,UDP,behavioural+protocol,hgb,BENIGN/UDP,7184,1,0.000139198,2.45723e-05,0.000788114
+loao_with_protocol,UDP,behavioural+protocol,hgb,BENIGN/other,254,0,0,0,0.0148985
+loao_with_protocol,UDP-lag,behavioural+protocol,hgb,BENIGN,17059,1,5.86201e-05,1.0348e-05,0.000332002
+loao_with_protocol,UDP-lag,behavioural+protocol,hgb,UDP-lag,20000,10850,0.5425,0.535588,0.549396
+loao_with_protocol,UDP-lag,behavioural+protocol,hgb,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+loao_with_protocol,UDP-lag,behavioural+protocol,hgb,BENIGN/UDP,7184,1,0.000139198,2.45723e-05,0.000788114
+loao_with_protocol,UDP-lag,behavioural+protocol,hgb,BENIGN/other,254,0,0,0,0.0148985
+loao_with_protocol,WebDDoS,behavioural+protocol,hgb,BENIGN,17059,0,0,0,0.000225136
+loao_with_protocol,WebDDoS,behavioural+protocol,hgb,WebDDoS,439,24,0.0546697,0.0370099,0.0800556
+loao_with_protocol,WebDDoS,behavioural+protocol,hgb,BENIGN/TCP,9621,0,0,2.71051e-20,0.000399119
+loao_with_protocol,WebDDoS,behavioural+protocol,hgb,BENIGN/UDP,7184,0,0,5.42101e-20,0.000534438
+loao_with_protocol,WebDDoS,behavioural+protocol,hgb,BENIGN/other,254,0,0,0,0.0148985
+temporal_with_protocol,before_13:04:45,behavioural+protocol,hgb,BENIGN,29344,25,0.000851963,0.000577165,0.00125743
+temporal_with_protocol,before_13:04:45,behavioural+protocol,hgb,SYN,20000,2080,0.104,0.0998452,0.108307
+temporal_with_protocol,before_13:04:45,behavioural+protocol,hgb,TFTP,20000,19834,0.9917,0.990345,0.992866
+temporal_with_protocol,before_13:04:45,behavioural+protocol,hgb,UDP-lag,20000,4152,0.2076,0.202035,0.213277
+temporal_with_protocol,before_13:04:45,behavioural+protocol,hgb,WebDDoS,439,233,0.530752,0.484004,0.576966
+temporal_with_protocol,before_13:04:45,behavioural+protocol,hgb,BENIGN/TCP,17273,21,0.00121577,0.00079536,0.00185799
+temporal_with_protocol,before_13:04:45,behavioural+protocol,hgb,BENIGN/UDP,11455,4,0.000349192,0.000135802,0.000897588
+temporal_with_protocol,before_13:04:45,behavioural+protocol,hgb,BENIGN/other,616,0,0,0,0.00619749

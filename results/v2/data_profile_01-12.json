@@ -1,0 +1,289 @@
+{
+  "flows": 277302,
+  "flows_per_family": {
+    "BENIGN": 56863,
+    "DNS": 20000,
+    "LDAP": 20000,
+    "MSSQL": 20000,
+    "NTP": 20000,
+    "NetBIOS": 20000,
+    "SNMP": 20000,
+    "SSDP": 20000,
+    "SYN": 20000,
+    "TFTP": 20000,
+    "UDP": 20000,
+    "UDP-lag": 20000,
+    "WebDDoS": 439
+  },
+  "protocol_share_per_family": {
+    "BENIGN": {
+      "TCP": 0.595,
+      "UDP": 0.3763,
+      "other": 0.0287
+    },
+    "DNS": {
+      "TCP": 0.0001,
+      "UDP": 0.9998,
+      "other": 0.0
+    },
+    "LDAP": {
+      "TCP": 0.0001,
+      "UDP": 0.9999,
+      "other": 0.0
+    },
+    "MSSQL": {
+      "TCP": 0.0,
+      "UDP": 1.0,
+      "other": 0.0
+    },
+    "NTP": {
+      "TCP": 0.0026,
+      "UDP": 0.9974,
+      "other": 0.0001
+    },
+    "NetBIOS": {
+      "TCP": 0.0001,
+      "UDP": 0.9999,
+      "other": 0.0
+    },
+    "SNMP": {
+      "TCP": 0.0001,
+      "UDP": 0.9998,
+      "other": 0.0
+    },
+    "SSDP": {
+      "TCP": 0.0,
+      "UDP": 1.0,
+      "other": 0.0
+    },
+    "SYN": {
+      "TCP": 0.9998,
+      "UDP": 0.0001,
+      "other": 0.0
+    },
+    "TFTP": {
+      "TCP": 0.0094,
+      "UDP": 0.9906,
+      "other": 0.0
+    },
+    "UDP": {
+      "TCP": 0.0006,
+      "UDP": 0.9994,
+      "other": 0.0
+    },
+    "UDP-lag": {
+      "TCP": 0.8672,
+      "UDP": 0.1327,
+      "other": 0.0
+    },
+    "WebDDoS": {
+      "TCP": 1.0,
+      "UDP": 0.0,
+      "other": 0.0
+    }
+  },
+  "first_last_timestamp_per_family": {
+    "BENIGN": [
+      "2018-12-01 09:17:12.634569",
+      "2018-12-01 17:16:19.388501"
+    ],
+    "DNS": [
+      "2018-12-01 10:52:18.689561",
+      "2018-12-01 11:22:40.207582"
+    ],
+    "LDAP": [
+      "2018-12-01 11:22:40.279457",
+      "2018-12-01 11:32:32.876864"
+    ],
+    "MSSQL": [
+      "2018-12-01 11:32:32.926335",
+      "2018-12-01 11:47:08.446343"
+    ],
+    "NTP": [
+      "2018-12-01 09:17:48.782255",
+      "2018-12-01 10:51:37.525992"
+    ],
+    "NetBIOS": [
+      "2018-12-01 11:47:08.536443",
+      "2018-12-01 12:00:13.901615"
+    ],
+    "SNMP": [
+      "2018-12-01 12:00:13.916384",
+      "2018-12-01 12:23:13.642650"
+    ],
+    "SSDP": [
+      "2018-12-01 12:23:13.684683",
+      "2018-12-01 12:36:57.625882"
+    ],
+    "SYN": [
+      "2018-12-01 13:30:30.745797",
+      "2018-12-01 13:34:27.401022"
+    ],
+    "TFTP": [
+      "2018-12-01 13:34:27.430725",
+      "2018-12-01 17:09:19.923850"
+    ],
+    "UDP": [
+      "2018-12-01 12:36:57.683780",
+      "2018-12-01 13:04:45.916558"
+    ],
+    "UDP-lag": [
+      "2018-12-01 13:04:45.930858",
+      "2018-12-01 13:30:30.733700"
+    ],
+    "WebDDoS": [
+      "2018-12-01 13:04:49.318554",
+      "2018-12-01 13:30:30.664221"
+    ]
+  },
+  "constant_columns": [
+    "Bwd Avg Bulk Rate",
+    "Bwd Avg Bytes/Bulk",
+    "Bwd Avg Packets/Bulk",
+    "Bwd PSH Flags",
+    "Bwd URG Flags",
+    "ECE Flag Count",
+    "FIN Flag Count",
+    "Fwd Avg Bulk Rate",
+    "Fwd Avg Bytes/Bulk",
+    "Fwd Avg Packets/Bulk",
+    "Fwd URG Flags",
+    "PSH Flag Count"
+  ],
+  "non_finite_values": {
+    "Flow Bytes/s": {
+      "inf": 3833,
+      "nan": 4687
+    },
+    "Flow Packets/s": {
+      "inf": 8520,
+      "nan": 0
+    }
+  },
+  "zero_duration_flows": 8520,
+  "udp_header_length_not_8_bytes_per_packet": {
+    "udp_flows": 203791,
+    "share": 0.9260320622598642,
+    "share_per_family": {
+      "BENIGN": 0.9854,
+      "DNS": 0.9643,
+      "LDAP": 0.9445,
+      "MSSQL": 0.8898,
+      "NTP": 0.8666,
+      "NetBIOS": 0.8973,
+      "SNMP": 0.9283,
+      "SSDP": 0.9422,
+      "SYN": 1.0,
+      "TFTP": 0.9461,
+      "UDP": 0.9143,
+      "UDP-lag": 0.7547
+    }
+  },
+  "header_columns_holding_192.168.50.1_as_int32": {
+    "flows": 8650,
+    "per_family": {
+      "MSSQL": 1918,
+      "SNMP": 1362,
+      "LDAP": 988,
+      "SSDP": 882,
+      "NetBIOS": 810,
+      "UDP": 793,
+      "DNS": 716,
+      "TFTP": 664,
+      "BENIGN": 281,
+      "NTP": 166,
+      "UDP-lag": 70
+    }
+  },
+  "labels_vs_published_attack_windows": {
+    "NTP": {
+      "flows": 20000,
+      "share_inside_published_window": 0.99375,
+      "published_window": "10:35-10:45"
+    },
+    "DNS": {
+      "flows": 20000,
+      "share_inside_published_window": 0.00275,
+      "published_window": "10:52-11:05"
+    },
+    "LDAP": {
+      "flows": 20000,
+      "share_inside_published_window": 1.0,
+      "published_window": "11:22-11:32"
+    },
+    "MSSQL": {
+      "flows": 20000,
+      "share_inside_published_window": 0.8809,
+      "published_window": "11:36-11:45"
+    },
+    "NetBIOS": {
+      "flows": 20000,
+      "share_inside_published_window": 0.98675,
+      "published_window": "11:50-12:00"
+    },
+    "SNMP": {
+      "flows": 20000,
+      "share_inside_published_window": 0.9556,
+      "published_window": "12:12-12:23"
+    },
+    "SSDP": {
+      "flows": 20000,
+      "share_inside_published_window": 0.9825,
+      "published_window": "12:27-12:37"
+    },
+    "UDP": {
+      "flows": 20000,
+      "share_inside_published_window": 0.97945,
+      "published_window": "12:45-13:09"
+    },
+    "UDP-lag": {
+      "flows": 20000,
+      "share_inside_published_window": 0.0122,
+      "published_window": "13:11-13:15"
+    },
+    "WebDDoS": {
+      "flows": 439,
+      "share_inside_published_window": 0.49658314350797267,
+      "published_window": "13:18-13:29"
+    },
+    "SYN": {
+      "flows": 20000,
+      "share_inside_published_window": 1.0,
+      "published_window": "13:29-13:34"
+    },
+    "TFTP": {
+      "flows": 20000,
+      "share_inside_published_window": 0.991,
+      "published_window": "13:35-17:15"
+    }
+  },
+  "behavioural_duplicate_share_per_family": {
+    "BENIGN": 0.2138,
+    "DNS": 0.942,
+    "LDAP": 0.9898,
+    "MSSQL": 0.9224,
+    "NTP": 0.0588,
+    "NetBIOS": 0.9912,
+    "SNMP": 0.9663,
+    "SSDP": 0.5277,
+    "SYN": 0.8666,
+    "TFTP": 0.5574,
+    "UDP": 0.583,
+    "UDP-lag": 0.7641,
+    "WebDDoS": 0.4647
+  },
+  "attack_flows_identical_to_a_benign_flow": {
+    "DNS": 0.00405,
+    "LDAP": 0.0001,
+    "MSSQL": 0.0,
+    "NTP": 0.00075,
+    "NetBIOS": 0.0,
+    "SNMP": 0.0001,
+    "SSDP": 0.0,
+    "SYN": 0.74545,
+    "TFTP": 0.007,
+    "UDP": 0.00015,
+    "UDP-lag": 0.5715,
+    "WebDDoS": 0.31662870159453305
+  }
+}
