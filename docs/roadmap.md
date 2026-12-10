@@ -1,0 +1,42 @@
+# Roadmap
+
+## Phase 1: honest evaluation and a retrained detector (done)
+
+- [x] Audit v1 on all 11 day-1 files ([audit_v1.md](audit_v1.md)).
+- [x] Python package, CLI, configs, tests on real data, CI.
+- [x] Reproducible sample of all 11 files with every column; dataset registry with SHA-256.
+- [x] Data-quality profile: corrupt header lengths, permuted flag columns, mislabelled UDP-lag, flows
+      identical to benign ([data_card.md](data_card.md)).
+- [x] Four evaluation protocols at a fixed false-alarm budget, three models, two baselines
+      ([evaluation.md](evaluation.md)).
+- [x] Detector trained on behavioural features, saved with versions, threshold and a self-check
+      ([model_card.md](model_card.md)).
+
+## Phase 2: the same features live (in progress)
+
+- [x] Pure-Python CICFlowMeter-compatible extractor; every feature matches CICFlowMeter's Java code on 14 real
+      captures, packet decoding matches tcpdump ([feature_parity.md](feature_parity.md)).
+- [x] Live and replay pipeline with per-destination incidents instead of per-flow alerts.
+- [ ] **Parity on the dataset's own packets.** Needs one PCAP file of day 01-12 from
+      <http://cicresearch.ca//CICDataset/CICDDoS2019/>: extract its flows, match them to the CSV rows by Flow ID
+      and start time, and compare the 59 features.
+- [ ] **False alarms on real traffic.** Record an hour or two of normal use on your own machine
+      (`sudo tcpdump -i en0 -w normal.pcap`), run `ddos-detect replay normal.pcap --model models/hgb_behavioural_01-12`,
+      and report flagged flows and incidents per hour.
+- [ ] Dashboard over incidents (replaces v1's Streamlit page that re-logged alerts on every refresh).
+
+## Phase 3: what per-flow detection cannot do
+
+- [ ] **Features across flows.** New flows per second, half-open TCP connections and distinct sources per
+      destination, computed over the full CSVs and in the live pipeline. Target: the SYN-flood, UDP-lag and
+      WebDDoS flows that are identical to benign flows one by one.
+- [ ] **Second day.** Download `CSV-03-11` and run the `cross_day` protocol (train 01-12, test 03-11; Portmap is
+      new there).
+- [ ] **Label check.** Re-run the evaluation with UDP-lag flows from 13:29 onwards treated as SYN, and report
+      both.
+- [ ] **Other datasets.** CIC-IDS2017 / CSE-CIC-IDS2018 DDoS days, with the same extractor.
+
+## Phase 4: presentation
+
+- [ ] Container image and a short demo: replay a capture, watch incidents open and close.
+- [ ] Two-page write-up of the findings.
