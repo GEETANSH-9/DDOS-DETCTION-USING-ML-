@@ -19,6 +19,8 @@ venv/
 *.pcapng
 *.parquet
 !tests/fixtures/**/*.csv
+!tests/fixtures/**/*.pcap
+!tests/fixtures/**/*.pcapng
 !results/**/*.csv
 
 # Trained models are rebuilt from code; small published ones live in models/ with metadata
