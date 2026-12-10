@@ -12,12 +12,13 @@ venv/
 .mypy_cache/
 
 # Data and large artefacts (download CIC-DDoS2019 from UNB; see docs/data_card.md)
-data/
+/data/
+/work/
 *.csv
 *.pcap
 *.pcapng
 *.parquet
-!tests/fixtures/*.csv
+!tests/fixtures/**/*.csv
 !results/**/*.csv
 
 # Trained models are rebuilt from code; small published ones live in models/ with metadata

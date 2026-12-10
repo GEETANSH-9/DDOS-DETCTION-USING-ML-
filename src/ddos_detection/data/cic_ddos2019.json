@@ -1,0 +1,204 @@
+{
+  "dataset": "CIC-DDoS2019",
+  "homepage": "https://www.unb.ca/cic/datasets/ddos-2019.html",
+  "download": "http://cicresearch.ca//CICDataset/CICDDoS2019/",
+  "citation": "Iman Sharafaldin, Arash Habibi Lashkari, Saqib Hakak, and Ali A. Ghorbani, \"Developing Realistic Distributed Denial of Service (DDoS) Attack Dataset and Taxonomy\", IEEE 53rd International Carnahan Conference on Security Technology, Chennai, India, 2019.",
+  "terms": "The dataset page allows redistribution and requires a citation of the dataset and paper.",
+  "checksum_note": "UNB publishes no checksums. The SHA-256 values identify the copies used for this project's results (computed 10 December 2026).",
+  "days": {
+    "01-12": {
+      "folder": "CSV-01-12",
+      "role": "training day in the dataset paper",
+      "total_flows": 50063112,
+      "benign_flows": 56863,
+      "published_attack_windows": {
+        "NTP": [
+          "10:35",
+          "10:45"
+        ],
+        "DNS": [
+          "10:52",
+          "11:05"
+        ],
+        "LDAP": [
+          "11:22",
+          "11:32"
+        ],
+        "MSSQL": [
+          "11:36",
+          "11:45"
+        ],
+        "NetBIOS": [
+          "11:50",
+          "12:00"
+        ],
+        "SNMP": [
+          "12:12",
+          "12:23"
+        ],
+        "SSDP": [
+          "12:27",
+          "12:37"
+        ],
+        "UDP": [
+          "12:45",
+          "13:09"
+        ],
+        "UDP-lag": [
+          "13:11",
+          "13:15"
+        ],
+        "WebDDoS": [
+          "13:18",
+          "13:29"
+        ],
+        "SYN": [
+          "13:29",
+          "13:34"
+        ],
+        "TFTP": [
+          "13:35",
+          "17:15"
+        ]
+      },
+      "files": [
+        {
+          "name": "DrDoS_DNS.csv",
+          "bytes": 2133307948,
+          "sha256": "eee1a2cf10be29129f00930e250236c237b97d2941e8cea766006db82047df83",
+          "flows_per_label": {
+            "BENIGN": 3402,
+            "DrDoS_DNS": 5071011
+          }
+        },
+        {
+          "name": "DrDoS_LDAP.csv",
+          "bytes": 917302277,
+          "sha256": "fbc836bfb01d9eb5f5a2b4aae3428d7c17f449ede5466273249a9ce6095338b0",
+          "flows_per_label": {
+            "BENIGN": 1612,
+            "DrDoS_LDAP": 2179930
+          }
+        },
+        {
+          "name": "DrDoS_MSSQL.csv",
+          "bytes": 1889181756,
+          "sha256": "534ebd8bb98a571b6e0a65a65091cb22b09156fa4db82e5752a92df02ea5402b",
+          "flows_per_label": {
+            "BENIGN": 2006,
+            "DrDoS_MSSQL": 4522492
+          }
+        },
+        {
+          "name": "DrDoS_NTP.csv",
+          "bytes": 645008606,
+          "sha256": "b4ae33b2a22975f2c4c8b0e2bfc501fee38dae274dca37d4b01010de059c9c2c",
+          "flows_per_label": {
+            "BENIGN": 14365,
+            "DrDoS_NTP": 1202642
+          }
+        },
+        {
+          "name": "DrDoS_NetBIOS.csv",
+          "bytes": 1697479829,
+          "sha256": "b0dbf6d712a021380cade45f753531a5860d0bfd4d338b4013ea5566d968329e",
+          "flows_per_label": {
+            "BENIGN": 1707,
+            "DrDoS_NetBIOS": 4093279
+          }
+        },
+        {
+          "name": "DrDoS_SNMP.csv",
+          "bytes": 2172579815,
+          "sha256": "a74a411a37fbb1a4d4acd20bb8a7e93714992e34d9fb08b3b2c5e1795c867eb7",
+          "flows_per_label": {
+            "BENIGN": 1507,
+            "DrDoS_SNMP": 5159870
+          }
+        },
+        {
+          "name": "DrDoS_SSDP.csv",
+          "bytes": 1252686219,
+          "sha256": "0bc1a2bb6dbef3851b7a2177ef74bd801dcf592b69ef5bbe5044821e695423c1",
+          "flows_per_label": {
+            "BENIGN": 763,
+            "DrDoS_SSDP": 2610611
+          }
+        },
+        {
+          "name": "DrDoS_UDP.csv",
+          "bytes": 1506039371,
+          "sha256": "85c54bf54f987586e1d8da14b76d1167baa4636755cae24e648067e5242d679a",
+          "flows_per_label": {
+            "BENIGN": 2157,
+            "DrDoS_UDP": 3134645
+          }
+        },
+        {
+          "name": "Syn.csv",
+          "bytes": 637312127,
+          "sha256": "05a272a7005be14262d3929ad16877db42fc74a03032a3a5b58d0230ab08896a",
+          "flows_per_label": {
+            "BENIGN": 392,
+            "Syn": 1582289
+          }
+        },
+        {
+          "name": "TFTP.csv",
+          "bytes": 9302011115,
+          "sha256": "b56314cca3f68c9027e9fa684c7c565df6fc5c510c87f12b1c00390364e44d7c",
+          "flows_per_label": {
+            "BENIGN": 25247,
+            "TFTP": 20082580
+          }
+        },
+        {
+          "name": "UDPLag.csv",
+          "bytes": 157968770,
+          "sha256": "f67708a8462509932759ffed7eb92dca0f423267609d1be38a461708d4ea5b7e",
+          "flows_per_label": {
+            "BENIGN": 3705,
+            "UDP-lag": 366461,
+            "WebDDoS": 439
+          }
+        }
+      ]
+    },
+    "03-11": {
+      "folder": "CSV-03-11",
+      "role": "testing day in the dataset paper",
+      "published_attack_windows": {
+        "Portmap": [
+          "09:43",
+          "09:51"
+        ],
+        "NetBIOS": [
+          "10:00",
+          "10:09"
+        ],
+        "LDAP": [
+          "10:21",
+          "10:30"
+        ],
+        "MSSQL": [
+          "10:33",
+          "10:42"
+        ],
+        "UDP": [
+          "10:53",
+          "11:03"
+        ],
+        "UDP-lag": [
+          "11:14",
+          "11:24"
+        ],
+        "SYN": [
+          "11:28",
+          "17:35"
+        ]
+      },
+      "files": [],
+      "note": "Not yet downloaded; file sizes and checksums are added when it is."
+    }
+  }
+}

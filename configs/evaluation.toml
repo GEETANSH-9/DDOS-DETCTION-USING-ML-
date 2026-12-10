@@ -1,0 +1,52 @@
+# Evaluation grid for CIC-DDoS2019 day 01-12 (the dataset's training day).
+# Run:  ddos-detect evaluate --data <folder with the day-1 samples> --config configs/evaluation.toml --out results/v2
+
+[evaluation]
+day = "01-12"
+seed = 42
+# The alert threshold is set on validation benign flows so that at most this share of them is flagged.
+target_fpr = 0.001
+
+# 1. v1's protocol: random stratified split of all flows. Optimistic: near-identical flows from the
+#    same attack burst land on both sides.
+[[run]]
+protocol = "random_split"
+models = ["hgb", "rf_v1", "logreg", "threshold:Flow Packets/s", "threshold:Min Packet Length"]
+feature_sets = ["behavioural", "v1_23"]
+
+# 2. Unseen attack types: hold each attack family out in turn; benign is split by time (first 70% train).
+[[run]]
+protocol = "leave_one_attack_out"
+models = ["hgb", "rf_v1", "logreg", "threshold:Flow Packets/s", "threshold:Min Packet Length"]
+feature_sets = ["behavioural", "v1_23"]
+
+# 3. Morning -> afternoon: train on everything before the UDP-lag window starts (the eight UDP-based
+#    reflection/flood windows end at 13:04:45.917, UDP-lag starts at 13:04:45.931), test on the rest:
+#    UDP-lag, WebDDoS, SYN, TFTP and all later benign traffic.
+[[run]]
+protocol = "temporal"
+params = { cutoff = "2018-12-01 13:04:45.92" }
+models = ["hgb", "rf_v1", "logreg", "threshold:Flow Packets/s", "threshold:Min Packet Length"]
+feature_sets = ["behavioural", "v1_23"]
+
+# 4. v1's data situation: train on the four files v1 used, test on the other seven.
+[[run]]
+protocol = "file_holdout"
+name = "v1_files"
+params = { train_files = ["DrDoS_DNS.csv", "DrDoS_LDAP.csv", "DrDoS_NetBIOS.csv", "DrDoS_UDP.csv"] }
+models = ["hgb", "rf_v1", "logreg"]
+feature_sets = ["behavioural", "v1_23"]
+
+# 5. Ablation: does giving the model the protocol number change generalisation?
+[[run]]
+protocol = "leave_one_attack_out"
+name = "loao_with_protocol"
+models = ["hgb"]
+feature_sets = ["behavioural+protocol"]
+
+[[run]]
+protocol = "temporal"
+name = "temporal_with_protocol"
+params = { cutoff = "2018-12-01 13:04:45.92" }
+models = ["hgb"]
+feature_sets = ["behavioural+protocol"]
