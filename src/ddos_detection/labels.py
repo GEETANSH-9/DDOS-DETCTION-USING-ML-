@@ -23,6 +23,8 @@ def relabel_udplag_as_syn(df: pd.DataFrame, from_time: str = "13:29:00") -> tupl
     cutoff = pd.Timedelta(from_time)
     since_midnight = df["ts"] - df["ts"].dt.normalize()
     mask = (df["attack_family"] == UDPLAG_FAMILY) & (since_midnight >= cutoff)
+    if "day" in df.columns:                     # finding 7 is about day 01-12 only
+        mask &= df["day"] == "01-12"
     out = df.copy()
     out.loc[mask, LABEL] = SYN_LABEL
     out.loc[mask, "attack_family"] = SYN_FAMILY
