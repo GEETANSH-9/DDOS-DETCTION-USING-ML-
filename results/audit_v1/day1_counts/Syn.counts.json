@@ -1,0 +1,13 @@
+{
+  "file": "Syn.csv",
+  "segments": 1,
+  "flows_per_label": {
+    "Syn": 1582289,
+    "BENIGN": 392
+  },
+  "flows_passing_pipeline_filters": {
+    "Syn": 149952,
+    "BENIGN": 125
+  },
+  "malformed_lines_skipped": 0
+}

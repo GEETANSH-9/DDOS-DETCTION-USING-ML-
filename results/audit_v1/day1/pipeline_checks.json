@@ -1,0 +1,8 @@
+{
+  "dataset_total_flows": 50063112,
+  "dataset_benign_flows": 56863,
+  "benign_flows_passing_filters_in_the_4_files_used": 3152,
+  "lab_benign_rows_in_ddos_training_dataset_csv": 1965,
+  "share_kept": 0.6234,
+  "expected_share_after_bootstrap_then_dedupe (1 - 1/e)": 0.6321
+}

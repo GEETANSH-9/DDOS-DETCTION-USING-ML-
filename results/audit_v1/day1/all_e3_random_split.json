@@ -1,0 +1,14 @@
+{
+  "all_23_features": {
+    "test_rows": 20261,
+    "accuracy": 0.9998,
+    "roc_auc": 1.0,
+    "false_alarm_rate": 0.0002
+  },
+  "without_identifiers": {
+    "test_rows": 20261,
+    "accuracy": 0.9975,
+    "roc_auc": 0.9997,
+    "false_alarm_rate": 0.0029
+  }
+}

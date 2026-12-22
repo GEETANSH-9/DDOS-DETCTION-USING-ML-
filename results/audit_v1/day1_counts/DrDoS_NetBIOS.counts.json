@@ -1,0 +1,13 @@
+{
+  "file": "DrDoS_NetBIOS.csv",
+  "segments": 2,
+  "flows_per_label": {
+    "DrDoS_NetBIOS": 4093279,
+    "BENIGN": 1707
+  },
+  "flows_passing_pipeline_filters": {
+    "DrDoS_NetBIOS": 5890,
+    "BENIGN": 654
+  },
+  "malformed_lines_skipped": 0
+}

@@ -1,0 +1,13 @@
+{
+  "file": "DrDoS_MSSQL.csv",
+  "segments": 2,
+  "flows_per_label": {
+    "DrDoS_MSSQL": 4522492,
+    "BENIGN": 2006
+  },
+  "flows_passing_pipeline_filters": {
+    "DrDoS_MSSQL": 4604,
+    "BENIGN": 725
+  },
+  "malformed_lines_skipped": 0
+}

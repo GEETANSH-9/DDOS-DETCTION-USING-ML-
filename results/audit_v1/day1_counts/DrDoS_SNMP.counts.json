@@ -1,0 +1,13 @@
+{
+  "file": "DrDoS_SNMP.csv",
+  "segments": 2,
+  "flows_per_label": {
+    "DrDoS_SNMP": 5159870,
+    "BENIGN": 1507
+  },
+  "flows_passing_pipeline_filters": {
+    "DrDoS_SNMP": 3594,
+    "BENIGN": 486
+  },
+  "malformed_lines_skipped": 0
+}

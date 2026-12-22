@@ -1,0 +1,47 @@
+{
+  "rows_in_training_csv": 5430,
+  "rows_by_source_in_csv": {
+    "attack_lab": 2715,
+    "benign_lab": 1965,
+    "benign_real": 750
+  },
+  "rows_by_source_after_3_retrain_filters": {
+    "attack_lab": 2715,
+    "benign_lab": 1965
+  },
+  "rows_used_for_training_and_test": 4680,
+  "reproduced_random_split": {
+    "test_rows": 936,
+    "test_accuracy": 1.0,
+    "test_roc_auc": 1.0
+  },
+  "ablation": {
+    "all_23_features": {
+      "n_features": 23,
+      "test_accuracy": 1.0,
+      "test_roc_auc": 1.0
+    },
+    "identifiers_only (ports, Protocol, Inbound, Init_Win)": {
+      "n_features": 5,
+      "test_accuracy": 1.0,
+      "test_roc_auc": 1.0
+    },
+    "ports_only (Source Port, Destination Port)": {
+      "n_features": 2,
+      "test_accuracy": 0.9989,
+      "test_roc_auc": 1.0
+    },
+    "without_identifiers (18 features)": {
+      "n_features": 18,
+      "test_accuracy": 1.0,
+      "test_roc_auc": 1.0
+    }
+  },
+  "benign_source_separability_auc (lab benign vs your Wi-Fi)": 1.0,
+  "wifi_flows_scored_by_lab_only_model": {
+    "wifi_flows": 750,
+    "share_prob_over_0.5": 0.012,
+    "share_prob_over_0.8_(ATTACK_THRESHOLD)": 0.0013,
+    "share_prob_over_0.97": 0.0
+  }
+}

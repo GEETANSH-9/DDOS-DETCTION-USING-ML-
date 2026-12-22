@@ -1,0 +1,24 @@
+feature,is_identifier,auc_of_raw_value,cv_accuracy_using_only_this_feature
+Min Packet Length,False,0.9986,0.9979
+Fwd Packet Length Min,False,0.9975,0.9976
+Protocol,True,0.9897,0.991
+Max Packet Length,False,0.7053,0.9872
+Fwd Packet Length Mean,False,0.9683,0.9857
+Avg Fwd Segment Size,False,0.9683,0.9857
+Packet Length Mean,False,0.9181,0.9823
+Average Packet Size,False,0.9292,0.9707
+Fwd Packet Length Max,False,0.7349,0.9705
+Packet Length Variance,False,0.6047,0.9662
+Packet Length Std,False,0.6047,0.9662
+Destination Port,True,0.8876,0.9639
+Total Length of Fwd Packets,False,0.8034,0.9568
+Source Port,True,0.6315,0.9468
+Fwd Packets/s,False,0.5183,0.9464
+Init_Win_bytes_forward,True,0.9276,0.9395
+Inbound,True,0.9265,0.9382
+Total Backward Packets,False,0.8163,0.8453
+Bwd Packets/s,False,0.8165,0.8451
+Bwd Header Length,False,0.8162,0.8447
+URG Flag Count,False,0.7636,0.8015
+ACK Flag Count,False,0.6701,0.7226
+SYN Flag Count,False,0.5,0.5801

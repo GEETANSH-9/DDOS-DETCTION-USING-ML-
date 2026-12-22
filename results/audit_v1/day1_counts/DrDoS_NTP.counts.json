@@ -1,0 +1,13 @@
+{
+  "file": "DrDoS_NTP.csv",
+  "segments": 1,
+  "flows_per_label": {
+    "DrDoS_NTP": 1202642,
+    "BENIGN": 14365
+  },
+  "flows_passing_pipeline_filters": {
+    "DrDoS_NTP": 1140235,
+    "BENIGN": 4204
+  },
+  "malformed_lines_skipped": 0
+}

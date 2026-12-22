@@ -1,0 +1,212 @@
+"""Command-line entry point: ddos-detect <command> ...
+
+    ddos-detect verify-data  DATA_DIR [--day 01-12]            sizes and SHA-256 against the registry
+    ddos-detect sample       run|merge ...                      sample the full CSVs (see sampling.py)
+    ddos-detect profile      DATA_DIR [--day 01-12] --out F     data-quality profile as JSON
+    ddos-detect evaluate     --data DIR --config F --out DIR    run the evaluation grid
+    ddos-detect report       --results DIR [--profile PATH]     tables and figures from evaluation results
+    ddos-detect train        --data DIR --out DIR               train and save the detector
+    ddos-detect score        --model DIR FLOWS.csv --out F      score flows from a CICFlowMeter-format CSV
+    ddos-detect extract      PCAP --out FLOWS.csv               CICFlowMeter-compatible flows from a pcap
+    ddos-detect replay       PCAP --model DIR --out EVENTS.jsonl run a capture through the live pipeline
+    ddos-detect sniff        IFACE --model DIR                  live capture (needs scapy and root)
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+from pathlib import Path
+
+DEFAULT_PROFILE = Path("results/v2/data_profile_01-12.json")
+
+
+def _cmd_evaluate(args) -> int:
+    from .config import load_config
+    from .evaluate import data_summary, evaluate, save_results
+    from .io import read_day
+
+    cfg = load_config(args.config)
+    ev = cfg["evaluation"]
+    df = read_day(args.data, ev.get("day", "01-12"))
+    runs = cfg["runs"]
+    if args.only:
+        runs = [r for r in runs if r.label in args.only]
+    results = evaluate(df, runs, target_fpr=float(ev.get("target_fpr", 0.001)), seed=int(ev.get("seed", 42)))
+    cfg_out = {"config_file": str(args.config), "evaluation": ev, "runs": runs}
+    save_results(results, args.out, cfg_out, data_summary(df))
+    print(f"wrote {args.out}")
+    return 0
+
+
+def _cmd_report(args) -> int:
+    from .report import write_report
+
+    profile = args.profile
+    if profile is None and DEFAULT_PROFILE.exists():
+        profile = DEFAULT_PROFILE
+    write_report(args.results, args.out or args.results, profile)
+    return 0
+
+
+def _cmd_train(args) -> int:
+    from .train import train_detector
+
+    info = train_detector(args.data, args.out, day=args.day, model=args.model, feature_set=args.features,
+                          target_fpr=args.target_fpr, seed=args.seed)
+    print(json.dumps(info, indent=2, default=str))
+    return 0
+
+
+def _cmd_score(args) -> int:
+    import pandas as pd
+
+    from .io import read_flows
+    from .model_io import load_detector
+
+    det = load_detector(args.model)
+    df = read_flows(args.flows) if "Label" in pd.read_csv(args.flows, nrows=0).columns.str.strip() \
+        else pd.read_csv(args.flows)
+    scored = det.score_frame(df)
+    scored.to_csv(args.out, index=False)
+    print(f"{int(scored['alert'].sum())} of {len(scored)} flows above the threshold; wrote {args.out}")
+    return 0
+
+
+def _cmd_verify(args) -> int:
+    from .registry import verify_files
+
+    report = verify_files(args.data_dir, args.day, check_hash=not args.size_only)
+    print(json.dumps(report, indent=2))
+    return 0 if all(r["ok"] for r in report["files"]) else 1
+
+
+def _cmd_profile(args) -> int:
+    from .io import read_day
+    from .profile import profile
+
+    out = profile(read_day(args.data_dir, args.day))
+    Path(args.out).parent.mkdir(parents=True, exist_ok=True)
+    Path(args.out).write_text(json.dumps(out, indent=2, default=str))
+    print(f"wrote {args.out}")
+    return 0
+
+
+def _cmd_extract(args) -> int:
+    from .flowmeter import extract_to_csv
+
+    n = extract_to_csv(args.pcap, args.out, flow_timeout_s=args.flow_timeout, activity_timeout_s=args.idle_timeout)
+    print(f"{n} flows written to {args.out}")
+    return 0
+
+
+def _live_kwargs(args) -> dict:
+    from .live import IncidentTracker
+
+    return {"tracker": IncidentTracker(args.min_flows, args.window, args.quiet), "idle_emit_s": args.idle_emit}
+
+
+def _cmd_replay(args) -> int:
+    from .live import replay
+    from .model_io import load_detector
+
+    res = replay(args.pcap, load_detector(args.model), out_jsonl=args.out, **_live_kwargs(args))
+    opened = [e for e in res.pop("events") if e["event"] == "opened"]
+    print(json.dumps({**res, "incidents_opened": len(opened)}, indent=2))
+    return 0
+
+
+def _cmd_sniff(args) -> int:  # pragma: no cover
+    from .live import sniff
+    from .model_io import load_detector
+
+    sniff(args.interface, load_detector(args.model), out_jsonl=args.out, **_live_kwargs(args))
+    return 0
+
+
+def _add_live_options(p) -> None:
+    p.add_argument("--model", required=True, type=Path)
+    p.add_argument("--min-flows", type=int, default=20, help="flagged flows to one destination that open an incident")
+    p.add_argument("--window", type=float, default=10.0, help="seconds within which those flows must arrive")
+    p.add_argument("--quiet", type=float, default=30.0, help="seconds without flagged flows that close an incident")
+    p.add_argument("--idle-emit", type=float, default=5.0, help="score a flow after this many idle seconds")
+
+
+def main(argv: list[str] | None = None) -> int:
+    argv = sys.argv[1:] if argv is None else argv
+    if argv and argv[0] == "sample":
+        from .sampling import main as sampling_main
+
+        return sampling_main(argv[1:])
+    ap = argparse.ArgumentParser(prog="ddos-detect", description=__doc__.split("\n\n")[0])
+    sub = ap.add_subparsers(dest="cmd", required=True)
+
+    p = sub.add_parser("evaluate", help="run the evaluation grid")
+    p.add_argument("--data", required=True, type=Path)
+    p.add_argument("--config", default=Path("configs/evaluation.toml"), type=Path)
+    p.add_argument("--out", required=True, type=Path)
+    p.add_argument("--only", nargs="*", help="run only these run labels")
+    p.set_defaults(fn=_cmd_evaluate)
+
+    p = sub.add_parser("report", help="tables and figures from evaluation results")
+    p.add_argument("--results", required=True, type=Path)
+    p.add_argument("--out", type=Path)
+    p.add_argument("--profile", type=Path, default=None,
+                   help=f"data profile JSON for the second figure (default: {DEFAULT_PROFILE} if it exists)")
+    p.set_defaults(fn=_cmd_report)
+
+    p = sub.add_parser("train", help="train and save the detector")
+    p.add_argument("--data", required=True, type=Path)
+    p.add_argument("--out", required=True, type=Path)
+    p.add_argument("--day", default="01-12")
+    p.add_argument("--model", default="hgb")
+    p.add_argument("--features", default="behavioural")
+    p.add_argument("--target-fpr", type=float, default=0.001)
+    p.add_argument("--seed", type=int, default=42)
+    p.set_defaults(fn=_cmd_train)
+
+    p = sub.add_parser("score", help="score a CICFlowMeter-format CSV with a saved detector")
+    p.add_argument("--model", required=True, type=Path)
+    p.add_argument("flows", type=Path)
+    p.add_argument("--out", required=True, type=Path)
+    p.set_defaults(fn=_cmd_score)
+
+    p = sub.add_parser("verify-data", help="check file sizes and SHA-256 against the registry")
+    p.add_argument("data_dir", type=Path)
+    p.add_argument("--day", default="01-12")
+    p.add_argument("--size-only", action="store_true")
+    p.set_defaults(fn=_cmd_verify)
+
+    p = sub.add_parser("profile", help="data-quality profile of one day's files")
+    p.add_argument("data_dir", type=Path)
+    p.add_argument("--day", default="01-12")
+    p.add_argument("--out", required=True, type=Path)
+    p.set_defaults(fn=_cmd_profile)
+
+    p = sub.add_parser("extract", help="CICFlowMeter-compatible flow features from a pcap file")
+    p.add_argument("pcap", type=Path)
+    p.add_argument("--out", required=True, type=Path)
+    p.add_argument("--flow-timeout", type=float, default=120.0)
+    p.add_argument("--idle-timeout", type=float, default=5.0)
+    p.set_defaults(fn=_cmd_extract)
+
+    p = sub.add_parser("replay", help="run a capture file through the live pipeline")
+    p.add_argument("pcap", type=Path)
+    p.add_argument("--out", type=Path, help="write incident events here (JSON lines)")
+    _add_live_options(p)
+    p.set_defaults(fn=_cmd_replay)
+
+    p = sub.add_parser("sniff", help="detect on a live interface (pip install scapy; run as root)")
+    p.add_argument("interface")
+    p.add_argument("--out", type=Path)
+    _add_live_options(p)
+    p.set_defaults(fn=_cmd_sniff)
+
+    sub.add_parser("sample", help="sample full CIC-DDoS2019 CSVs (run|merge; see --help of each)")
+    args = ap.parse_args(argv)
+    return args.fn(args)
+
+
+if __name__ == "__main__":
+    sys.exit(main())

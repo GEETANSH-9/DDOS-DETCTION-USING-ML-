@@ -1,12 +1,38 @@
-# Ignore datasets
-*.csv
-
-# Ignore model files
-*.pkl
-
-# Python cache
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
 
-# macOS
+# Data and large artefacts (download CIC-DDoS2019 from UNB; see docs/data_card.md)
+/data/
+/work/
+*.csv
+*.pcap
+*.pcapng
+*.parquet
+!tests/fixtures/**/*.csv
+!tests/fixtures/**/*.pcap
+!tests/fixtures/**/*.pcapng
+!results/**/*.csv
+
+# Trained models are rebuilt from code; small published ones live in models/ with metadata
+*.pkl
+*.joblib
+!models/**/*.joblib
+
+# OS / editors
 .DS_Store
+.vscode/
+.idea/
+
+# Claude Code personal files
+CLAUDE.local.md
+.claude/settings.local.json

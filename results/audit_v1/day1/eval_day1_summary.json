@@ -1,0 +1,64 @@
+{
+  "min3": {
+    "rows": 74088,
+    "benign_rows": 17781,
+    "benign_test_rows": 8891,
+    "attack_types_in_e2": [
+      "DrDoS_DNS",
+      "DrDoS_NTP",
+      "DrDoS_SSDP",
+      "DrDoS_UDP",
+      "Syn",
+      "TFTP",
+      "UDP-lag",
+      "WebDDoS"
+    ],
+    "attack_rows_per_label": {
+      "DrDoS_NTP": 18980,
+      "TFTP": 10540,
+      "DrDoS_UDP": 9999,
+      "DrDoS_SSDP": 9893,
+      "UDP-lag": 4652,
+      "Syn": 1944,
+      "WebDDoS": 146,
+      "DrDoS_DNS": 57,
+      "DrDoS_LDAP": 36,
+      "DrDoS_NetBIOS": 23,
+      "DrDoS_SNMP": 20,
+      "DrDoS_MSSQL": 17
+    }
+  },
+  "all": {
+    "rows": 277302,
+    "benign_rows": 56863,
+    "benign_test_rows": 28431,
+    "attack_types_in_e2": [
+      "DrDoS_DNS",
+      "DrDoS_LDAP",
+      "DrDoS_MSSQL",
+      "DrDoS_NTP",
+      "DrDoS_NetBIOS",
+      "DrDoS_SNMP",
+      "DrDoS_SSDP",
+      "DrDoS_UDP",
+      "Syn",
+      "TFTP",
+      "UDP-lag",
+      "WebDDoS"
+    ],
+    "attack_rows_per_label": {
+      "DrDoS_DNS": 20000,
+      "DrDoS_LDAP": 20000,
+      "DrDoS_MSSQL": 20000,
+      "DrDoS_NTP": 20000,
+      "DrDoS_NetBIOS": 20000,
+      "DrDoS_SNMP": 20000,
+      "DrDoS_SSDP": 20000,
+      "DrDoS_UDP": 20000,
+      "Syn": 20000,
+      "TFTP": 20000,
+      "UDP-lag": 20000,
+      "WebDDoS": 439
+    }
+  }
+}

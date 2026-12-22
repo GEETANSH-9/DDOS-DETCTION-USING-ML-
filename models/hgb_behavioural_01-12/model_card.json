@@ -1,0 +1,397 @@
+{
+  "created_utc": "2026-12-10T13:56:21+00:00",
+  "model": "hgb",
+  "model_params": {
+    "categorical_features": "from_dtype",
+    "class_weight": "balanced",
+    "early_stopping": "False",
+    "interaction_cst": "None",
+    "l2_regularization": "1.0",
+    "learning_rate": "0.1",
+    "loss": "log_loss",
+    "max_bins": "255",
+    "max_depth": "None",
+    "max_features": "1.0",
+    "max_iter": "200",
+    "max_leaf_nodes": "31",
+    "min_samples_leaf": "20",
+    "monotonic_cst": "None",
+    "n_iter_no_change": "10",
+    "random_state": "42",
+    "scoring": "loss",
+    "tol": "1e-07",
+    "validation_fraction": "0.1",
+    "verbose": "0",
+    "warm_start": "False"
+  },
+  "feature_set": "behavioural",
+  "features": [
+    "Flow Duration",
+    "Total Fwd Packets",
+    "Total Backward Packets",
+    "Total Length of Fwd Packets",
+    "Total Length of Bwd Packets",
+    "Fwd Packet Length Max",
+    "Fwd Packet Length Min",
+    "Fwd Packet Length Mean",
+    "Fwd Packet Length Std",
+    "Bwd Packet Length Max",
+    "Bwd Packet Length Min",
+    "Bwd Packet Length Mean",
+    "Bwd Packet Length Std",
+    "Flow Bytes/s",
+    "Flow Packets/s",
+    "Flow IAT Mean",
+    "Flow IAT Std",
+    "Flow IAT Max",
+    "Flow IAT Min",
+    "Fwd IAT Total",
+    "Fwd IAT Mean",
+    "Fwd IAT Std",
+    "Fwd IAT Max",
+    "Fwd IAT Min",
+    "Bwd IAT Total",
+    "Bwd IAT Mean",
+    "Bwd IAT Std",
+    "Bwd IAT Max",
+    "Bwd IAT Min",
+    "Fwd PSH Flags",
+    "Fwd Packets/s",
+    "Bwd Packets/s",
+    "Min Packet Length",
+    "Max Packet Length",
+    "Packet Length Mean",
+    "Packet Length Std",
+    "Packet Length Variance",
+    "SYN Flag Count",
+    "RST Flag Count",
+    "ACK Flag Count",
+    "URG Flag Count",
+    "CWE Flag Count",
+    "Down/Up Ratio",
+    "Average Packet Size",
+    "Avg Fwd Segment Size",
+    "Avg Bwd Segment Size",
+    "Subflow Fwd Packets",
+    "Subflow Fwd Bytes",
+    "Subflow Bwd Packets",
+    "Subflow Bwd Bytes",
+    "act_data_pkt_fwd",
+    "Active Mean",
+    "Active Std",
+    "Active Max",
+    "Active Min",
+    "Idle Mean",
+    "Idle Std",
+    "Idle Max",
+    "Idle Min"
+  ],
+  "threshold": 0.09432578296268003,
+  "threshold_rule": "attack if score > threshold; set so that at most 0.10% of validation benign flows exceed it",
+  "target_fpr": 0.001,
+  "seed": 42,
+  "git_commit": "7fe38941695b701eeea10a635edeb88f0f557f4b",
+  "environment": {
+    "ddos_detection": "2.0.0.dev0",
+    "python": "3.13.18",
+    "sklearn": "1.9.1",
+    "pandas": "3.0.5",
+    "numpy": "2.5.3",
+    "platform": "Linux-6.18.44-fc-v1478-x86_64-with-glibc2.39"
+  },
+  "training_data": {
+    "day": "01-12",
+    "files": [
+      {
+        "name": "DrDoS_DNS.sample.csv",
+        "sha256": "1f8301d08f851c4fef40a35fab42c9575e6715c5c2856ad0a1351d83e1fc369d"
+      },
+      {
+        "name": "DrDoS_LDAP.sample.csv",
+        "sha256": "8e9700266d2dd642e840decce370b6b208829f4c0b6bace2ceb75d17834823b7"
+      },
+      {
+        "name": "DrDoS_MSSQL.sample.csv",
+        "sha256": "7c96ce9de79a6a0af71865932fcc6c218a2596e5147183d13167204e3ab3d4ba"
+      },
+      {
+        "name": "DrDoS_NTP.sample.csv",
+        "sha256": "2e181f1ac0d9fd2d845f74e4b4a2408a34bdfa04a27c5096dde724ec5ecfa7d7"
+      },
+      {
+        "name": "DrDoS_NetBIOS.sample.csv",
+        "sha256": "194e59d1182597a24ea371b10b754424135f4c1c5a6c7ccb6056daee645efeac"
+      },
+      {
+        "name": "DrDoS_SNMP.sample.csv",
+        "sha256": "f6f079b84fbec6aa7d44314e75f800baf1b618cfa2e498412a77b737b2b2d044"
+      },
+      {
+        "name": "DrDoS_SSDP.sample.csv",
+        "sha256": "60508eba3a95f0985411228aba0da9f953695ca6d742a755d3640947417591a7"
+      },
+      {
+        "name": "DrDoS_UDP.sample.csv",
+        "sha256": "66528d86a45c1a955e92b6caaea882d07eab6ad2c4774a7daf73f5bfb710ee30"
+      },
+      {
+        "name": "Syn.sample.csv",
+        "sha256": "ded521f164165eac6262d5cec8bd10631e4ba37e2b7268e8548171c3d036bf5e"
+      },
+      {
+        "name": "TFTP.sample.csv",
+        "sha256": "e5c4db9b663ebee022de2a16103f57cda4be3e1437196ad93ceac24c32d8063d"
+      },
+      {
+        "name": "UDPLag.sample.csv",
+        "sha256": "0abccfb0fe9f8a5daf6207a1a9299a113bf184e4db5775e2b1ccc090060c1569"
+      }
+    ],
+    "flows_train": {
+      "BENIGN": 45490,
+      "DNS": 16000,
+      "LDAP": 16000,
+      "MSSQL": 16000,
+      "NTP": 16000,
+      "NetBIOS": 16000,
+      "SNMP": 16000,
+      "SSDP": 16000,
+      "SYN": 16000,
+      "TFTP": 16000,
+      "UDP": 16000,
+      "UDP-lag": 16000,
+      "WebDDoS": 351
+    },
+    "flows_validation": {
+      "BENIGN": 11373,
+      "DNS": 4000,
+      "LDAP": 4000,
+      "MSSQL": 4000,
+      "NTP": 4000,
+      "NetBIOS": 4000,
+      "SNMP": 4000,
+      "SSDP": 4000,
+      "SYN": 4000,
+      "TFTP": 4000,
+      "UDP": 4000,
+      "UDP-lag": 4000,
+      "WebDDoS": 88
+    },
+    "validation_rule": "20% of each attack family at random; the latest 20% of benign flows by timestamp"
+  },
+  "validation": {
+    "per_family": [
+      {
+        "group": "BENIGN",
+        "flows": 11373,
+        "flagged": 8,
+        "share_flagged": 0.000703420381605557,
+        "ci_low": 0.000356482213272415,
+        "ci_high": 0.001387539525319243
+      },
+      {
+        "group": "DNS",
+        "flows": 4000,
+        "flagged": 3998,
+        "share_flagged": 0.9995,
+        "ci_low": 0.9981786448985418,
+        "ci_high": 0.9998628712550467
+      },
+      {
+        "group": "LDAP",
+        "flows": 4000,
+        "flagged": 4000,
+        "share_flagged": 1.0,
+        "ci_low": 0.9990405567102987,
+        "ci_high": 1.0
+      },
+      {
+        "group": "MSSQL",
+        "flows": 4000,
+        "flagged": 4000,
+        "share_flagged": 1.0,
+        "ci_low": 0.9990405567102987,
+        "ci_high": 1.0
+      },
+      {
+        "group": "NTP",
+        "flows": 4000,
+        "flagged": 3998,
+        "share_flagged": 0.9995,
+        "ci_low": 0.9981786448985418,
+        "ci_high": 0.9998628712550467
+      },
+      {
+        "group": "NetBIOS",
+        "flows": 4000,
+        "flagged": 4000,
+        "share_flagged": 1.0,
+        "ci_low": 0.9990405567102987,
+        "ci_high": 1.0
+      },
+      {
+        "group": "SNMP",
+        "flows": 4000,
+        "flagged": 4000,
+        "share_flagged": 1.0,
+        "ci_low": 0.9990405567102987,
+        "ci_high": 1.0
+      },
+      {
+        "group": "SSDP",
+        "flows": 4000,
+        "flagged": 4000,
+        "share_flagged": 1.0,
+        "ci_low": 0.9990405567102987,
+        "ci_high": 1.0
+      },
+      {
+        "group": "SYN",
+        "flows": 4000,
+        "flagged": 4000,
+        "share_flagged": 1.0,
+        "ci_low": 0.9990405567102987,
+        "ci_high": 1.0
+      },
+      {
+        "group": "TFTP",
+        "flows": 4000,
+        "flagged": 3998,
+        "share_flagged": 0.9995,
+        "ci_low": 0.9981786448985418,
+        "ci_high": 0.9998628712550467
+      },
+      {
+        "group": "UDP",
+        "flows": 4000,
+        "flagged": 4000,
+        "share_flagged": 1.0,
+        "ci_low": 0.9990405567102987,
+        "ci_high": 1.0
+      },
+      {
+        "group": "UDP-lag",
+        "flows": 4000,
+        "flagged": 3999,
+        "share_flagged": 0.99975,
+        "ci_low": 0.9985851689339011,
+        "ci_high": 0.9999558674980424
+      },
+      {
+        "group": "WebDDoS",
+        "flows": 88,
+        "flagged": 54,
+        "share_flagged": 0.6136363636363636,
+        "ci_low": 0.5091875700661254,
+        "ci_high": 0.7085790056918536
+      }
+    ],
+    "benign_by_protocol": [
+      {
+        "group": "TCP",
+        "flows": 6439,
+        "flagged": 8,
+        "share_flagged": 0.0012424289485945023,
+        "ci_low": 0.0006296994824196367,
+        "ci_high": 0.002449913596298884
+      },
+      {
+        "group": "UDP",
+        "flows": 4755,
+        "flagged": 0,
+        "share_flagged": 0.0,
+        "ci_low": 5.421010862427522e-20,
+        "ci_high": 0.0008072256354692874
+      },
+      {
+        "group": "other",
+        "flows": 179,
+        "flagged": 0,
+        "share_flagged": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.021009779978080914
+      }
+    ],
+    "roc_auc": 0.9999724309005706,
+    "average_precision": 0.9999930119551781
+  },
+  "permutation_importance_top15": [
+    {
+      "feature": "ACK Flag Count",
+      "ap_drop_mean": 0.001972841332849473,
+      "ap_drop_std": 4.467776747847875e-05
+    },
+    {
+      "feature": "URG Flag Count",
+      "ap_drop_mean": 0.00015185877103947773,
+      "ap_drop_std": 9.491063196918968e-06
+    },
+    {
+      "feature": "Total Length of Fwd Packets",
+      "ap_drop_mean": 0.0001378742062586221,
+      "ap_drop_std": 2.3455081443785138e-06
+    },
+    {
+      "feature": "Flow IAT Min",
+      "ap_drop_mean": 9.868963932657682e-05,
+      "ap_drop_std": 5.783046283477977e-06
+    },
+    {
+      "feature": "Min Packet Length",
+      "ap_drop_mean": 5.6810141085272825e-05,
+      "ap_drop_std": 5.2760428369859336e-06
+    },
+    {
+      "feature": "Flow Duration",
+      "ap_drop_mean": 3.1174979059134245e-05,
+      "ap_drop_std": 6.013084940271305e-06
+    },
+    {
+      "feature": "Bwd Packets/s",
+      "ap_drop_mean": 1.374122587812406e-05,
+      "ap_drop_std": 8.368257269818408e-07
+    },
+    {
+      "feature": "Average Packet Size",
+      "ap_drop_mean": 4.9787819195179495e-06,
+      "ap_drop_std": 1.1886932595337692e-06
+    },
+    {
+      "feature": "Fwd Packet Length Min",
+      "ap_drop_mean": 3.5986592997009717e-06,
+      "ap_drop_std": 3.6795382360602476e-07
+    },
+    {
+      "feature": "Max Packet Length",
+      "ap_drop_mean": 3.174863357398768e-06,
+      "ap_drop_std": 5.200986157626698e-07
+    },
+    {
+      "feature": "Packet Length Std",
+      "ap_drop_mean": 2.78350775458532e-06,
+      "ap_drop_std": 1.1130071909468153e-06
+    },
+    {
+      "feature": "Packet Length Mean",
+      "ap_drop_mean": 1.9583533728736078e-06,
+      "ap_drop_std": 7.448585763540919e-07
+    },
+    {
+      "feature": "Fwd Packet Length Mean",
+      "ap_drop_mean": 1.9574637492025815e-06,
+      "ap_drop_std": 2.9735346707998387e-07
+    },
+    {
+      "feature": "Flow IAT Std",
+      "ap_drop_mean": 1.5911702365330644e-06,
+      "ap_drop_std": 4.535731806959336e-07
+    },
+    {
+      "feature": "Total Fwd Packets",
+      "ap_drop_mean": 9.968762523978232e-07,
+      "ap_drop_std": 3.3562089566845855e-07
+    }
+  ],
+  "intended_use": "Flow-level scoring of CICFlowMeter-V3 features in a lab setting; see docs/model_card.md.",
+  "bundle_sha256": "4a523a136ee1e5ee85a0bb43206d9e0d3dbc6e5d182e9cef6087888658943fd2"
+}
