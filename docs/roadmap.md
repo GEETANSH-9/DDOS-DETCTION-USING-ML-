@@ -19,9 +19,9 @@
 - [x] Pure-Python CICFlowMeter-compatible extractor; every feature matches CICFlowMeter's Java code on 14 real
       captures, packet decoding matches tcpdump ([feature_parity.md](feature_parity.md)).
 - [x] Live and replay pipeline with per-destination incidents instead of per-flow alerts.
-- [ ] **Parity on the dataset's own packets.** Needs one PCAP file of day 01-12 from
-      <http://cicresearch.ca//CICDataset/CICDDoS2019/>: extract its flows, match them to the CSV rows by Flow ID
-      and start time, and compare the 59 features.
+- [x] **Parity on the dataset's own packets.** Two day 01-12 PCAP files against the CSV rows: 99.7-99.9% of
+      flows matched, every TCP and UDP flow equal on all 59 features ([feature_parity.md](feature_parity.md)).
+      Open: how CICFlowMeter grouped protocol-0 (ICMP) flows; 24 such flows differ.
 - [ ] **False alarms on real traffic.** Record an hour or two of normal use on your own machine
       (`sudo tcpdump -i en0 -w normal.pcap`), run `ddos-detect replay normal.pcap --model models/hgb_behavioural_01-12`,
       and report flagged flows and incidents per hour.
