@@ -4,7 +4,7 @@
     ddos-detect sample       run|merge ...                      sample the full CSVs (see sampling.py)
     ddos-detect profile      DATA_DIR [--day 01-12] --out F     data-quality profile as JSON
     ddos-detect evaluate     --data DIR --config F --out DIR    run the evaluation grid
-    ddos-detect report       --results DIR                      tables and figures from evaluation results
+    ddos-detect report       --results DIR [--profile PATH]     tables and figures from evaluation results
     ddos-detect train        --data DIR --out DIR               train and save the detector
     ddos-detect score        --model DIR FLOWS.csv --out F      score flows from a CICFlowMeter-format CSV
     ddos-detect extract      PCAP --out FLOWS.csv               CICFlowMeter-compatible flows from a pcap
@@ -18,6 +18,8 @@ import argparse
 import json
 import sys
 from pathlib import Path
+
+DEFAULT_PROFILE = Path("results/v2/data_profile_01-12.json")
 
 
 def _cmd_evaluate(args) -> int:
@@ -41,7 +43,10 @@ def _cmd_evaluate(args) -> int:
 def _cmd_report(args) -> int:
     from .report import write_report
 
-    write_report(args.results, args.out or args.results)
+    profile = args.profile
+    if profile is None and DEFAULT_PROFILE.exists():
+        profile = DEFAULT_PROFILE
+    write_report(args.results, args.out or args.results, profile)
     return 0
 
 
@@ -147,6 +152,8 @@ def main(argv: list[str] | None = None) -> int:
     p = sub.add_parser("report", help="tables and figures from evaluation results")
     p.add_argument("--results", required=True, type=Path)
     p.add_argument("--out", type=Path)
+    p.add_argument("--profile", type=Path, default=None,
+                   help=f"data profile JSON for the second figure (default: {DEFAULT_PROFILE} if it exists)")
     p.set_defaults(fn=_cmd_report)
 
     p = sub.add_parser("train", help="train and save the detector")
