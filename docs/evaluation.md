@@ -129,6 +129,54 @@ differ slightly from the tables above. Detection rates for `hgb` with behavioura
   --out results/v2/label_check/off`, the same with `configs/label_check.toml` and `--out results/v2/label_check/on`,
   then `python scripts/label_check_table.py`. Each run takes about 8.5 minutes on the Mac.
 
+## Per-destination context features
+
+Each flow gets five features describing the flows its destination received in the 1 s and 10 s before it
+started: counts, distinct source ports and IPs, and the share starting with a SYN (`src/ddos_detection/context.py`).
+They are computed from all 50,063,112 flows of day 01-12, not only the sample, and from earlier flows only. The
+grid ran for `hgb` with and without them (`configs/context.toml`; results in `results/v2/context/evaluation/`).
+
+| | Attack flows caught, behavioural | behavioural + context | Benign flagged, behavioural | behavioural + context |
+| --- | ---: | ---: | ---: | ---: |
+| Random split | 90.1% | 99.98% | 4 of 11,373 | 14 of 11,373 |
+| Attack type unseen | 89.6% | 99.97% | at most 1 of 17,059 per fold | at most 20 of 17,059 per fold |
+| Later in the day | 43.3% | 99.7% | 25 of 29,344 | 13 of 29,344 |
+
+Per attack type, the flows that per-flow features can't separate become separable. Unseen, SYN goes from
+38.7% to 100.0%, UDP-lag from 54.2% to 99.9% and WebDDoS from 4.1% to 90.0%. Later in the day, SYN goes from
+9.8% to 100.0%.
+
+**Don't read this as "DDoS solved".** The lab makes rate features easy:
+
+- every attack hits one victim, 192.168.50.1, at tens of thousands of flows per 10 s (median 64,861 before a SYN
+  flow), while the median benign flow's destination received 4 flows in the 10 s before it
+  ([context_profile.csv](../results/v2/context/context_profile.csv)). WebDDoS is the exception (median 11);
+- almost every attack flow comes from one source IP, 172.16.0.5, so the distinct-source feature carries no
+  information here.
+  A real reflection attack comes from thousands of reflectors, and a real SYN flood often from spoofed sources;
+- in the lab, benign traffic never reaches the rates attacks do. A busy server on a real network can.
+
+The cost shows in benign false alarms when the attack type is unseen. The threshold is still set at 0.1% of
+validation benign flows, but up to 20 of 17,059 test benign flows are flagged in a fold, against at most 1
+without context. At the busiest benign destinations, the DNS resolvers, nothing got worse
+([busiest_benign.md](../results/v2/context/busiest_benign.md)): later in the day, 4.2.2.4 had 2 of 9,119 flows
+flagged without context and 0 with it, and 8.8.8.8 had 0 of 2,197 either way. Benign flows flagged with context
+are at lab hosts (192.168.50.8, .6), not at the resolvers.
+
+**Live and offline values.** Live, a flow's context is computed when it finishes, from flows that have already
+finished, so a flow that is still open is missed. On the 14 fixture captures (141 flows,
+`ddos-detect context compare`), live and offline `ctx_flows_10s` agree for 91.5% of flows. Where they differ, live
+is lower by one flow ([live_vs_offline_fixtures.json](../results/v2/context/live_vs_offline_fixtures.json)). These
+captures are small. The real test is a replay of a CIC-DDoS2019 PCAP (phase 2a), still to come.
+
+The shipped detector (`models/hgb_behavioural_01-12`) is unchanged: context features are not used in it until they
+have been checked on real traffic (phase 2b) and on a CIC PCAP replay.
+
+Commands: `ddos-detect context build data/01-12 --work work/context` (3 min 20 s on the Mac),
+`ddos-detect context augment --samples data/01-12-samples --out data/01-12-samples-context` (34 s),
+`ddos-detect evaluate --data data/01-12-samples-context --config configs/context.toml --out results/v2/context/evaluation`
+(3 min 19 s), `python scripts/context_report.py --data data/01-12-samples-context --out results/v2/context` (29 s).
+
 ## Caveats
 
 - One capture day of one lab testbed. The other day (03-11) and other datasets are not tested yet.

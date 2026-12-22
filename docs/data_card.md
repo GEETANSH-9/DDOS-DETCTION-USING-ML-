@@ -101,5 +101,12 @@ Each finding below is computed on the 277,302-flow sample by `ddos-detect profil
    benign flow. For the other attack types it is under 1%. No per-flow classifier can separate these flows from
    their benign twins; catching them needs context across flows, such as the number of new flows per second to
    one destination (roadmap, phase 3).
+10. **Every attack has one source and one victim.** For every attack type except WebDDoS, 99.8-100% of sampled
+    flows go from 172.16.0.5 to 192.168.50.1. The victim had received a median of 24,335 (NTP) to 224,607 (TFTP)
+    flows in the 10 s before each attack flow, against 4 for the median benign flow's destination. WebDDoS is
+    small and slow: 66.7% of its flows use that pair, with a median of 11 flows in the previous 10 s
+    ([context_profile.csv](../results/v2/context/context_profile.csv)). Rate features towards a destination
+    therefore separate attacks almost perfectly in this lab, and source-diversity features carry no information.
+    Neither holds on a real network.
 
 ![Attack flows identical to at least one benign flow](../results/v2/fig_identical_to_benign.png)
