@@ -25,7 +25,8 @@
 - [ ] **False alarms on real traffic.** Record an hour or two of normal use on your own machine
       (`sudo tcpdump -i en0 -w normal.pcap`), run `ddos-detect replay normal.pcap --model models/hgb_behavioural_01-12`,
       and report flagged flows and incidents per hour.
-- [ ] Dashboard over incidents (replaces v1's Streamlit page that re-logged alerts on every refresh).
+- [x] Dashboard over incidents (replaces v1's Streamlit page that re-logged alerts on every refresh):
+      `ddos-detect dashboard --events FILE`.
 
 ## Phase 3: what per-flow detection cannot do
 
