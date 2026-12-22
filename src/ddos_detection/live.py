@@ -18,10 +18,12 @@ from dataclasses import asdict, dataclass, field
 
 import pandas as pd
 
+from .context import LiveContext
 from .flowmeter import FlowGenerator, iter_packets, parse
 from .flowmeter.flow import ip_str
 from .flowmeter.pcap import RawPacket
 from .model_io import Detector
+from .schema import CONTEXT
 
 
 @dataclass
@@ -97,8 +99,16 @@ class LiveDetector:
 
     def __init__(self, detector: Detector, tracker: IncidentTracker | None = None, idle_emit_s: float = 5.0,
                  flow_timeout_s: float = 120.0, activity_timeout_s: float = 5.0, batch: int = 512,
-                 on_event: Callable[[dict], None] | None = None):
+                 on_event: Callable[[dict], None] | None = None, context: bool | None = None,
+                 on_flow: Callable[[dict], None] | None = None):
+        """context: compute the per-destination context features for every finished flow (context.py). By
+        default only when the detector uses them. on_flow: called with each finished flow's row, context
+        included, before it is scored."""
         self.det = detector
+        if context is None:
+            context = bool(set(CONTEXT) & set(detector.features))
+        self.context = LiveContext() if context else None
+        self.on_flow = on_flow
         self.tracker = tracker or IncidentTracker()
         self.gen = FlowGenerator(int(flow_timeout_s * 1e6), int(activity_timeout_s * 1e6))
         self.idle_emit = int(idle_emit_s * 1e6)
@@ -137,6 +147,10 @@ class LiveDetector:
 
     def _queue(self, flow) -> None:
         row = flow.features()
+        if self.context is not None:
+            row.update(self.context.observe_row(row))
+        if self.on_flow is not None:
+            self.on_flow(row)
         row["_end_us"] = flow.last
         self.pending.append(row)
         if len(self.pending) >= self.batch:

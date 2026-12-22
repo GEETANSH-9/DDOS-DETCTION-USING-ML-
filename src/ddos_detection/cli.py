@@ -11,6 +11,7 @@
     ddos-detect replay       PCAP --model DIR --out EVENTS.jsonl run a capture through the live pipeline
     ddos-detect sniff        IFACE --model DIR                  live capture (needs scapy and root)
     ddos-detect dashboard    --events EVENTS.jsonl              incident dashboard (needs streamlit)
+    ddos-detect context      build|augment|compare ...          per-destination context features
 """
 
 from __future__ import annotations
@@ -127,6 +128,29 @@ def _cmd_sniff(args) -> int:  # pragma: no cover
     return 0
 
 
+def _cmd_context(args) -> int:
+    from . import context
+
+    if args.action == "build":
+        from .io import find_day_files
+
+        info = context.build_index(find_day_files(args.data_dir, args.day), args.work, parallel=args.parallel)
+        print(json.dumps({k: v for k, v in info.items() if k != "segments"}, indent=2))
+    elif args.action == "augment":
+        context.augment_samples(context.ContextIndex.load(args.work), args.samples, args.out, day=args.day)
+    else:
+        from .model_io import load_detector
+
+        det = load_detector(args.model)
+        res = [context.compare_live_offline(p, det, **_live_kwargs(args)) for p in args.pcaps]
+        text = json.dumps(res, indent=2)
+        if args.out:
+            Path(args.out).parent.mkdir(parents=True, exist_ok=True)
+            Path(args.out).write_text(text + "\n")
+        print(text)
+    return 0
+
+
 def _cmd_dashboard(args) -> int:  # pragma: no cover - starts a server
     from .dashboard import launch
 
@@ -210,6 +234,24 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--out", type=Path)
     _add_live_options(p)
     p.set_defaults(fn=_cmd_sniff)
+
+    p = sub.add_parser("context", help="per-destination context features: build | augment | compare")
+    csub = p.add_subparsers(dest="action", required=True)
+    c = csub.add_parser("build", help="stream the full CSVs once into work/context/index.npz")
+    c.add_argument("data_dir", type=Path)
+    c.add_argument("--day", default="01-12")
+    c.add_argument("--work", default=Path("work/context"), type=Path)
+    c.add_argument("--parallel", type=int, default=4)
+    c = csub.add_parser("augment", help="add the context columns to a sample folder")
+    c.add_argument("--work", default=Path("work/context"), type=Path)
+    c.add_argument("--samples", required=True, type=Path)
+    c.add_argument("--out", required=True, type=Path)
+    c.add_argument("--day", default="01-12")
+    c = csub.add_parser("compare", help="live against offline context values on replayed captures")
+    c.add_argument("pcaps", nargs="+", type=Path)
+    c.add_argument("--out", type=Path)
+    _add_live_options(c)
+    p.set_defaults(fn=_cmd_context)
 
     p = sub.add_parser("dashboard", help="incident dashboard over replay/sniff events (pip install -e .[dashboard])")
     p.add_argument("--events", required=True, type=Path)
