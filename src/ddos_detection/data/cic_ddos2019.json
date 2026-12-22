@@ -162,7 +162,29 @@
             "WebDDoS": 439
           }
         }
-      ]
+      ],
+      "pcaps": {
+        "folder": "PCAP-01-12",
+        "archive": "PCAP-01-12_0-0249 (files 0-249 of the day's tcpdump rotation; capture clock UTC, CSV clock UTC-4)",
+        "files_used": [
+          {
+            "name": "SAT-01-12-2018_0",
+            "bytes": 200000255,
+            "sha256": "f80ca56329edf45129cd924ad0bd09edcac027cb4568177f0b1c113ce31adaf0",
+            "packets": 267138,
+            "first_packet_utc": "2018-12-01 13:17:10.711517",
+            "last_packet_utc": "2018-12-01 14:36:06.133219"
+          },
+          {
+            "name": "SAT-01-12-2018_050",
+            "bytes": 200000018,
+            "sha256": "bb3002bdd4056473279f7544c50b6ce243f5b463213725ea445f98edfe3fb4a9",
+            "packets": 404062,
+            "first_packet_utc": "2018-12-01 14:38:07.079532",
+            "last_packet_utc": "2018-12-01 14:38:09.911192"
+          }
+        ]
+      }
     },
     "03-11": {
       "folder": "CSV-03-11",
