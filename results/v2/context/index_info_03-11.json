@@ -1,0 +1,136 @@
+{
+  "files": [
+    "LDAP.csv",
+    "MSSQL.csv",
+    "NetBIOS.csv",
+    "Portmap.csv",
+    "Syn.csv",
+    "UDP.csv",
+    "UDPLag.csv"
+  ],
+  "flows": 20364525,
+  "skipped_malformed": 0,
+  "destinations": 1286,
+  "segments": [
+    {
+      "file": "LDAP.csv",
+      "segment": "LDAP.seg0.npz",
+      "rows": 1056526,
+      "skipped": 0
+    },
+    {
+      "file": "LDAP.csv",
+      "segment": "LDAP.seg1.npz",
+      "rows": 1056708,
+      "skipped": 0
+    },
+    {
+      "file": "MSSQL.csv",
+      "segment": "MSSQL.seg0.npz",
+      "rows": 1156152,
+      "skipped": 0
+    },
+    {
+      "file": "MSSQL.csv",
+      "segment": "MSSQL.seg1.npz",
+      "rows": 1154069,
+      "skipped": 0
+    },
+    {
+      "file": "MSSQL.csv",
+      "segment": "MSSQL.seg2.npz",
+      "rows": 1155350,
+      "skipped": 0
+    },
+    {
+      "file": "MSSQL.csv",
+      "segment": "MSSQL.seg3.npz",
+      "rows": 1155687,
+      "skipped": 0
+    },
+    {
+      "file": "MSSQL.csv",
+      "segment": "MSSQL.seg4.npz",
+      "rows": 1154528,
+      "skipped": 0
+    },
+    {
+      "file": "NetBIOS.csv",
+      "segment": "NetBIOS.seg0.npz",
+      "rows": 1153932,
+      "skipped": 0
+    },
+    {
+      "file": "NetBIOS.csv",
+      "segment": "NetBIOS.seg1.npz",
+      "rows": 1150083,
+      "skipped": 0
+    },
+    {
+      "file": "NetBIOS.csv",
+      "segment": "NetBIOS.seg2.npz",
+      "rows": 1151884,
+      "skipped": 0
+    },
+    {
+      "file": "Portmap.csv",
+      "segment": "Portmap.seg0.npz",
+      "rows": 191694,
+      "skipped": 0
+    },
+    {
+      "file": "Syn.csv",
+      "segment": "Syn.seg0.npz",
+      "rows": 1068668,
+      "skipped": 0
+    },
+    {
+      "file": "Syn.csv",
+      "segment": "Syn.seg1.npz",
+      "rows": 1071302,
+      "skipped": 0
+    },
+    {
+      "file": "Syn.csv",
+      "segment": "Syn.seg2.npz",
+      "rows": 1090493,
+      "skipped": 0
+    },
+    {
+      "file": "Syn.csv",
+      "segment": "Syn.seg3.npz",
+      "rows": 1090078,
+      "skipped": 0
+    },
+    {
+      "file": "UDP.csv",
+      "segment": "UDP.seg0.npz",
+      "rows": 946520,
+      "skipped": 0
+    },
+    {
+      "file": "UDP.csv",
+      "segment": "UDP.seg1.npz",
+      "rows": 945820,
+      "skipped": 0
+    },
+    {
+      "file": "UDP.csv",
+      "segment": "UDP.seg2.npz",
+      "rows": 946117,
+      "skipped": 0
+    },
+    {
+      "file": "UDP.csv",
+      "segment": "UDP.seg3.npz",
+      "rows": 943749,
+      "skipped": 0
+    },
+    {
+      "file": "UDPLag.csv",
+      "segment": "UDPLag.seg0.npz",
+      "rows": 725165,
+      "skipped": 0
+    }
+  ]
+}
