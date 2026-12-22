@@ -85,6 +85,14 @@ make evaluate report train
 
 `ddos-detect sniff en0 --model ...` captures live traffic (needs `pip install scapy` and root).
 
+The incident dashboard reads the events that `replay` and `sniff` write. It shows open and closed incidents, flagged
+flows per destination over time, and counters. It replaces v1's Streamlit page:
+
+```bash
+pip install -e ".[dashboard]"
+ddos-detect dashboard --events incidents.jsonl     # http://localhost:8501
+```
+
 ## Reproducing
 
 The published results were re-run from the raw CSVs on a second machine: macOS 27.2 (Apple silicon, 8 GB),
@@ -115,6 +123,7 @@ src/ddos_detection/
   train.py, model_io.py   training and safe saving/loading
   flowmeter/        pcap reader and CICFlowMeter-compatible flow features
   live.py           live/replay pipeline and incidents
+  dashboard.py      Streamlit incident dashboard over replay/sniff events
 configs/            evaluation grid
 results/v2/         evaluation outputs, data profile, figures
 models/             trained detector and its card

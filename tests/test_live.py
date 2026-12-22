@@ -64,3 +64,11 @@ def test_cli_extract_and_replay(tmp_path, detector):
     assert main(["replay", str(pcap), "--model", str(tmp_path / "m"), "--out", str(tmp_path / "ev.jsonl")]) == 0
     assert main(["score", "--model", str(tmp_path / "m"), str(tmp_path / "flows.csv"),
                  "--out", str(tmp_path / "scored.csv")]) == 0
+
+
+def test_flagged_events_count_every_flagged_flow(detector):
+    res = live.replay(PCAPS / "bgp-4byte-asn.pcap", detector, idle_emit_s=1.0)
+    flagged = [e for e in res["events"] if e["event"] == "flagged"]
+    assert sum(sum(e["counts"].values()) for e in flagged) == res["flows_flagged"]
+    times = [e["ts_us"] for e in flagged]
+    assert times == sorted(times)

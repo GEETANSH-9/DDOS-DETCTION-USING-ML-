@@ -4,6 +4,9 @@ v1 printed one alert line per flow on every refresh (one run logged a single flo
 flagged flows are grouped by destination into incidents: an incident opens when `min_flows` flagged flows
 to one destination arrive within `window_s`, and closes after `quiet_s` without new flagged flows. Each
 incident is reported once when it opens and once when it closes.
+
+Between those, a compact `flagged` event is written at most once per second of traffic: the number of flagged
+flows per destination since the previous one. The dashboard draws flagged flows over time from these.
 """
 
 from __future__ import annotations
@@ -104,6 +107,8 @@ class LiveDetector:
         self.on_event = on_event or (lambda e: None)
         self.stats = {"packets": 0, "flows_scored": 0, "flows_flagged": 0, "incidents": 0}
         self._last_sweep = None
+        self._flagged_since: dict[str, int] = defaultdict(int)
+        self._last_ts = 0
 
     def _emit(self, events: Iterable[dict]) -> None:
         for e in events:
@@ -120,9 +125,15 @@ class LiveDetector:
         for row, (_, s) in zip(self.pending, scored.iterrows(), strict=True):
             if s["alert"]:
                 self.stats["flows_flagged"] += 1
+                self._flagged_since[row["Destination IP"]] += 1
                 self._emit(self.tracker.flagged(row["Destination IP"], row["Source IP"], row["_end_us"],
                                                 float(s["attack_score"])))
         self.pending.clear()
+
+    def _emit_flagged_counts(self, ts_us: int) -> None:
+        if self._flagged_since:
+            self.on_event({"event": "flagged", "ts_us": ts_us, "counts": dict(self._flagged_since)})
+            self._flagged_since.clear()
 
     def _queue(self, flow) -> None:
         row = flow.features()
@@ -136,6 +147,7 @@ class LiveDetector:
         if p is None:
             return
         self.stats["packets"] += 1
+        self._last_ts = p.ts
         self.tracker.count_packet(ip_str(p.dst), p.ts)
         done = self.gen.add(p)
         if done is not None:
@@ -145,12 +157,14 @@ class LiveDetector:
             for f in self.gen.expire_idle(p.ts, self.idle_emit) + self.gen.expire(p.ts):
                 self._queue(f)
             self._score_pending()
+            self._emit_flagged_counts(p.ts)
             self._emit(self.tracker.close_quiet(p.ts))
 
     def finish(self) -> dict:
         for f in self.gen.flush():
             self._queue(f)
         self._score_pending()
+        self._emit_flagged_counts(self._last_ts)
         self._emit(self.tracker.close_quiet(0, force=True))
         return dict(self.stats)
 
