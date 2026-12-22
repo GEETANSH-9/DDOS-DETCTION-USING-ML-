@@ -90,7 +90,9 @@ Each finding below is computed on the 277,302-flow sample by `ddos-detect profil
    at 13:30:30.7. All of those flows are TCP, 99.98% start with a SYN packet, all go from 172.16.0.5 to
    192.168.50.1, and 78.0% have exactly the same 59 behavioural feature values as a flow labelled `Syn`. The
    remaining 13.4% (before 13:29) are 99.4% UDP, as a UDP-lag attack should be. Results reported for "UDP-lag"
-   are therefore mostly results on SYN-flood traffic.
+   are therefore mostly results on SYN-flood traffic. The evaluation option `relabel_udplag_as_syn_from` relabels
+   them; with it, the remaining UDP-lag flows are caught 99.4% of the time unseen, and the SYN flood 18.1%
+   ([evaluation.md](evaluation.md#udp-lag-label-check)).
 8. **Many flows are exact duplicates** in the 59 behavioural features: 99.1% of NetBIOS, 99.0% of LDAP and
    94.2% of DNS flows repeat an earlier flow of the same label, against 21.4% of benign flows. A random split
    therefore puts copies of training flows in the test set (65.0% of test flows with behavioural features).
