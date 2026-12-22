@@ -51,9 +51,32 @@ Not reproduced on purpose: the header-length columns, which CICFlowMeter-V3 corr
    without Java; CI also rebuilds the Java reference and re-runs the comparison.
 2. **Against tcpdump's decoding.** Ports, TCP flags and payload lengths of 827 TCP packets and 201 UDP packets in
    7 captures match the expected outputs shipped with tcpdump's tests.
-3. **Not done yet: against the CSVs themselves.** This needs one of CIC-DDoS2019's original PCAP files: extract
-   its flows, match them to CSV rows by Flow ID and start time, and compare the 59 model features. See the
-   roadmap.
+3. **Against the CSVs themselves.** `ddos-detect parity` extracts the flows of an original CIC-DDoS2019 PCAP,
+   finds the clock offset by trying -12 h to +14 h in 15-minute steps, matches flows to the published CSV rows on
+   Flow ID and start time (within 1 ms, one to one) and compares every column. Two files of day 01-12 were
+   checked (SHA-256 in the dataset registry): `SAT-01-12-2018_0` (79 minutes of mostly benign traffic before the
+   NTP attack) and `SAT-01-12-2018_050` (3 s inside the NTP attack). The CSV clock is the capture's UTC minus
+   exactly 4 hours; no other offset matches more than one flow.
+
+   | | `SAT-01-12-2018_0` | `SAT-01-12-2018_050` |
+   | --- | ---: | ---: |
+   | Packets / flows extracted | 267,138 / 15,959 | 404,062 / 6,323 |
+   | CSV rows in the capture's time range | 15,884 | 6,327 |
+   | Matched | 15,837 (99.7%) | 6,323 (99.9%) |
+   | Lowest agreement over the 59 behavioural features | 99.85% | 99.98% |
+   | TCP and UDP flows with any behavioural difference | 0 of 15,734 | 0 of 6,320 |
+   | Protocol-0 flows with a behavioural difference | 23 of 103 | 1 of 3 |
+   | Header-length columns (corrupt in the CSVs for UDP) | 68-69% | 5-100% |
+
+   Every TCP and UDP flow matched agrees with the CSV on all 59 behavioural features. The differences are all in
+   protocol-0 flows, which here are ICMP between the attacker (172.16.0.5) and the victim (192.168.50.1): echo
+   requests and replies, each captured twice, and "destination unreachable" messages. The CSV makes an echo
+   exchange a flow of its own (for example 4 packets over 160 µs), while our extractor adds an unreachable
+   message 44 s later to the same flow and sometimes starts it from the other side. The rule CICFlowMeter used
+   for these flows is not settled yet. The extractor is unchanged, and protocol-0 flows are 0.6% of the sample
+   (1,635 flows). Unmatched CSV rows are mostly protocol 0 too (36 of 47 in the first file). Results:
+   [`results/v2/parity/`](../results/v2/parity/). Each run takes 4-5 minutes, most of it streaming the 22 GB of
+   CSVs.
 
 ## Known differences in live use
 
