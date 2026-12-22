@@ -27,10 +27,11 @@ def _cmd_evaluate(args) -> int:
     from .config import load_config
     from .evaluate import data_summary, evaluate, save_results
     from .io import read_day
+    from .labels import apply_label_options
 
     cfg = load_config(args.config)
     ev = cfg["evaluation"]
-    df = read_day(args.data, ev.get("day", "01-12"))
+    df = apply_label_options(read_day(args.data, ev.get("day", "01-12")), ev)
     runs = cfg["runs"]
     if args.only:
         runs = [r for r in runs if r.label in args.only]

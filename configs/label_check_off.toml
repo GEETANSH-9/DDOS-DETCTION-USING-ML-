@@ -1,0 +1,17 @@
+# Phase 3c: the UDP-lag label check, option OFF (default labels). See configs/label_check.toml.
+
+[evaluation]
+day = "01-12"
+seed = 42
+target_fpr = 0.001
+
+[[run]]
+protocol = "leave_one_attack_out"
+models = ["hgb", "rf_v1", "logreg"]
+feature_sets = ["behavioural"]
+
+[[run]]
+protocol = "temporal"
+params = { cutoff = "2018-12-01 13:04:45.92" }
+models = ["hgb", "rf_v1", "logreg"]
+feature_sets = ["behavioural"]
