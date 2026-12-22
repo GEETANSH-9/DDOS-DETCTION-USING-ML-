@@ -57,8 +57,12 @@ V1_23 = (
     "Packet Length Variance", "URG Flag Count", "SYN Flag Count", "ACK Flag Count", "Fwd Packets/s",
 )
 
+# Per-destination context features (context.py): computed across flows, from earlier flows only.
+CONTEXT = ("ctx_flows_1s", "ctx_flows_10s", "ctx_src_ports_10s", "ctx_src_ips_10s", "ctx_syn_share_10s")
+
 FEATURE_SETS: dict[str, tuple[str, ...]] = {
     "behavioural": BEHAVIOURAL,
+    "behavioural+context": BEHAVIOURAL + CONTEXT,
     "behavioural+protocol": BEHAVIOURAL + (PROTOCOL,),
     "v1_23": V1_23,
 }

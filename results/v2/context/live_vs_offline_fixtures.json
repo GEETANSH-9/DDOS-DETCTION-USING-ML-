@@ -1,0 +1,520 @@
+[
+  {
+    "capture": "bgp-4byte-asn.pcap",
+    "packets": 79,
+    "flows": 8,
+    "features": {
+      "ctx_flows_1s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      },
+      "ctx_flows_10s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      },
+      "ctx_src_ports_10s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      },
+      "ctx_src_ips_10s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      },
+      "ctx_syn_share_10s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      }
+    }
+  },
+  {
+    "capture": "edns-opts.pcap",
+    "packets": 42,
+    "flows": 1,
+    "features": {
+      "ctx_flows_1s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      },
+      "ctx_flows_10s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      },
+      "ctx_src_ports_10s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      },
+      "ctx_src_ips_10s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      },
+      "ctx_syn_share_10s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      }
+    }
+  },
+  {
+    "capture": "ldp-common-session.pcap",
+    "packets": 22,
+    "flows": 5,
+    "features": {
+      "ctx_flows_1s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      },
+      "ctx_flows_10s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      },
+      "ctx_src_ports_10s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      },
+      "ctx_src_ips_10s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      },
+      "ctx_syn_share_10s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      }
+    }
+  },
+  {
+    "capture": "mptcp-v0.pcap",
+    "packets": 264,
+    "flows": 3,
+    "features": {
+      "ctx_flows_1s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      },
+      "ctx_flows_10s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      },
+      "ctx_src_ports_10s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      },
+      "ctx_src_ips_10s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      },
+      "ctx_syn_share_10s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      }
+    }
+  },
+  {
+    "capture": "ntp-control.pcap",
+    "packets": 21,
+    "flows": 2,
+    "features": {
+      "ctx_flows_1s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      },
+      "ctx_flows_10s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      },
+      "ctx_src_ports_10s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      },
+      "ctx_src_ips_10s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      },
+      "ctx_syn_share_10s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      }
+    }
+  },
+  {
+    "capture": "of10_s4810.pcap",
+    "packets": 137,
+    "flows": 4,
+    "features": {
+      "ctx_flows_1s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      },
+      "ctx_flows_10s": {
+        "equal_share": 0.5,
+        "mean_abs_diff": 0.5,
+        "max_abs_diff": 1.0,
+        "live_lower_share": 0.5
+      },
+      "ctx_src_ports_10s": {
+        "equal_share": 0.5,
+        "mean_abs_diff": 0.5,
+        "max_abs_diff": 1.0,
+        "live_lower_share": 0.5
+      },
+      "ctx_src_ips_10s": {
+        "equal_share": 0.75,
+        "mean_abs_diff": 0.25,
+        "max_abs_diff": 1.0,
+        "live_lower_share": 0.25
+      },
+      "ctx_syn_share_10s": {
+        "equal_share": 0.75,
+        "mean_abs_diff": 0.25,
+        "max_abs_diff": 1.0,
+        "live_lower_share": 0.25
+      }
+    }
+  },
+  {
+    "capture": "of13_ericsson.pcapng",
+    "packets": 174,
+    "flows": 41,
+    "features": {
+      "ctx_flows_1s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      },
+      "ctx_flows_10s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      },
+      "ctx_src_ports_10s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      },
+      "ctx_src_ips_10s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      },
+      "ctx_syn_share_10s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      }
+    }
+  },
+  {
+    "capture": "pptp.pcap",
+    "packets": 23,
+    "flows": 3,
+    "features": {
+      "ctx_flows_1s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      },
+      "ctx_flows_10s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      },
+      "ctx_src_ports_10s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      },
+      "ctx_src_ips_10s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      },
+      "ctx_syn_share_10s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      }
+    }
+  },
+  {
+    "capture": "quic_handshake.pcap",
+    "packets": 18,
+    "flows": 2,
+    "features": {
+      "ctx_flows_1s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      },
+      "ctx_flows_10s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      },
+      "ctx_src_ports_10s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      },
+      "ctx_src_ips_10s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      },
+      "ctx_syn_share_10s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      }
+    }
+  },
+  {
+    "capture": "resp_1_benchmark.pcap",
+    "packets": 150,
+    "flows": 30,
+    "features": {
+      "ctx_flows_1s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      },
+      "ctx_flows_10s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      },
+      "ctx_src_ports_10s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      },
+      "ctx_src_ips_10s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      },
+      "ctx_syn_share_10s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      }
+    }
+  },
+  {
+    "capture": "resp_3_malicious.pcap",
+    "packets": 163,
+    "flows": 35,
+    "features": {
+      "ctx_flows_1s": {
+        "equal_share": 0.9142857142857143,
+        "mean_abs_diff": 0.08571428571428572,
+        "max_abs_diff": 1.0,
+        "live_lower_share": 0.08571428571428572
+      },
+      "ctx_flows_10s": {
+        "equal_share": 0.7142857142857143,
+        "mean_abs_diff": 0.2857142857142857,
+        "max_abs_diff": 1.0,
+        "live_lower_share": 0.2857142857142857
+      },
+      "ctx_src_ports_10s": {
+        "equal_share": 0.7142857142857143,
+        "mean_abs_diff": 0.2857142857142857,
+        "max_abs_diff": 1.0,
+        "live_lower_share": 0.2857142857142857
+      },
+      "ctx_src_ips_10s": {
+        "equal_share": 0.9714285714285714,
+        "mean_abs_diff": 0.02857142857142857,
+        "max_abs_diff": 1.0,
+        "live_lower_share": 0.02857142857142857
+      },
+      "ctx_syn_share_10s": {
+        "equal_share": 0.7142857142857143,
+        "mean_abs_diff": 0.08104411461554319,
+        "max_abs_diff": 1.0,
+        "live_lower_share": 0.02857142857142857
+      }
+    }
+  },
+  {
+    "capture": "ssh.pcap",
+    "packets": 54,
+    "flows": 4,
+    "features": {
+      "ctx_flows_1s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      },
+      "ctx_flows_10s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      },
+      "ctx_src_ports_10s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      },
+      "ctx_src_ips_10s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      },
+      "ctx_syn_share_10s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      }
+    }
+  },
+  {
+    "capture": "tftp.pcap",
+    "packets": 7,
+    "flows": 1,
+    "features": {
+      "ctx_flows_1s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      },
+      "ctx_flows_10s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      },
+      "ctx_src_ports_10s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      },
+      "ctx_src_ips_10s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      },
+      "ctx_syn_share_10s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      }
+    }
+  },
+  {
+    "capture": "zmtp1.pcap",
+    "packets": 16,
+    "flows": 2,
+    "features": {
+      "ctx_flows_1s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      },
+      "ctx_flows_10s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      },
+      "ctx_src_ports_10s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      },
+      "ctx_src_ips_10s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      },
+      "ctx_syn_share_10s": {
+        "equal_share": 1.0,
+        "mean_abs_diff": 0.0,
+        "max_abs_diff": 0.0,
+        "live_lower_share": 0.0
+      }
+    }
+  }
+]

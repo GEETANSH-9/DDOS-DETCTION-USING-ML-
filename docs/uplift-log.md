@@ -27,3 +27,5 @@
 2026-12-22 | Phase 3c | phase-3c/label-check | relabel option, configs, comparison script; on/off runs started in background | work/logs/label-check*.log
 2026-12-22 | Phase 3a | phase-3a/context-features | context.py (offline index + live), CLI, feature set, report script, tests (99 pass); full-CSV build waits for free memory | -
 2026-12-22 | Phase 3c | phase-3c/label-check | on/off runs done (8.5 min each); 17,328 flows relabelled; UDP-lag unseen 54.2 -> 99.4%, SYN 38.7 -> 18.1%; documented | results/v2/label_check/on/comparison.md
+2026-12-22 | Phase 3a | phase-3a/context-features | index of 50,063,112 flows built (3 min 20 s), sample augmented, grid run: later in the day 43.3 -> 99.7%, unseen benign worst fold 1 -> 20 of 17,059; shipped model unchanged; 98 tests pass | results/v2/context/
+2026-12-22 | Phase 3a | phase-3a/context-features | live vs offline only on 14 small fixture captures; real replay waits for the 2a PCAP | results/v2/context/live_vs_offline_fixtures.json

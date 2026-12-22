@@ -30,9 +30,10 @@
 
 ## Phase 3: what per-flow detection cannot do
 
-- [ ] **Features across flows.** New flows per second, half-open TCP connections and distinct sources per
-      destination, computed over the full CSVs and in the live pipeline. Target: the SYN-flood, UDP-lag and
-      WebDDoS flows that are identical to benign flows one by one.
+- [x] **Features across flows.** New flows per second, SYN share, distinct source ports and IPs per destination,
+      computed over the full CSVs and in the live pipeline ([evaluation.md](evaluation.md#per-destination-context-features)).
+      In the lab they catch almost everything (later in the day: 43.3% -> 99.7%), but the lab makes rate features
+      easy. Still to do: check them on real traffic and on a CIC PCAP replay before the shipped model uses them.
 - [ ] **Second day.** Download `CSV-03-11` and run the `cross_day` protocol (train 01-12, test 03-11; Portmap is
       new there).
 - [x] **Label check.** Re-run the evaluation with UDP-lag flows from 13:29 onwards treated as SYN, and report
