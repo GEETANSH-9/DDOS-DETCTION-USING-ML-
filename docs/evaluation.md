@@ -101,6 +101,34 @@ Empty cells: that attack type is in the training side of that protocol.
 8. **The protocol number does not matter.** Adding it changes "attack type unseen" from 89.6% to 89.6% and
    "later in the day" from 43.3% to 43.5%.
 
+## UDP-lag label check
+
+Data card finding 7 says most "UDP-lag" flows are really the start of the SYN flood. To test it, the evaluation
+was re-run with the option `relabel_udplag_as_syn_from = "13:29:00"`. It relabels 17,328 of the 20,000 sampled
+UDP-lag flows as Syn. Both sides ran on the same machine (macOS, scikit-learn 1.10.0), so the "off" column can
+differ slightly from the tables above. Detection rates for `hgb` with behavioural features, from
+[results/v2/label_check/on/comparison.md](../results/v2/label_check/on/comparison.md):
+
+| | Attack type unseen, off | on | Later in the day, off | on |
+| --- | ---: | ---: | ---: | ---: |
+| UDP-lag | 54.2% (of 20,000) | 99.4% (of 2,672) | 20.5% | 99.7% |
+| SYN | 38.7% (of 20,000) | 18.1% (of 37,328) | 9.8% | 9.1% |
+| All attacks | 89.6% | 85.4% | 43.3% | 43.3% |
+| Benign flagged | 1 of 17,059 | 7 of 17,059 | 25 of 29,344 | 25 of 29,344 |
+
+- **What is left of UDP-lag is easy to detect.** The 2,672 flows before 13:29 are UDP, as a UDP-lag attack should
+  be, and are caught 99.4% of the time even when no UDP-lag was seen in training. The "hard UDP-lag" result in the
+  tables above is a result on SYN-flood traffic.
+- **The SYN flood is harder than it looked.** With all its flows labelled SYN, an unseen SYN flood is caught 18.1%
+  of the time, not 38.7%. Before relabelling, UDP-lag flows that are really SYN flows were in the training data
+  of the SYN fold. "All attacks" for attack type unseen drops from 89.6% to 85.4% because the hardest fold is now
+  larger.
+- **"Later in the day" doesn't change overall** (43.3%): the same flows are tested, only their labels move.
+- The default labels stay unchanged (`configs/evaluation.toml`). The option is there for anyone who prefers the
+  corrected labels. Commands: `ddos-detect evaluate --data data/01-12-samples --config configs/label_check_off.toml
+  --out results/v2/label_check/off`, the same with `configs/label_check.toml` and `--out results/v2/label_check/on`,
+  then `python scripts/label_check_table.py`. Each run takes about 8.5 minutes on the Mac.
+
 ## Caveats
 
 - One capture day of one lab testbed. The other day (03-11) and other datasets are not tested yet.

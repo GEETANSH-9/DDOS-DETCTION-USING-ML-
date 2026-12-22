@@ -23,3 +23,7 @@
 2026-12-22 | Phase 1 step 3 | phase-1/reproduce-on-mac | evaluation re-run in 11 min 26 s: 132/145 rows identical attack recall, 1 row > 0.5 pt (loao NTP rf_v1 59.2 -> 57.9%; sklearn 1.10.0 vs 1.9.1) | results/v2/reproduce_macos/comparison.md
 2026-12-22 | Phase 1 step 5 | phase-1/reproduce-on-mac | lock file written, README "Reproducing" section added | requirements/lock-py312-macos.txt
 2026-12-22 | Phase 1 step 6 | phase-1/reproduce-on-mac | make reference (Java 21.0.6): all 14 captures match, 28 s | work/logs/reference.log
+2026-12-22 | Phase 2c | phase-2c/incident-dashboard | dashboard + flagged events + tests (81 pass); page served 200 headless; stacked on phase-1; not pushed (gh login) | -
+2026-12-22 | Phase 3c | phase-3c/label-check | relabel option, configs, comparison script; on/off runs started in background | work/logs/label-check*.log
+2026-12-22 | Phase 3a | phase-3a/context-features | context.py (offline index + live), CLI, feature set, report script, tests (99 pass); full-CSV build waits for free memory | -
+2026-12-22 | Phase 3c | phase-3c/label-check | on/off runs done (8.5 min each); 17,328 flows relabelled; UDP-lag unseen 54.2 -> 99.4%, SYN 38.7 -> 18.1%; documented | results/v2/label_check/on/comparison.md

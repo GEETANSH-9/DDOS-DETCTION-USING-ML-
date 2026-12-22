@@ -1,0 +1,61 @@
+run,model,feature_set,group,flagged_off,flagged_on,flows_off,flows_on,share_flagged_off,share_flagged_on
+leave_one_attack_out,hgb,behavioural,DNS,19609,19599,20000,20000,0.98045,0.97995
+leave_one_attack_out,hgb,behavioural,LDAP,19997,19997,20000,20000,0.99985,0.99985
+leave_one_attack_out,hgb,behavioural,MSSQL,20000,20000,20000,20000,1.0,1.0
+leave_one_attack_out,hgb,behavioural,NTP,19446,19389,20000,20000,0.9723,0.96945
+leave_one_attack_out,hgb,behavioural,NetBIOS,19935,19931,20000,20000,0.99675,0.99655
+leave_one_attack_out,hgb,behavioural,SNMP,19991,19991,20000,20000,0.99955,0.99955
+leave_one_attack_out,hgb,behavioural,SSDP,19991,19991,20000,20000,0.99955,0.99955
+leave_one_attack_out,hgb,behavioural,SYN,7749,6758,20000,37328,0.38745,0.181044
+leave_one_attack_out,hgb,behavioural,TFTP,19866,19866,20000,20000,0.9933,0.9933
+leave_one_attack_out,hgb,behavioural,UDP,19990,19990,20000,20000,0.9995,0.9995
+leave_one_attack_out,hgb,behavioural,UDP-lag,10837,2655,20000,2672,0.54185,0.993638
+leave_one_attack_out,hgb,behavioural,WebDDoS,18,21,439,439,0.0410023,0.047836
+leave_one_attack_out,hgb,behavioural,all attacks,197429,188188,220439,220439,0.8956173816792854,0.8536964874636521
+leave_one_attack_out,hgb,behavioural,benign flagged,1,7,17059,17059,5.86200832405182e-05,0.0004103405826836274
+leave_one_attack_out,logreg,behavioural,DNS,19634,19653,20000,20000,0.9817,0.98265
+leave_one_attack_out,logreg,behavioural,LDAP,19997,19997,20000,20000,0.99985,0.99985
+leave_one_attack_out,logreg,behavioural,MSSQL,19998,19999,20000,20000,0.9999,0.99995
+leave_one_attack_out,logreg,behavioural,NTP,7634,7651,20000,20000,0.3817,0.38255
+leave_one_attack_out,logreg,behavioural,NetBIOS,17329,17330,20000,20000,0.86645,0.8665
+leave_one_attack_out,logreg,behavioural,SNMP,19877,19877,20000,20000,0.99385,0.99385
+leave_one_attack_out,logreg,behavioural,SSDP,19981,19986,20000,20000,0.99905,0.9993
+leave_one_attack_out,logreg,behavioural,SYN,5912,23,20000,37328,0.2956,0.000616159
+leave_one_attack_out,logreg,behavioural,TFTP,9322,9324,20000,20000,0.4661,0.4662
+leave_one_attack_out,logreg,behavioural,UDP,19963,19963,20000,20000,0.99815,0.99815
+leave_one_attack_out,logreg,behavioural,UDP-lag,7767,2641,20000,2672,0.38835,0.988398
+leave_one_attack_out,logreg,behavioural,WebDDoS,0,0,439,439,0.0,0.0
+leave_one_attack_out,logreg,behavioural,all attacks,167414,156444,220439,220439,0.7594572648215606,0.7096929309242013
+leave_one_attack_out,logreg,behavioural,benign flagged,15,20,17059,17059,0.000879301248607773,0.001172401664810364
+leave_one_attack_out,rf_v1,behavioural,DNS,19452,19450,20000,20000,0.9726,0.9725
+leave_one_attack_out,rf_v1,behavioural,LDAP,19996,19986,20000,20000,0.9998,0.9993
+leave_one_attack_out,rf_v1,behavioural,MSSQL,19986,19986,20000,20000,0.9993,0.9993
+leave_one_attack_out,rf_v1,behavioural,NTP,11575,7006,20000,20000,0.57875,0.3503
+leave_one_attack_out,rf_v1,behavioural,NetBIOS,19081,19054,20000,20000,0.95405,0.9527
+leave_one_attack_out,rf_v1,behavioural,SNMP,19985,19989,20000,20000,0.99925,0.99945
+leave_one_attack_out,rf_v1,behavioural,SSDP,19982,19984,20000,20000,0.9991,0.9992
+leave_one_attack_out,rf_v1,behavioural,SYN,6073,8199,20000,37328,0.30365,0.219647
+leave_one_attack_out,rf_v1,behavioural,TFTP,9368,9366,20000,20000,0.4684,0.4683
+leave_one_attack_out,rf_v1,behavioural,UDP,19982,19982,20000,20000,0.9991,0.9991
+leave_one_attack_out,rf_v1,behavioural,UDP-lag,7309,2643,20000,2672,0.36545,0.989147
+leave_one_attack_out,rf_v1,behavioural,WebDDoS,0,0,439,439,0.0,0.0
+leave_one_attack_out,rf_v1,behavioural,all attacks,172789,165645,220439,220439,0.7838404275105585,0.7514323690454049
+leave_one_attack_out,rf_v1,behavioural,benign flagged,0,6,17059,17059,0.0,0.0003517204994431092
+temporal,hgb,behavioural,SYN,1966,3413,20000,37328,0.0983,0.0914327
+temporal,hgb,behavioural,TFTP,19834,19834,20000,20000,0.9917,0.9917
+temporal,hgb,behavioural,UDP-lag,4110,2663,20000,2672,0.2055,0.996632
+temporal,hgb,behavioural,WebDDoS,242,242,439,439,0.551253,0.551253
+temporal,hgb,behavioural,all attacks,26152,26152,60439,60439,0.43270073958867616,0.43270073958867616
+temporal,hgb,behavioural,benign flagged,25,25,29344,29344,0.0008519629225736096,0.0008519629225736096
+temporal,logreg,behavioural,SYN,0,0,20000,37328,0.0,0.0
+temporal,logreg,behavioural,TFTP,10614,10614,20000,20000,0.5307,0.5307
+temporal,logreg,behavioural,UDP-lag,2643,2643,20000,2672,0.13215,0.989147
+temporal,logreg,behavioural,WebDDoS,0,0,439,439,0.0,0.0
+temporal,logreg,behavioural,all attacks,13257,13257,60439,60439,0.21934512483661212,0.21934512483661212
+temporal,logreg,behavioural,benign flagged,13,13,29344,29344,0.000443020719738277,0.000443020719738277
+temporal,rf_v1,behavioural,SYN,4,5,20000,37328,0.0002,0.000133948
+temporal,rf_v1,behavioural,TFTP,19811,19811,20000,20000,0.99055,0.99055
+temporal,rf_v1,behavioural,UDP-lag,2643,2642,20000,2672,0.13215,0.988772
+temporal,rf_v1,behavioural,WebDDoS,0,0,439,439,0.0,0.0
+temporal,rf_v1,behavioural,all attacks,22458,22458,60439,60439,0.3715812637535366,0.3715812637535366
+temporal,rf_v1,behavioural,benign flagged,13,13,29344,29344,0.000443020719738277,0.000443020719738277

@@ -1,0 +1,23 @@
+# Phase 3c: the UDP-lag label check (docs/data_card.md, finding 7), option ON.
+# "Attack type unseen" and "later in the day" with the same settings as configs/evaluation.toml, but the flows
+# labelled UDP-lag from 13:29:00 on are relabelled as Syn. configs/label_check_off.toml is the same without it.
+#   ddos-detect evaluate --data data/01-12-samples --config configs/label_check_off.toml --out results/v2/label_check/off
+#   ddos-detect evaluate --data data/01-12-samples --config configs/label_check.toml --out results/v2/label_check/on
+#   python scripts/label_check_table.py
+
+[evaluation]
+day = "01-12"
+seed = 42
+target_fpr = 0.001
+relabel_udplag_as_syn_from = "13:29:00"
+
+[[run]]
+protocol = "leave_one_attack_out"
+models = ["hgb", "rf_v1", "logreg"]
+feature_sets = ["behavioural"]
+
+[[run]]
+protocol = "temporal"
+params = { cutoff = "2018-12-01 13:04:45.92" }
+models = ["hgb", "rf_v1", "logreg"]
+feature_sets = ["behavioural"]
