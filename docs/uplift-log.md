@@ -41,3 +41,4 @@
 2026-12-23 | Phase 3a | phase-3a/context-features | pushed, stacked PR #5, CI green, ready | https://github.com/GEETANSH-9/DDOS-DETCTION-USING-ML-/pull/5
 2026-12-23 | Phase 2a | phase-2a/cic-pcap-parity | pushed, stacked PR #6, CI green (104 tests), ready; ICMP decision asked in PR | https://github.com/GEETANSH-9/DDOS-DETCTION-USING-ML-/pull/6
 2026-12-23 | Phase 3b | phase-3b/day-03-11 | user provided 03-11 (as ~/Desktop/CIC-DDoS2019/03-11); registered 7 files, 20,364,525 flows; sampled (268,769 rows); profiled; cross_day: 99.4% attacks, Portmap 99.9%, benign 6.06% (context 0.63%); 110 tests pass | results/v2/cross_day/
+2026-12-23 | Phase 3b | phase-3b/day-03-11 | pushed, stacked PR #7, CI green, ready | https://github.com/GEETANSH-9/DDOS-DETCTION-USING-ML-/pull/7
