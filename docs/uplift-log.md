@@ -12,3 +12,14 @@
 2026-12-22 | Phase 0 step 2 | v2-upgrade | ~/Desktop/ImprovedDDOS read: commit edddde0 (2026-07-17) changes 5caputerdanalazed.py and requirements.txt; 5 files not in legacy/v1; listed as follow-ups | -
 2026-12-22 | Phase 0 step 3 | v2-upgrade | pandas>=2.1 (241dfde); report --profile + tests, 72 pass (ace07b7) | -
 2026-12-22 | Phase 0 step 4 | v2-upgrade | CLAUDE.md, .claude/settings.json, PR template, runbook, log committed; CLAUDE.local.md ignored | -
+2026-12-22 | Phase 0 step 5 | v2-upgrade | BLOCKED: gh not logged in; branch not pushed, PR body ready in work/pr-body.md | -
+2026-12-22 | Phase 1 step 1-3 | phase-1/reproduce-on-mac | started verify-data + sample rebuild and evaluation in background | work/logs/
+2026-12-22 | Phase 1 step 4 | phase-1/reproduce-on-mac | load_detector self-check passes on scikit-learn 1.10.0 (saved with 1.9.1); no retrain | -
+2026-12-22 | Phase 2a | - | BLOCKED: waiting for a day 01-12 PCAP in ~/Desktop/CIC-DDoS2019/PCAP-01-12/ | -
+2026-12-22 | Phase 2b | - | BLOCKED: waiting for ~/Desktop/normal-traffic.pcap | -
+2026-12-22 | Phase 3b | - | BLOCKED: waiting for ~/Desktop/CIC-DDoS2019/CSV-03-11/ | -
+2026-12-22 | Phase 1 step 1 | phase-1/reproduce-on-mac | verify-data: all 11 CSVs match registered size and SHA-256 (42 s) | work/logs/verify-data.log
+2026-12-22 | Phase 1 step 2 | phase-1/reproduce-on-mac | sample rebuilt from raw CSVs (run 88 s, merge 4 s); all 11 *.sample.csv SHA-256 identical to transferred sample and model card | work/logs/sample-rebuild.log
+2026-12-22 | Phase 1 step 3 | phase-1/reproduce-on-mac | evaluation re-run in 11 min 26 s: 132/145 rows identical attack recall, 1 row > 0.5 pt (loao NTP rf_v1 59.2 -> 57.9%; sklearn 1.10.0 vs 1.9.1) | results/v2/reproduce_macos/comparison.md
+2026-12-22 | Phase 1 step 5 | phase-1/reproduce-on-mac | lock file written, README "Reproducing" section added | requirements/lock-py312-macos.txt
+2026-12-22 | Phase 1 step 6 | phase-1/reproduce-on-mac | make reference (Java 21.0.6): all 14 captures match, 28 s | work/logs/reference.log

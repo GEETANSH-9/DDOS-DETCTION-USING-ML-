@@ -64,7 +64,7 @@ Each finding, with the check behind it: [data card](docs/data_card.md).
 | Live features | computed differently from training | CICFlowMeter-compatible, checked against its Java code |
 | Alerts | one line per flow, re-logged on every refresh | one record per incident and destination |
 | Saved model | pickle that silently changed scores in newer scikit-learn | versions, threshold and a self-check stored with it |
-| Tests | none | 70 tests on real flows and real captures, CI |
+| Tests | none | 72 tests on real flows and real captures, CI |
 
 ## Quick start
 
@@ -84,6 +84,25 @@ make evaluate report train
 ```
 
 `ddos-detect sniff en0 --model ...` captures live traffic (needs `pip install scapy` and root).
+
+## Reproducing
+
+The published results were re-run from the raw CSVs on a second machine: macOS 27.2 (Apple silicon, 8 GB),
+Python 3.12.11, with the versions in [requirements/lock-py312-macos.txt](requirements/lock-py312-macos.txt).
+
+| Step | Command | Time on this Mac | Outcome |
+| --- | --- | ---: | --- |
+| Check the raw data | `ddos-detect verify-data data/01-12 --day 01-12` | 42 s | all 11 files match the registered sizes and SHA-256 |
+| Rebuild the sample | `ddos-detect sample run data/01-12 work/segments --day 01-12 --k 20000 --budget 1e9 --parallel 4`, then `ddos-detect sample merge data/01-12 work/segments work/01-12-samples-rebuilt --day 01-12 --k 20000` | 1 min 32 s | every `*.sample.csv` byte-identical to the published sample (SHA-256 in the model card) |
+| Re-run the evaluation | `ddos-detect evaluate --data data/01-12-samples --config configs/evaluation.toml --out work/eval-mac` (output copied to `results/v2/reproduce_macos/evaluation`) | 11 min 26 s | 132 of 145 rows give identical attack recall, 144 of 145 identical benign false alarms; one row differs by more than 0.5 points ([comparison](results/v2/reproduce_macos/comparison.md)) |
+| Load the saved detector | `python -c "from ddos_detection.model_io import load_detector; load_detector('models/hgb_behavioural_01-12')"` | 7 s | self-check passes with scikit-learn 1.10.0 (saved with 1.9.1) |
+| Java reference check | `make reference` (Java 21) | 28 s | all 14 captures match CICFlowMeter's Java code |
+
+The comparison is written by `python scripts/compare_eval.py results/v2/evaluation
+results/v2/reproduce_macos/evaluation --out results/v2/reproduce_macos`. The published run used scikit-learn 1.9.1,
+Python 3.13 and Linux on x86-64, so exact equality was not expected. Of the 13 rows whose attack recall differs, 8 are the random forest
+(`rf_v1`). The largest difference is attack type unseen, NTP, `rf_v1`: 59.2% against 57.9%. The headline rows (random
+split and later in the day, `hgb`) agree to 0.01 points. The published results are kept.
 
 ## Layout
 

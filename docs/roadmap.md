@@ -5,6 +5,8 @@
 - [x] Audit v1 on all 11 day-1 files ([audit_v1.md](audit_v1.md)).
 - [x] Python package, CLI, configs, tests on real data, CI.
 - [x] Reproducible sample of all 11 files with every column; dataset registry with SHA-256.
+- [x] Reproduced from the raw CSVs on a second machine (macOS, Python 3.12), versions locked in
+      `requirements/lock-py312-macos.txt`; see "Reproducing" in the README.
 - [x] Data-quality profile: corrupt header lengths, permuted flag columns, mislabelled UDP-lag, flows
       identical to benign ([data_card.md](data_card.md)).
 - [x] Four evaluation protocols at a fixed false-alarm budget, three models, two baselines
