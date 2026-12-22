@@ -1,0 +1,76 @@
+[
+  {
+    "capture": "SAT-01-12-2018_0",
+    "packets": 263612,
+    "flows": 22532,
+    "features": {
+      "ctx_flows_1s": {
+        "equal_share": 0.9131457482691283,
+        "mean_abs_diff": 0.17992188886916385,
+        "max_abs_diff": 20.0,
+        "live_lower_share": 0.08685425173087165
+      },
+      "ctx_flows_10s": {
+        "equal_share": 0.8478608201668738,
+        "mean_abs_diff": 0.4079531333214983,
+        "max_abs_diff": 26.0,
+        "live_lower_share": 0.15213917983312622
+      },
+      "ctx_src_ports_10s": {
+        "equal_share": 0.8885141132611397,
+        "mean_abs_diff": 0.23948162613172377,
+        "max_abs_diff": 26.0,
+        "live_lower_share": 0.11148588673886028
+      },
+      "ctx_src_ips_10s": {
+        "equal_share": 0.9610775785549441,
+        "mean_abs_diff": 0.05250310669270371,
+        "max_abs_diff": 7.0,
+        "live_lower_share": 0.03892242144505592
+      },
+      "ctx_syn_share_10s": {
+        "equal_share": 0.9170956861352743,
+        "mean_abs_diff": 0.026362514492998024,
+        "max_abs_diff": 1.0,
+        "live_lower_share": 0.05729628972128528
+      }
+    }
+  },
+  {
+    "capture": "SAT-01-12-2018_050",
+    "packets": 404061,
+    "flows": 6323,
+    "features": {
+      "ctx_flows_1s": {
+        "equal_share": 0.9998418472244188,
+        "mean_abs_diff": 0.36122093942748695,
+        "max_abs_diff": 2284.0,
+        "live_lower_share": 0.00015815277558121145
+      },
+      "ctx_flows_10s": {
+        "equal_share": 0.9998418472244188,
+        "mean_abs_diff": 0.6425747271864621,
+        "max_abs_diff": 4063.0,
+        "live_lower_share": 0.00015815277558121145
+      },
+      "ctx_src_ports_10s": {
+        "equal_share": 0.9998418472244188,
+        "mean_abs_diff": 0.08097422109758026,
+        "max_abs_diff": 512.0,
+        "live_lower_share": 0.00015815277558121145
+      },
+      "ctx_src_ips_10s": {
+        "equal_share": 0.9998418472244188,
+        "mean_abs_diff": 0.00015815277558121145,
+        "max_abs_diff": 1.0,
+        "live_lower_share": 0.00015815277558121145
+      },
+      "ctx_syn_share_10s": {
+        "equal_share": 0.9998418472244188,
+        "mean_abs_diff": 0.00015815277558121145,
+        "max_abs_diff": 1.0,
+        "live_lower_share": 0.0
+      }
+    }
+  }
+]
