@@ -26,6 +26,8 @@ DEFAULT_PROFILE = Path("results/v2/data_profile_01-12.json")
 
 
 def _cmd_evaluate(args) -> int:
+    import pandas as pd
+
     from .config import load_config
     from .evaluate import data_summary, evaluate, save_results
     from .io import read_day
@@ -33,7 +35,11 @@ def _cmd_evaluate(args) -> int:
 
     cfg = load_config(args.config)
     ev = cfg["evaluation"]
-    df = apply_label_options(read_day(args.data, ev.get("day", "01-12")), ev)
+    days = list(ev.get("days", [ev.get("day", "01-12")]))
+    if len(args.data) != len(days):
+        raise SystemExit(f"--data needs one folder per day in the config ({', '.join(days)}); got {len(args.data)}")
+    df = pd.concat([read_day(d, day) for d, day in zip(args.data, days, strict=True)], ignore_index=True)
+    df = apply_label_options(df, ev)
     runs = cfg["runs"]
     if args.only:
         runs = [r for r in runs if r.label in args.only]
@@ -189,7 +195,8 @@ def main(argv: list[str] | None = None) -> int:
     sub = ap.add_subparsers(dest="cmd", required=True)
 
     p = sub.add_parser("evaluate", help="run the evaluation grid")
-    p.add_argument("--data", required=True, type=Path)
+    p.add_argument("--data", required=True, type=Path, nargs="+",
+                   help="sample folder; one per day, in the order of the config's [evaluation] days")
     p.add_argument("--config", default=Path("configs/evaluation.toml"), type=Path)
     p.add_argument("--out", required=True, type=Path)
     p.add_argument("--only", nargs="*", help="run only these run labels")

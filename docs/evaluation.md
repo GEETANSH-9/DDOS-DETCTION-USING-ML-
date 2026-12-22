@@ -190,9 +190,39 @@ Commands: `ddos-detect context build data/01-12 --work work/context` (3 min 20 s
 `ddos-detect evaluate --data data/01-12-samples-context --config configs/context.toml --out results/v2/context/evaluation`
 (3 min 19 s), `python scripts/context_report.py --data data/01-12-samples-context --out results/v2/context` (29 s).
 
+## Second day: trained on 01-12, tested on 03-11
+
+The dataset's other capture day, 03-11 (7 files, 20,364,525 flows, registered with SHA-256), was sampled the same
+way (K = 20,000; 268,769 rows). Models were trained on day 01-12, with the threshold set on day 01-12 validation
+benign flows, and tested on every flow of day 03-11 (`configs/cross_day.toml`, results in
+[`results/v2/cross_day/`](../results/v2/cross_day/)):
+
+| Model, features | Attack flows caught | Portmap (never seen) | SYN | UDP-lag | Benign flagged on 03-11 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| hgb, behavioural | 99.4% | 99.9% | 96.9% | 98.6% | 3,451 of 56,965 (6.06%) |
+| hgb, behavioural + context | 99.9% | 99.9% | 99.9% | 98.1% | 360 (0.63%) |
+| logreg, behavioural | 99.8% | 99.9% | 99.6% | 92.0% | 220 (0.39%) |
+| rf_v1, behavioural | 99.9% | 99.9% | 99.9% | 92.8% | 4,771 (8.38%) |
+| "every packet carried payload" rule | 52.7% | 0.7% | 0.0% | 91.0% | 2 (0.004%) |
+
+- **Attacks transfer between days.** The three models catch every attack type of day 03-11 92-100% of the time, including Portmap,
+  which doesn't occur on day 01-12. Day 03-11's attacks are easier than day 01-12's: none of its attack flows is
+  identical to a benign flow ([data card](data_card.md), finding 11).
+- **The false-alarm budget does not transfer.** The threshold was set so that 0.07% of day 01-12 validation benign
+  flows are flagged, but 6.06% of day 03-11 benign flows are flagged with hgb (8.5% of benign TCP flows: 3,370 of
+  39,691). The other day's benign traffic differs from the training day's enough to move the threshold by two
+  orders of magnitude. Context features cut this to 0.63%, and the linear model stays at 0.39%. A detector
+  deployed on a new network needs its threshold set on that network's traffic, which is what phase 2b starts to do.
+- The UDP-lag numbers are on 1,873 flows. On this day the file `UDPLag.csv` is mostly Syn (606,749 flows) and UDP
+  (112,475).
+
+Command: `ddos-detect evaluate --data data/01-12-samples-context data/03-11-samples-context --config
+configs/cross_day.toml --out results/v2/cross_day` (4 min 12 s). The context columns for day 03-11 come from
+`ddos-detect context build data/03-11 --day 03-11` (6 min 27 s) and `context augment` (2 min 39 s).
+
 ## Caveats
 
-- One capture day of one lab testbed. The other day (03-11) and other datasets are not tested yet.
+- One lab testbed. Day 03-11 is tested as a second day (above); other datasets are not tested yet.
 - Benign traffic is the lab's generated traffic; real-network false-alarm rates are unknown until the detector
   is run on real traffic (roadmap, phase 2).
 - Per-flow rates use a 20,000-flow sample per attack label; Wilson 95% intervals are in

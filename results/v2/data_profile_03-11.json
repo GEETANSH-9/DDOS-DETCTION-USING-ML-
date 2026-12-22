@@ -1,0 +1,204 @@
+{
+  "flows": 268769,
+  "flows_per_family": {
+    "BENIGN": 56965,
+    "LDAP": 29931,
+    "MSSQL": 40000,
+    "NetBIOS": 40000,
+    "Portmap": 20000,
+    "SYN": 40000,
+    "UDP": 40000,
+    "UDP-lag": 1873
+  },
+  "protocol_share_per_family": {
+    "BENIGN": {
+      "TCP": 0.6968,
+      "UDP": 0.2846,
+      "other": 0.0186
+    },
+    "LDAP": {
+      "TCP": 0.0008,
+      "UDP": 0.9992,
+      "other": 0.0001
+    },
+    "MSSQL": {
+      "TCP": 0.0022,
+      "UDP": 0.9978,
+      "other": 0.0001
+    },
+    "NetBIOS": {
+      "TCP": 0.0003,
+      "UDP": 0.9997,
+      "other": 0.0
+    },
+    "Portmap": {
+      "TCP": 0.0026,
+      "UDP": 0.9973,
+      "other": 0.0
+    },
+    "SYN": {
+      "TCP": 0.9995,
+      "UDP": 0.0005,
+      "other": 0.0
+    },
+    "UDP": {
+      "TCP": 0.0003,
+      "UDP": 0.9996,
+      "other": 0.0
+    },
+    "UDP-lag": {
+      "TCP": 0.0822,
+      "UDP": 0.9135,
+      "other": 0.0043
+    }
+  },
+  "first_last_timestamp_per_family": {
+    "BENIGN": [
+      "2018-11-03 09:18:16.964447",
+      "2018-11-03 17:36:33.932896"
+    ],
+    "LDAP": [
+      "2018-11-03 10:21:54.356955",
+      "2018-11-03 10:31:59.708671"
+    ],
+    "MSSQL": [
+      "2018-11-03 10:32:37.489542",
+      "2018-11-03 10:51:59.988466"
+    ],
+    "NetBIOS": [
+      "2018-11-03 10:01:48.923240",
+      "2018-11-03 10:17:50.435595"
+    ],
+    "Portmap": [
+      "2018-11-03 09:19:25.195280",
+      "2018-11-03 10:01:48.919328"
+    ],
+    "SYN": [
+      "2018-11-03 11:28:00.902951",
+      "2018-11-03 17:31:11.813210"
+    ],
+    "UDP": [
+      "2018-11-03 10:52:18.536971",
+      "2018-11-03 11:12:38.288621"
+    ],
+    "UDP-lag": [
+      "2018-11-03 11:13:03.684601",
+      "2018-11-03 11:27:53.999196"
+    ]
+  },
+  "constant_columns": [
+    "Bwd Avg Bulk Rate",
+    "Bwd Avg Bytes/Bulk",
+    "Bwd Avg Packets/Bulk",
+    "Bwd PSH Flags",
+    "Bwd URG Flags",
+    "ECE Flag Count",
+    "FIN Flag Count",
+    "Fwd Avg Bulk Rate",
+    "Fwd Avg Bytes/Bulk",
+    "Fwd Avg Packets/Bulk",
+    "Fwd URG Flags",
+    "PSH Flag Count"
+  ],
+  "non_finite_values": {
+    "Flow Bytes/s": {
+      "inf": 8761,
+      "nan": 43
+    },
+    "Flow Packets/s": {
+      "inf": 8804,
+      "nan": 0
+    }
+  },
+  "zero_duration_flows": 8804,
+  "udp_header_length_not_8_bytes_per_packet": {
+    "udp_flows": 187680,
+    "share": 0.7952259164535379,
+    "share_per_family": {
+      "BENIGN": 0.9938,
+      "LDAP": 0.942,
+      "MSSQL": 0.9229,
+      "NetBIOS": 0.6888,
+      "Portmap": 0.4943,
+      "SYN": 1.0,
+      "UDP": 0.7252,
+      "UDP-lag": 1.0
+    }
+  },
+  "header_columns_holding_192.168.50.1_as_int32": {
+    "flows": 0,
+    "per_family": {}
+  },
+  "tcp_first_packet_flags": {
+    "column_mapping": "flowmeter.CIC2019_FLAG_COLUMNS (checked on day 01-12)",
+    "tcp_flows": 80011,
+    "share_starting_with_syn_ack_or_rst": 1.0,
+    "syn_flood_share_starting_with_syn": 0.9995747873936969,
+    "share_with_each_first_packet_flag": {
+      "FIN Flag Count": 0.0,
+      "SYN Flag Count": 0.0034120308457587082,
+      "RST Flag Count": 0.12635762582644885,
+      "PSH Flag Count": 0.0,
+      "ACK Flag Count": 0.6428741048105886,
+      "URG Flag Count": 0.35688842784117186,
+      "CWE Flag Count": 0.15822824361650273,
+      "ECE Flag Count": 0.0
+    }
+  },
+  "labels_vs_published_attack_windows": {
+    "Portmap": {
+      "flows": 20000,
+      "share_inside_published_window": 0.00535,
+      "published_window": "09:43-09:51"
+    },
+    "NetBIOS": {
+      "flows": 40000,
+      "share_inside_published_window": 0.99975,
+      "published_window": "10:00-10:09"
+    },
+    "LDAP": {
+      "flows": 29931,
+      "share_inside_published_window": 0.9959907787912198,
+      "published_window": "10:21-10:30"
+    },
+    "MSSQL": {
+      "flows": 40000,
+      "share_inside_published_window": 0.847125,
+      "published_window": "10:33-10:42"
+    },
+    "UDP": {
+      "flows": 40000,
+      "share_inside_published_window": 0.994775,
+      "published_window": "10:53-11:03"
+    },
+    "UDP-lag": {
+      "flows": 1873,
+      "share_inside_published_window": 0.8302189001601709,
+      "published_window": "11:14-11:24"
+    },
+    "SYN": {
+      "flows": 40000,
+      "share_inside_published_window": 1.0,
+      "published_window": "11:28-17:35"
+    }
+  },
+  "behavioural_duplicate_share_per_family": {
+    "BENIGN": 0.3015,
+    "LDAP": 0.9884,
+    "MSSQL": 0.9287,
+    "NetBIOS": 0.9934,
+    "Portmap": 0.9938,
+    "SYN": 0.828,
+    "UDP": 0.5298,
+    "UDP-lag": 0.8655
+  },
+  "attack_flows_identical_to_a_benign_flow": {
+    "LDAP": 0.0,
+    "MSSQL": 0.00015,
+    "NetBIOS": 2.5e-05,
+    "Portmap": 5e-05,
+    "SYN": 0.0,
+    "UDP": 0.0,
+    "UDP-lag": 0.0
+  }
+}

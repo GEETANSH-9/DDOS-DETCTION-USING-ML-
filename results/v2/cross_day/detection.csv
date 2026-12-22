@@ -1,0 +1,111 @@
+run,split,feature_set,model,group,flows,flagged,share_flagged,ci_low,ci_high
+cross_day,01-12_to_03-11,behavioural,hgb,BENIGN,56965,3451,0.0605811,0.0586515,0.0625699
+cross_day,01-12_to_03-11,behavioural,hgb,LDAP,29931,29917,0.999532,0.999215,0.999721
+cross_day,01-12_to_03-11,behavioural,hgb,MSSQL,40000,39987,0.999675,0.999444,0.99981
+cross_day,01-12_to_03-11,behavioural,hgb,NetBIOS,40000,39997,0.999925,0.999779,0.999974
+cross_day,01-12_to_03-11,behavioural,hgb,Portmap,20000,19989,0.99945,0.999015,0.999693
+cross_day,01-12_to_03-11,behavioural,hgb,SYN,40000,38745,0.968625,0.966871,0.970289
+cross_day,01-12_to_03-11,behavioural,hgb,UDP,40000,39996,0.9999,0.999743,0.999961
+cross_day,01-12_to_03-11,behavioural,hgb,UDP-lag,1873,1846,0.985585,0.979107,0.990074
+cross_day,01-12_to_03-11,behavioural,hgb,BENIGN/TCP,39691,3370,0.0849059,0.0822037,0.0876885
+cross_day,01-12_to_03-11,behavioural,hgb,BENIGN/UDP,16213,78,0.00481095,0.00385685,0.00599966
+cross_day,01-12_to_03-11,behavioural,hgb,BENIGN/other,1061,3,0.00282752,0.000962068,0.00828011
+cross_day,01-12_to_03-11,behavioural,rf_v1,BENIGN,56965,4771,0.0837532,0.0815063,0.0860562
+cross_day,01-12_to_03-11,behavioural,rf_v1,LDAP,29931,29909,0.999265,0.998887,0.999515
+cross_day,01-12_to_03-11,behavioural,rf_v1,MSSQL,40000,39926,0.99815,0.997678,0.998526
+cross_day,01-12_to_03-11,behavioural,rf_v1,NetBIOS,40000,39995,0.999875,0.999707,0.999947
+cross_day,01-12_to_03-11,behavioural,rf_v1,Portmap,20000,19977,0.99885,0.998275,0.999234
+cross_day,01-12_to_03-11,behavioural,rf_v1,SYN,40000,39966,0.99915,0.998812,0.999392
+cross_day,01-12_to_03-11,behavioural,rf_v1,UDP,40000,39988,0.9997,0.999476,0.999828
+cross_day,01-12_to_03-11,behavioural,rf_v1,UDP-lag,1873,1738,0.927923,0.915314,0.93878
+cross_day,01-12_to_03-11,behavioural,rf_v1,BENIGN/TCP,39691,4547,0.11456,0.111464,0.117731
+cross_day,01-12_to_03-11,behavioural,rf_v1,BENIGN/UDP,16213,141,0.00869672,0.00737933,0.0102469
+cross_day,01-12_to_03-11,behavioural,rf_v1,BENIGN/other,1061,83,0.0782281,0.0635494,0.0959499
+cross_day,01-12_to_03-11,behavioural,logreg,BENIGN,56965,220,0.00386202,0.00338505,0.0044059
+cross_day,01-12_to_03-11,behavioural,logreg,LDAP,29931,29896,0.998831,0.998374,0.999159
+cross_day,01-12_to_03-11,behavioural,logreg,MSSQL,40000,39913,0.997825,0.997318,0.998236
+cross_day,01-12_to_03-11,behavioural,logreg,NetBIOS,40000,39987,0.999675,0.999444,0.99981
+cross_day,01-12_to_03-11,behavioural,logreg,Portmap,20000,19971,0.99855,0.997918,0.99899
+cross_day,01-12_to_03-11,behavioural,logreg,SYN,40000,39853,0.996325,0.995682,0.996872
+cross_day,01-12_to_03-11,behavioural,logreg,UDP,40000,39985,0.999625,0.999381,0.999773
+cross_day,01-12_to_03-11,behavioural,logreg,UDP-lag,1873,1724,0.920448,0.907316,0.93186
+cross_day,01-12_to_03-11,behavioural,logreg,BENIGN/TCP,39691,157,0.00395556,0.00338422,0.00462291
+cross_day,01-12_to_03-11,behavioural,logreg,BENIGN/UDP,16213,63,0.00388577,0.00303856,0.00496802
+cross_day,01-12_to_03-11,behavioural,logreg,BENIGN/other,1061,0,0,0,0.00360754
+cross_day,01-12_to_03-11,behavioural,threshold:Flow Packets/s,BENIGN,56965,104,0.00182568,0.00150712,0.00221143
+cross_day,01-12_to_03-11,behavioural,threshold:Flow Packets/s,LDAP,29931,0,0,0,0.000128327
+cross_day,01-12_to_03-11,behavioural,threshold:Flow Packets/s,MSSQL,40000,0,0,0,9.60272e-05
+cross_day,01-12_to_03-11,behavioural,threshold:Flow Packets/s,NetBIOS,40000,0,0,0,9.60272e-05
+cross_day,01-12_to_03-11,behavioural,threshold:Flow Packets/s,Portmap,20000,0,0,0,0.000192036
+cross_day,01-12_to_03-11,behavioural,threshold:Flow Packets/s,SYN,40000,0,0,0,9.60272e-05
+cross_day,01-12_to_03-11,behavioural,threshold:Flow Packets/s,UDP,40000,0,0,0,9.60272e-05
+cross_day,01-12_to_03-11,behavioural,threshold:Flow Packets/s,UDP-lag,1873,0,0,2.1684e-19,0.00204677
+cross_day,01-12_to_03-11,behavioural,threshold:Flow Packets/s,BENIGN/TCP,39691,104,0.00262024,0.00216318,0.00317357
+cross_day,01-12_to_03-11,behavioural,threshold:Flow Packets/s,BENIGN/UDP,16213,0,0,0,0.000236881
+cross_day,01-12_to_03-11,behavioural,threshold:Flow Packets/s,BENIGN/other,1061,0,0,0,0.00360754
+cross_day,01-12_to_03-11,behavioural,threshold:Min Packet Length,BENIGN,56965,2,3.51093e-05,9.62828e-06,0.000128016
+cross_day,01-12_to_03-11,behavioural,threshold:Min Packet Length,LDAP,29931,29892,0.998697,0.998219,0.999047
+cross_day,01-12_to_03-11,behavioural,threshold:Min Packet Length,MSSQL,40000,39907,0.997675,0.997153,0.998102
+cross_day,01-12_to_03-11,behavioural,threshold:Min Packet Length,NetBIOS,40000,93,0.002325,0.00189842,0.00284716
+cross_day,01-12_to_03-11,behavioural,threshold:Min Packet Length,Portmap,20000,131,0.00655,0.0055229,0.00776662
+cross_day,01-12_to_03-11,behavioural,threshold:Min Packet Length,SYN,40000,19,0.000475,0.000304125,0.000741811
+cross_day,01-12_to_03-11,behavioural,threshold:Min Packet Length,UDP,40000,39801,0.995025,0.994286,0.995669
+cross_day,01-12_to_03-11,behavioural,threshold:Min Packet Length,UDP-lag,1873,1705,0.910304,0.89651,0.922419
+cross_day,01-12_to_03-11,behavioural,threshold:Min Packet Length,BENIGN/TCP,39691,2,5.03893e-05,1.38187e-05,0.000183725
+cross_day,01-12_to_03-11,behavioural,threshold:Min Packet Length,BENIGN/UDP,16213,0,0,0,0.000236881
+cross_day,01-12_to_03-11,behavioural,threshold:Min Packet Length,BENIGN/other,1061,0,0,0,0.00360754
+cross_day,01-12_to_03-11,v1_23,hgb,BENIGN,56965,223,0.00391468,0.00343427,0.004462
+cross_day,01-12_to_03-11,v1_23,hgb,LDAP,29931,29930,0.999967,0.999811,0.999994
+cross_day,01-12_to_03-11,v1_23,hgb,MSSQL,40000,39999,0.999975,0.999858,0.999996
+cross_day,01-12_to_03-11,v1_23,hgb,NetBIOS,40000,40000,1,0.999904,1
+cross_day,01-12_to_03-11,v1_23,hgb,Portmap,20000,20000,1,0.999808,1
+cross_day,01-12_to_03-11,v1_23,hgb,SYN,40000,40000,1,0.999904,1
+cross_day,01-12_to_03-11,v1_23,hgb,UDP,40000,40000,1,0.999904,1
+cross_day,01-12_to_03-11,v1_23,hgb,UDP-lag,1873,1872,0.999466,0.996982,0.999906
+cross_day,01-12_to_03-11,v1_23,hgb,BENIGN/TCP,39691,136,0.00342647,0.00289766,0.00405139
+cross_day,01-12_to_03-11,v1_23,hgb,BENIGN/UDP,16213,87,0.00536606,0.00435274,0.00661373
+cross_day,01-12_to_03-11,v1_23,hgb,BENIGN/other,1061,0,0,0,0.00360754
+cross_day,01-12_to_03-11,v1_23,rf_v1,BENIGN,56965,1190,0.02089,0.0197475,0.0220972
+cross_day,01-12_to_03-11,v1_23,rf_v1,LDAP,29931,29927,0.999866,0.999656,0.999948
+cross_day,01-12_to_03-11,v1_23,rf_v1,MSSQL,40000,39999,0.999975,0.999858,0.999996
+cross_day,01-12_to_03-11,v1_23,rf_v1,NetBIOS,40000,39998,0.99995,0.999818,0.999986
+cross_day,01-12_to_03-11,v1_23,rf_v1,Portmap,20000,19998,0.9999,0.999635,0.999973
+cross_day,01-12_to_03-11,v1_23,rf_v1,SYN,40000,40000,1,0.999904,1
+cross_day,01-12_to_03-11,v1_23,rf_v1,UDP,40000,40000,1,0.999904,1
+cross_day,01-12_to_03-11,v1_23,rf_v1,UDP-lag,1873,1871,0.998932,0.996115,0.999707
+cross_day,01-12_to_03-11,v1_23,rf_v1,BENIGN/TCP,39691,1168,0.0294273,0.0278097,0.031136
+cross_day,01-12_to_03-11,v1_23,rf_v1,BENIGN/UDP,16213,22,0.00135694,0.000896308,0.0020538
+cross_day,01-12_to_03-11,v1_23,rf_v1,BENIGN/other,1061,0,0,0,0.00360754
+cross_day,01-12_to_03-11,v1_23,logreg,BENIGN,56965,1512,0.0265426,0.0252542,0.0278949
+cross_day,01-12_to_03-11,v1_23,logreg,LDAP,29931,29909,0.999265,0.998887,0.999515
+cross_day,01-12_to_03-11,v1_23,logreg,MSSQL,40000,39938,0.99845,0.998014,0.998791
+cross_day,01-12_to_03-11,v1_23,logreg,NetBIOS,40000,39989,0.999725,0.999508,0.999846
+cross_day,01-12_to_03-11,v1_23,logreg,Portmap,20000,19984,0.9992,0.998701,0.999507
+cross_day,01-12_to_03-11,v1_23,logreg,SYN,40000,39978,0.99945,0.999167,0.999637
+cross_day,01-12_to_03-11,v1_23,logreg,UDP,40000,39992,0.9998,0.999605,0.999899
+cross_day,01-12_to_03-11,v1_23,logreg,UDP-lag,1873,1771,0.945542,0.934323,0.954937
+cross_day,01-12_to_03-11,v1_23,logreg,BENIGN/TCP,39691,1453,0.0366078,0.0348047,0.0385006
+cross_day,01-12_to_03-11,v1_23,logreg,BENIGN/UDP,16213,59,0.00363906,0.00282244,0.00469082
+cross_day,01-12_to_03-11,v1_23,logreg,BENIGN/other,1061,0,0,0,0.00360754
+cross_day,01-12_to_03-11,v1_23,threshold:Min Packet Length,BENIGN,56965,2,3.51093e-05,9.62828e-06,0.000128016
+cross_day,01-12_to_03-11,v1_23,threshold:Min Packet Length,LDAP,29931,29892,0.998697,0.998219,0.999047
+cross_day,01-12_to_03-11,v1_23,threshold:Min Packet Length,MSSQL,40000,39907,0.997675,0.997153,0.998102
+cross_day,01-12_to_03-11,v1_23,threshold:Min Packet Length,NetBIOS,40000,93,0.002325,0.00189842,0.00284716
+cross_day,01-12_to_03-11,v1_23,threshold:Min Packet Length,Portmap,20000,131,0.00655,0.0055229,0.00776662
+cross_day,01-12_to_03-11,v1_23,threshold:Min Packet Length,SYN,40000,19,0.000475,0.000304125,0.000741811
+cross_day,01-12_to_03-11,v1_23,threshold:Min Packet Length,UDP,40000,39801,0.995025,0.994286,0.995669
+cross_day,01-12_to_03-11,v1_23,threshold:Min Packet Length,UDP-lag,1873,1705,0.910304,0.89651,0.922419
+cross_day,01-12_to_03-11,v1_23,threshold:Min Packet Length,BENIGN/TCP,39691,2,5.03893e-05,1.38187e-05,0.000183725
+cross_day,01-12_to_03-11,v1_23,threshold:Min Packet Length,BENIGN/UDP,16213,0,0,0,0.000236881
+cross_day,01-12_to_03-11,v1_23,threshold:Min Packet Length,BENIGN/other,1061,0,0,0,0.00360754
+cross_day_context,01-12_to_03-11,behavioural+context,hgb,BENIGN,56965,360,0.00631967,0.00570138,0.00700454
+cross_day_context,01-12_to_03-11,behavioural+context,hgb,LDAP,29931,29923,0.999733,0.999473,0.999865
+cross_day_context,01-12_to_03-11,behavioural+context,hgb,MSSQL,40000,39989,0.999725,0.999508,0.999846
+cross_day_context,01-12_to_03-11,behavioural+context,hgb,NetBIOS,40000,39990,0.99975,0.99954,0.999864
+cross_day_context,01-12_to_03-11,behavioural+context,hgb,Portmap,20000,19973,0.99865,0.998036,0.999072
+cross_day_context,01-12_to_03-11,behavioural+context,hgb,SYN,40000,39979,0.999475,0.999197,0.999657
+cross_day_context,01-12_to_03-11,behavioural+context,hgb,UDP,40000,39996,0.9999,0.999743,0.999961
+cross_day_context,01-12_to_03-11,behavioural+context,hgb,UDP-lag,1873,1838,0.981313,0.974123,0.986533
+cross_day_context,01-12_to_03-11,behavioural+context,hgb,BENIGN/TCP,39691,282,0.00710489,0.00632496,0.00798021
+cross_day_context,01-12_to_03-11,behavioural+context,hgb,BENIGN/UDP,16213,78,0.00481095,0.00385685,0.00599966
+cross_day_context,01-12_to_03-11,behavioural+context,hgb,BENIGN/other,1061,0,0,0,0.00360754

@@ -6,6 +6,8 @@ import numpy as np
 import pandas as pd
 
 from .features import feature_frame
+from .flowmeter.flow import CIC2019_FLAG_COLUMNS
+from .flowmeter.packet import ACK, RST, SYN
 from .metrics import protocol_name, row_hashes
 from .registry import registry
 from .schema import BEHAVIOURAL, BENIGN, PROTOCOL
@@ -47,6 +49,20 @@ def profile(df: pd.DataFrame) -> dict:
         out["header_columns_holding_192.168.50.1_as_int32"] = {
             "flows": int(has_ip.any(axis=1).sum()),
             "per_family": df.loc[has_ip.any(axis=1), "attack_family"].value_counts().astype(int).to_dict()}
+
+    flag_cols = {f: c for c, f in CIC2019_FLAG_COLUMNS.items() if c in df.columns}
+    if {SYN, ACK, RST} <= set(flag_cols) and PROTOCOL in df.columns:
+        tcp = df[df[PROTOCOL] == 6]
+        first = {f: pd.to_numeric(tcp[c], errors="coerce") > 0 for f, c in flag_cols.items()}
+        starts_ok = first[SYN] | first[ACK] | first[RST]
+        syn_family = (tcp["attack_family"] == "SYN").to_numpy()
+        out["tcp_first_packet_flags"] = {
+            "column_mapping": "flowmeter.CIC2019_FLAG_COLUMNS (checked on day 01-12)",
+            "tcp_flows": int(len(tcp)),
+            "share_starting_with_syn_ack_or_rst": float(starts_ok.mean()) if len(tcp) else None,
+            "syn_flood_share_starting_with_syn": float(first[SYN][syn_family].mean()) if syn_family.any() else None,
+            "share_with_each_first_packet_flag": {c: float(first[f].mean()) for f, c in flag_cols.items()},
+        }
 
     days = df["day"].unique().tolist() if "day" in df else []
     windows = registry()["days"].get(days[0], {}).get("published_attack_windows", {}) if len(days) == 1 else {}

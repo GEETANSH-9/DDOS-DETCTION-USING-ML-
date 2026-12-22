@@ -1,0 +1,24 @@
+# Phase 3b: train on day 01-12 (the dataset's training day), test on day 03-11 (its testing day).
+# Benign flows of 01-12 are split into train and validation; the threshold is set on validation benign flows
+# of 01-12; every flow of 03-11 is test. Portmap occurs only on 03-11, so it is never seen in training.
+# The context feature set needs both samples augmented (ddos-detect context build / augment for each day):
+#   ddos-detect evaluate --data data/01-12-samples-context data/03-11-samples-context \
+#       --config configs/cross_day.toml --out results/v2/cross_day
+
+[evaluation]
+days = ["01-12", "03-11"]
+seed = 42
+target_fpr = 0.001
+
+[[run]]
+protocol = "cross_day"
+params = { train_day = "01-12", test_day = "03-11" }
+models = ["hgb", "rf_v1", "logreg", "threshold:Flow Packets/s", "threshold:Min Packet Length"]
+feature_sets = ["behavioural", "v1_23"]
+
+[[run]]
+protocol = "cross_day"
+name = "cross_day_context"
+params = { train_day = "01-12", test_day = "03-11" }
+models = ["hgb"]
+feature_sets = ["behavioural+context"]

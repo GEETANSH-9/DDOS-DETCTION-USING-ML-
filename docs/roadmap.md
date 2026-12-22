@@ -34,8 +34,9 @@
       computed over the full CSVs and in the live pipeline ([evaluation.md](evaluation.md#per-destination-context-features)).
       In the lab they catch almost everything (later in the day: 43.3% -> 99.7%), but the lab makes rate features
       easy. Still to do: check them on real traffic and on a CIC PCAP replay before the shipped model uses them.
-- [ ] **Second day.** Download `CSV-03-11` and run the `cross_day` protocol (train 01-12, test 03-11; Portmap is
-      new there).
+- [x] **Second day.** Day 03-11 registered, profiled and tested with `cross_day`
+      ([evaluation.md](evaluation.md#second-day-trained-on-01-12-tested-on-03-11)): 99.4% of attack flows caught,
+      Portmap 99.9% unseen, but 6.06% of benign flows flagged against 0.07% on the training day.
 - [x] **Label check.** Re-run the evaluation with UDP-lag flows from 13:29 onwards treated as SYN, and report
       both ([evaluation.md](evaluation.md#udp-lag-label-check)): real UDP-lag is caught 99.4% unseen; the SYN
       flood unseen drops to 18.1%.
