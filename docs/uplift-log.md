@@ -29,3 +29,8 @@
 2026-12-22 | Phase 3c | phase-3c/label-check | on/off runs done (8.5 min each); 17,328 flows relabelled; UDP-lag unseen 54.2 -> 99.4%, SYN 38.7 -> 18.1%; documented | results/v2/label_check/on/comparison.md
 2026-12-22 | Phase 3a | phase-3a/context-features | index of 50,063,112 flows built (3 min 20 s), sample augmented, grid run: later in the day 43.3 -> 99.7%, unseen benign worst fold 1 -> 20 of 17,059; shipped model unchanged; 98 tests pass | results/v2/context/
 2026-12-22 | Phase 3a | phase-3a/context-features | live vs offline only on 14 small fixture captures; real replay waits for the 2a PCAP | results/v2/context/live_vs_offline_fixtures.json
+2026-12-22 | Phase 0 step 5 | v2-upgrade | BLOCKED: push refused, gh token lacks the workflow scope (needed for .github/workflows/ci.yml) | -
+2026-12-23 | Setup | - | user provided PCAP-01-12_0-0249 (250 files, 47 GB) and a second copy of CSV-01-12; CSV-03-11 still missing | -
+2026-12-23 | Phase 2a | phase-2a/cic-pcap-parity | parity command + tests (104 pass); SAT-01-12-2018_0: 99.7% matched, min behavioural 99.85%; _050 (NTP attack): 99.9%, 99.98%; all TCP/UDP flows equal | results/v2/parity/
+2026-12-23 | Phase 2a | - | DECISION NEEDED (user): 24 protocol-0 (ICMP) flows grouped differently from the CSVs; extractor unchanged | docs/feature_parity.md
+2026-12-23 | Phase 0 step 5 | - | BLOCKED: gh token still lacks workflow scope; device-flow page offers no workflow permission; asked user for a classic PAT via gh auth login --with-token | -

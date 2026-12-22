@@ -164,10 +164,23 @@ flagged without context and 0 with it, and 8.8.8.8 had 0 of 2,197 either way. Be
 are at lab hosts (192.168.50.8, .6), not at the resolvers.
 
 **Live and offline values.** Live, a flow's context is computed when it finishes, from flows that have already
-finished, so a flow that is still open is missed. On the 14 fixture captures (141 flows,
-`ddos-detect context compare`), live and offline `ctx_flows_10s` agree for 91.5% of flows. Where they differ, live
-is lower by one flow ([live_vs_offline_fixtures.json](../results/v2/context/live_vs_offline_fixtures.json)). These
-captures are small. The real test is a replay of a CIC-DDoS2019 PCAP (phase 2a), still to come.
+finished, so a flow that is still open is missed. `ddos-detect context compare` replays a capture through the live
+pipeline and computes the offline values for the same flows. On two original CIC-DDoS2019 PCAP files
+([live_vs_offline_cic_pcaps.json](../results/v2/context/live_vs_offline_cic_pcaps.json)):
+
+| | `SAT-01-12-2018_0` (79 min, mostly benign) | `SAT-01-12-2018_050` (3 s of NTP attack) |
+| --- | ---: | ---: |
+| Flows (live, 5 s idle emission) | 22,532 | 6,323 |
+| `ctx_flows_10s` identical live and offline | 84.8% | 99.98% |
+| Mean / largest difference in `ctx_flows_10s` | 0.41 / 26 flows | 0.64 / 4,063 flows |
+| `ctx_syn_share_10s` identical | 91.7% | 99.98% |
+
+Live values are never higher than offline ones. In benign traffic they are often a few flows lower, because
+long-lived connections to the same server are still open. In the attack file, all but one flow agree; that one flow's
+live context misses 4,063 attack flows that were still open when it finished. A model trained on offline values
+therefore sees slightly lower context live. That is one more reason the shipped model doesn't use these features
+yet. Replaying both files with context took 11 min 41 s on the Mac. On the 14 small fixture captures (141 flows),
+91.5% agree ([live_vs_offline_fixtures.json](../results/v2/context/live_vs_offline_fixtures.json)).
 
 The shipped detector (`models/hgb_behavioural_01-12`) is unchanged: context features are not used in it until they
 have been checked on real traffic (phase 2b) and on a CIC PCAP replay.
