@@ -4,7 +4,7 @@
   "download": "http://cicresearch.ca//CICDataset/CICDDoS2019/",
   "citation": "Iman Sharafaldin, Arash Habibi Lashkari, Saqib Hakak, and Ali A. Ghorbani, \"Developing Realistic Distributed Denial of Service (DDoS) Attack Dataset and Taxonomy\", IEEE 53rd International Carnahan Conference on Security Technology, Chennai, India, 2019.",
   "terms": "The dataset page allows redistribution and requires a citation of the dataset and paper.",
-  "checksum_note": "UNB publishes no checksums. The SHA-256 values identify the copies used for this project's results (computed 10 December 2026).",
+  "checksum_note": "UNB publishes no checksums. The SHA-256 values identify the copies used for this project's results (computed 10 December 2026). Day 03-11 hashes computed 23 December 2026.",
   "days": {
     "01-12": {
       "folder": "CSV-01-12",
@@ -189,6 +189,8 @@
     "03-11": {
       "folder": "CSV-03-11",
       "role": "testing day in the dataset paper",
+      "total_flows": 20364525,
+      "benign_flows": 56965,
       "published_attack_windows": {
         "Portmap": [
           "09:43",
@@ -219,8 +221,76 @@
           "17:35"
         ]
       },
-      "files": [],
-      "note": "Not yet downloaded; file sizes and checksums are added when it is."
+      "files": [
+        {
+          "name": "LDAP.csv",
+          "bytes": 871398918,
+          "sha256": "d1cfc7cb9252b73d9789f7307d7583be9c3a8e90ee9c096eefe8b0d3d8be23c3",
+          "flows_per_label": {
+            "BENIGN": 5124,
+            "LDAP": 1905191,
+            "NetBIOS": 202919
+          }
+        },
+        {
+          "name": "MSSQL.csv",
+          "bytes": 2386225228,
+          "sha256": "d13cf30e7b987f7e916c54643f2e03dd4c31fc4b2051be175d5ee83d392d8f88",
+          "flows_per_label": {
+            "BENIGN": 2794,
+            "LDAP": 9931,
+            "MSSQL": 5763061
+          }
+        },
+        {
+          "name": "NetBIOS.csv",
+          "bytes": 1418468105,
+          "sha256": "ddd2e8cd76c125e1d93094af519845e2ed1eaf44edcd3f783b3a9dee638a5e1e",
+          "flows_per_label": {
+            "BENIGN": 1321,
+            "NetBIOS": 3454578
+          }
+        },
+        {
+          "name": "Portmap.csv",
+          "bytes": 78611080,
+          "sha256": "d0148da21f3c645b32b21b59386721eddd497a16e3de4e2950391e575fca2e28",
+          "flows_per_label": {
+            "BENIGN": 4734,
+            "Portmap": 186960
+          }
+        },
+        {
+          "name": "Syn.csv",
+          "bytes": 1877372065,
+          "sha256": "603648e7c56e9232b6d647470dc01b6451502c594a4ebf235b45103edb5e545a",
+          "flows_per_label": {
+            "BENIGN": 35790,
+            "Syn": 4284751
+          }
+        },
+        {
+          "name": "UDP.csv",
+          "bytes": 1792797298,
+          "sha256": "27e262e851f12a5fc29cd433fec53a63e9e8fc3cfdc1a1d78f77995bd175a59b",
+          "flows_per_label": {
+            "BENIGN": 3134,
+            "MSSQL": 24392,
+            "UDP": 3754680
+          }
+        },
+        {
+          "name": "UDPLag.csv",
+          "bytes": 319793413,
+          "sha256": "c8a471f56721118dc0c5ae86ae348cd261f81cf7313c08f5bbdf913005ce7ced",
+          "flows_per_label": {
+            "BENIGN": 4068,
+            "Syn": 606749,
+            "UDP": 112475,
+            "UDPLag": 1873
+          }
+        }
+      ]
     }
   }
 }
