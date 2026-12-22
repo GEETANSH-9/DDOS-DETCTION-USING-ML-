@@ -1,0 +1,25 @@
+protocol,feature_set,destination,benign_flows,flagged
+random_split,behavioural,4.2.2.4,3359,1
+random_split,behavioural,8.8.8.8,908,0
+random_split,behavioural,74.208.236.171,867,1
+random_split,behavioural,192.168.50.8,706,0
+random_split,behavioural,192.168.50.6,621,0
+random_split,behavioural,all benign,11373,4
+random_split,behavioural+context,4.2.2.4,3359,0
+random_split,behavioural+context,8.8.8.8,908,0
+random_split,behavioural+context,74.208.236.171,867,1
+random_split,behavioural+context,192.168.50.8,706,3
+random_split,behavioural+context,192.168.50.6,621,1
+random_split,behavioural+context,all benign,11373,14
+temporal,behavioural,4.2.2.4,9119,2
+temporal,behavioural,74.208.236.171,2410,1
+temporal,behavioural,8.8.8.8,2197,0
+temporal,behavioural,192.168.50.8,1877,0
+temporal,behavioural,192.168.50.6,1585,1
+temporal,behavioural,all benign,29344,25
+temporal,behavioural+context,4.2.2.4,9119,0
+temporal,behavioural+context,74.208.236.171,2410,0
+temporal,behavioural+context,8.8.8.8,2197,0
+temporal,behavioural+context,192.168.50.8,1877,1
+temporal,behavioural+context,192.168.50.6,1585,1
+temporal,behavioural+context,all benign,29344,13

@@ -1,0 +1,290 @@
+{
+  "files": [
+    "DrDoS_DNS.csv",
+    "DrDoS_LDAP.csv",
+    "DrDoS_MSSQL.csv",
+    "DrDoS_NTP.csv",
+    "DrDoS_NetBIOS.csv",
+    "DrDoS_SNMP.csv",
+    "DrDoS_SSDP.csv",
+    "DrDoS_UDP.csv",
+    "Syn.csv",
+    "TFTP.csv",
+    "UDPLag.csv"
+  ],
+  "flows": 50063112,
+  "skipped_malformed": 0,
+  "destinations": 598,
+  "segments": [
+    {
+      "file": "DrDoS_DNS.csv",
+      "segment": "DrDoS_DNS.seg0.npz",
+      "rows": 1265876,
+      "skipped": 0
+    },
+    {
+      "file": "DrDoS_DNS.csv",
+      "segment": "DrDoS_DNS.seg1.npz",
+      "rows": 1269727,
+      "skipped": 0
+    },
+    {
+      "file": "DrDoS_DNS.csv",
+      "segment": "DrDoS_DNS.seg2.npz",
+      "rows": 1268305,
+      "skipped": 0
+    },
+    {
+      "file": "DrDoS_DNS.csv",
+      "segment": "DrDoS_DNS.seg3.npz",
+      "rows": 1270505,
+      "skipped": 0
+    },
+    {
+      "file": "DrDoS_LDAP.csv",
+      "segment": "DrDoS_LDAP.seg0.npz",
+      "rows": 1090983,
+      "skipped": 0
+    },
+    {
+      "file": "DrDoS_LDAP.csv",
+      "segment": "DrDoS_LDAP.seg1.npz",
+      "rows": 1090559,
+      "skipped": 0
+    },
+    {
+      "file": "DrDoS_MSSQL.csv",
+      "segment": "DrDoS_MSSQL.seg0.npz",
+      "rows": 1131592,
+      "skipped": 0
+    },
+    {
+      "file": "DrDoS_MSSQL.csv",
+      "segment": "DrDoS_MSSQL.seg1.npz",
+      "rows": 1130690,
+      "skipped": 0
+    },
+    {
+      "file": "DrDoS_MSSQL.csv",
+      "segment": "DrDoS_MSSQL.seg2.npz",
+      "rows": 1130921,
+      "skipped": 0
+    },
+    {
+      "file": "DrDoS_MSSQL.csv",
+      "segment": "DrDoS_MSSQL.seg3.npz",
+      "rows": 1131295,
+      "skipped": 0
+    },
+    {
+      "file": "DrDoS_NTP.csv",
+      "segment": "DrDoS_NTP.seg0.npz",
+      "rows": 1217007,
+      "skipped": 0
+    },
+    {
+      "file": "DrDoS_NetBIOS.csv",
+      "segment": "DrDoS_NetBIOS.seg0.npz",
+      "rows": 1364958,
+      "skipped": 0
+    },
+    {
+      "file": "DrDoS_NetBIOS.csv",
+      "segment": "DrDoS_NetBIOS.seg1.npz",
+      "rows": 1365281,
+      "skipped": 0
+    },
+    {
+      "file": "DrDoS_NetBIOS.csv",
+      "segment": "DrDoS_NetBIOS.seg2.npz",
+      "rows": 1364747,
+      "skipped": 0
+    },
+    {
+      "file": "DrDoS_SNMP.csv",
+      "segment": "DrDoS_SNMP.seg0.npz",
+      "rows": 1293549,
+      "skipped": 0
+    },
+    {
+      "file": "DrDoS_SNMP.csv",
+      "segment": "DrDoS_SNMP.seg1.npz",
+      "rows": 1283078,
+      "skipped": 0
+    },
+    {
+      "file": "DrDoS_SNMP.csv",
+      "segment": "DrDoS_SNMP.seg2.npz",
+      "rows": 1294043,
+      "skipped": 0
+    },
+    {
+      "file": "DrDoS_SNMP.csv",
+      "segment": "DrDoS_SNMP.seg3.npz",
+      "rows": 1290707,
+      "skipped": 0
+    },
+    {
+      "file": "DrDoS_SSDP.csv",
+      "segment": "DrDoS_SSDP.seg0.npz",
+      "rows": 874542,
+      "skipped": 0
+    },
+    {
+      "file": "DrDoS_SSDP.csv",
+      "segment": "DrDoS_SSDP.seg1.npz",
+      "rows": 868059,
+      "skipped": 0
+    },
+    {
+      "file": "DrDoS_SSDP.csv",
+      "segment": "DrDoS_SSDP.seg2.npz",
+      "rows": 868773,
+      "skipped": 0
+    },
+    {
+      "file": "DrDoS_UDP.csv",
+      "segment": "DrDoS_UDP.seg0.npz",
+      "rows": 1045475,
+      "skipped": 0
+    },
+    {
+      "file": "DrDoS_UDP.csv",
+      "segment": "DrDoS_UDP.seg1.npz",
+      "rows": 1046282,
+      "skipped": 0
+    },
+    {
+      "file": "DrDoS_UDP.csv",
+      "segment": "DrDoS_UDP.seg2.npz",
+      "rows": 1045045,
+      "skipped": 0
+    },
+    {
+      "file": "Syn.csv",
+      "segment": "Syn.seg0.npz",
+      "rows": 1582681,
+      "skipped": 0
+    },
+    {
+      "file": "TFTP.csv",
+      "segment": "TFTP.seg0.npz",
+      "rows": 1032151,
+      "skipped": 0
+    },
+    {
+      "file": "TFTP.csv",
+      "segment": "TFTP.seg1.npz",
+      "rows": 1009063,
+      "skipped": 0
+    },
+    {
+      "file": "TFTP.csv",
+      "segment": "TFTP.seg2.npz",
+      "rows": 1035680,
+      "skipped": 0
+    },
+    {
+      "file": "TFTP.csv",
+      "segment": "TFTP.seg3.npz",
+      "rows": 1061186,
+      "skipped": 0
+    },
+    {
+      "file": "TFTP.csv",
+      "segment": "TFTP.seg4.npz",
+      "rows": 1069374,
+      "skipped": 0
+    },
+    {
+      "file": "TFTP.csv",
+      "segment": "TFTP.seg5.npz",
+      "rows": 1094372,
+      "skipped": 0
+    },
+    {
+      "file": "TFTP.csv",
+      "segment": "TFTP.seg6.npz",
+      "rows": 1096909,
+      "skipped": 0
+    },
+    {
+      "file": "TFTP.csv",
+      "segment": "TFTP.seg7.npz",
+      "rows": 1103082,
+      "skipped": 0
+    },
+    {
+      "file": "TFTP.csv",
+      "segment": "TFTP.seg8.npz",
+      "rows": 1105348,
+      "skipped": 0
+    },
+    {
+      "file": "TFTP.csv",
+      "segment": "TFTP.seg9.npz",
+      "rows": 1111986,
+      "skipped": 0
+    },
+    {
+      "file": "TFTP.csv",
+      "segment": "TFTP.seg10.npz",
+      "rows": 1103276,
+      "skipped": 0
+    },
+    {
+      "file": "TFTP.csv",
+      "segment": "TFTP.seg11.npz",
+      "rows": 1105393,
+      "skipped": 0
+    },
+    {
+      "file": "TFTP.csv",
+      "segment": "TFTP.seg12.npz",
+      "rows": 1075800,
+      "skipped": 0
+    },
+    {
+      "file": "TFTP.csv",
+      "segment": "TFTP.seg13.npz",
+      "rows": 1049816,
+      "skipped": 0
+    },
+    {
+      "file": "TFTP.csv",
+      "segment": "TFTP.seg14.npz",
+      "rows": 1034350,
+      "skipped": 0
+    },
+    {
+      "file": "TFTP.csv",
+      "segment": "TFTP.seg15.npz",
+      "rows": 1015901,
+      "skipped": 0
+    },
+    {
+      "file": "TFTP.csv",
+      "segment": "TFTP.seg16.npz",
+      "rows": 1011792,
+      "skipped": 0
+    },
+    {
+      "file": "TFTP.csv",
+      "segment": "TFTP.seg17.npz",
+      "rows": 1007676,
+      "skipped": 0
+    },
+    {
+      "file": "TFTP.csv",
+      "segment": "TFTP.seg18.npz",
+      "rows": 984672,
+      "skipped": 0
+    },
+    {
+      "file": "UDPLag.csv",
+      "segment": "UDPLag.seg0.npz",
+      "rows": 370605,
+      "skipped": 0
+    }
+  ]
+}
