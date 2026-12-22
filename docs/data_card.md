@@ -109,4 +109,16 @@ Each finding below is computed on the 277,302-flow sample by `ddos-detect profil
     therefore separate attacks almost perfectly in this lab, and source-diversity features carry no information.
     Neither holds on a real network.
 
+11. **Day 03-11 repeats some problems but not others** ([data_profile_03-11.json](../results/v2/data_profile_03-11.json)):
+    - the flag columns are in the same order (100% of TCP flows start with SYN, ACK or RST; 99.96% of SYN-flood
+      flows start with SYN);
+    - UDP header lengths are corrupt again (79.5% of UDP flows don't have 8 header bytes per packet), but no
+      header column holds 192.168.50.1 as an integer;
+    - Portmap's labels don't match its published window (09:43-09:51): its flows run from 09:19 to 10:01, so only
+      0.5% fall inside. MSSQL has 84.7% inside and UDP-lag 83.0%; the rest have 99.5-100%;
+    - some files hold flows of other labels: `LDAP.csv` has 202,919 NetBIOS flows, `UDPLag.csv` has 606,749 Syn
+      and 112,475 UDP flows but only 1,873 UDP-lag flows (registry, `src/ddos_detection/data/cic_ddos2019.json`);
+    - no attack flow is identical to a benign flow in the 59 behavioural features (day 01-12: 74.5% of SYN-flood
+      flows).
+
 ![Attack flows identical to at least one benign flow](../results/v2/fig_identical_to_benign.png)
