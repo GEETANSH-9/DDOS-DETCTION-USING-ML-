@@ -34,3 +34,9 @@
 2026-12-23 | Phase 2a | phase-2a/cic-pcap-parity | parity command + tests (104 pass); SAT-01-12-2018_0: 99.7% matched, min behavioural 99.85%; _050 (NTP attack): 99.9%, 99.98%; all TCP/UDP flows equal | results/v2/parity/
 2026-12-23 | Phase 2a | - | DECISION NEEDED (user): 24 protocol-0 (ICMP) flows grouped differently from the CSVs; extractor unchanged | docs/feature_parity.md
 2026-12-23 | Phase 0 step 5 | - | BLOCKED: gh token still lacks workflow scope; device-flow page offers no workflow permission; asked user for a classic PAT via gh auth login --with-token | -
+2026-12-23 | Phase 0 step 5-7 | v2-upgrade | user added workflow scope; pushed, PR #1 opened, CI green on first run (3.10/3.12/3.13 + java-reference), marked ready | https://github.com/GEETANSH-9/DDOS-DETCTION-USING-ML-/pull/1
+2026-12-23 | Phase 1 step 7 | phase-1/reproduce-on-mac | pushed, stacked PR #2, CI green, ready | https://github.com/GEETANSH-9/DDOS-DETCTION-USING-ML-/pull/2
+2026-12-23 | Phase 2c | phase-2c/incident-dashboard | pushed, stacked PR #3, CI green, ready | https://github.com/GEETANSH-9/DDOS-DETCTION-USING-ML-/pull/3
+2026-12-23 | Phase 3c | phase-3c/label-check | pushed, stacked PR #4, CI green, ready | https://github.com/GEETANSH-9/DDOS-DETCTION-USING-ML-/pull/4
+2026-12-23 | Phase 3a | phase-3a/context-features | pushed, stacked PR #5, CI green, ready | https://github.com/GEETANSH-9/DDOS-DETCTION-USING-ML-/pull/5
+2026-12-23 | Phase 2a | phase-2a/cic-pcap-parity | pushed, stacked PR #6, CI green (104 tests), ready; ICMP decision asked in PR | https://github.com/GEETANSH-9/DDOS-DETCTION-USING-ML-/pull/6
