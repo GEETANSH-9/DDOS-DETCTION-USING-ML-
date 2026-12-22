@@ -6,7 +6,8 @@ For "random split" and "later in the day" (the settings of configs/evaluation.to
 feature set, sets the threshold at 0.1% of validation benign flows, and counts flagged test benign flows
 for the TOP destinations with the most benign test flows. Writes OUT/busiest_benign.csv and .md.
 Context features are rates towards one destination, so busy benign servers such as DNS resolvers are where
-they could raise false alarms.
+they could raise false alarms. Also writes OUT/context_profile.csv: per attack type, the median of each context
+feature and the share of flows between the most common source and destination pair.
 """
 
 from __future__ import annotations
@@ -21,7 +22,7 @@ from ddos_detection.io import read_day
 from ddos_detection.metrics import threshold_at_fpr
 from ddos_detection.models import attack_score, make_model
 from ddos_detection.protocols import make_splits
-from ddos_detection.schema import BENIGN
+from ddos_detection.schema import BENIGN, CONTEXT
 
 PROTOCOLS = {"random_split": {}, "temporal": {"cutoff": "2018-12-01 13:04:45.92"}}
 FEATURE_SETS = ("behavioural", "behavioural+context")
@@ -52,6 +53,16 @@ def busiest_benign(df: pd.DataFrame, top: int = 5, target_fpr: float = 0.001, se
     return pd.DataFrame(rows)
 
 
+def context_profile(df: pd.DataFrame) -> pd.DataFrame:
+    rows = []
+    for fam, g in df.groupby("attack_family"):
+        pair = g["Source IP"].astype(str).str.strip() + " -> " + g["Destination IP"].astype(str).str.strip()
+        top = pair.value_counts()
+        rows.append({"attack_family": fam, "flows": len(g), **{f"median_{c}": g[c].median() for c in CONTEXT},
+                     "top_pair": top.index[0], "top_pair_share": top.iloc[0] / len(g)})
+    return pd.DataFrame(rows)
+
+
 def to_markdown(t: pd.DataFrame) -> str:
     out = ["# Benign flows flagged at the busiest benign destinations (hgb, 0.1% false-alarm budget)\n"]
     for protocol, g in t.groupby("protocol", sort=False):
@@ -73,8 +84,10 @@ def main(argv=None) -> int:
     ap.add_argument("--top", type=int, default=5)
     ap.add_argument("--day", default="01-12")
     a = ap.parse_args(argv)
-    t = busiest_benign(read_day(a.data, a.day), top=a.top)
+    df = read_day(a.data, a.day)
+    t = busiest_benign(df, top=a.top)
     a.out.mkdir(parents=True, exist_ok=True)
+    context_profile(df).to_csv(a.out / "context_profile.csv", index=False)
     t.to_csv(a.out / "busiest_benign.csv", index=False)
     (a.out / "busiest_benign.md").write_text(to_markdown(t))
     print(f"wrote {a.out / 'busiest_benign.md'}")
