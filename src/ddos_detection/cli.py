@@ -12,6 +12,7 @@
     ddos-detect sniff        IFACE --model DIR                  live capture (needs scapy and root)
     ddos-detect dashboard    --events EVENTS.jsonl              incident dashboard (needs streamlit)
     ddos-detect context      build|augment|compare ...          per-destination context features
+    ddos-detect parity       PCAP --csv-dir DIR --out F.json    extractor vs CSV rows on a CIC-DDoS2019 PCAP
 """
 
 from __future__ import annotations
@@ -151,6 +152,19 @@ def _cmd_context(args) -> int:
     return 0
 
 
+def _cmd_parity(args) -> int:
+    from .io import find_day_files
+    from .parity import run, write
+
+    res = run(args.pcap, find_day_files(args.csv_dir, args.day), max_packets=args.max_packets,
+              parallel=args.parallel)
+    print(f"wrote {write(res, args.out)}")
+    summary = {k: res[k] for k in ("csv_rows_in_range", "our_flows", "matched", "matched_share_of_csv",
+                                   "behavioural_min_agreement", "behavioural_columns_below_99pct")}
+    print(json.dumps(summary, indent=2))
+    return 0
+
+
 def _cmd_dashboard(args) -> int:  # pragma: no cover - starts a server
     from .dashboard import launch
 
@@ -234,6 +248,15 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--out", type=Path)
     _add_live_options(p)
     p.set_defaults(fn=_cmd_sniff)
+
+    p = sub.add_parser("parity", help="our extractor on a CIC-DDoS2019 PCAP against the published CSV rows")
+    p.add_argument("pcap", type=Path)
+    p.add_argument("--csv-dir", required=True, type=Path)
+    p.add_argument("--day", default="01-12")
+    p.add_argument("--out", required=True, type=Path)
+    p.add_argument("--max-packets", type=int)
+    p.add_argument("--parallel", type=int, default=4)
+    p.set_defaults(fn=_cmd_parity)
 
     p = sub.add_parser("context", help="per-destination context features: build | augment | compare")
     csub = p.add_subparsers(dest="action", required=True)
