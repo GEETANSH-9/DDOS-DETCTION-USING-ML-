@@ -10,6 +10,7 @@
     ddos-detect extract      PCAP --out FLOWS.csv               CICFlowMeter-compatible flows from a pcap
     ddos-detect replay       PCAP --model DIR --out EVENTS.jsonl run a capture through the live pipeline
     ddos-detect sniff        IFACE --model DIR                  live capture (needs scapy and root)
+    ddos-detect dashboard    --events EVENTS.jsonl              incident dashboard (needs streamlit)
 """
 
 from __future__ import annotations
@@ -125,6 +126,12 @@ def _cmd_sniff(args) -> int:  # pragma: no cover
     return 0
 
 
+def _cmd_dashboard(args) -> int:  # pragma: no cover - starts a server
+    from .dashboard import launch
+
+    return launch(args.events, port=args.port, headless=args.headless)
+
+
 def _add_live_options(p) -> None:
     p.add_argument("--model", required=True, type=Path)
     p.add_argument("--min-flows", type=int, default=20, help="flagged flows to one destination that open an incident")
@@ -202,6 +209,12 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--out", type=Path)
     _add_live_options(p)
     p.set_defaults(fn=_cmd_sniff)
+
+    p = sub.add_parser("dashboard", help="incident dashboard over replay/sniff events (pip install -e .[dashboard])")
+    p.add_argument("--events", required=True, type=Path)
+    p.add_argument("--port", type=int, default=8501)
+    p.add_argument("--headless", action="store_true", help="don't open a browser")
+    p.set_defaults(fn=_cmd_dashboard)
 
     sub.add_parser("sample", help="sample full CIC-DDoS2019 CSVs (run|merge; see --help of each)")
     args = ap.parse_args(argv)
