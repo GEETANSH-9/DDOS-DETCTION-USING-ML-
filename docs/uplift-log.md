@@ -43,3 +43,4 @@
 2026-12-23 | Phase 3b | phase-3b/day-03-11 | user provided 03-11 (as ~/Desktop/CIC-DDoS2019/03-11); registered 7 files, 20,364,525 flows; sampled (268,769 rows); profiled; cross_day: 99.4% attacks, Portmap 99.9%, benign 6.06% (context 0.63%); 110 tests pass | results/v2/cross_day/
 2026-12-23 | Phase 3b | phase-3b/day-03-11 | pushed, stacked PR #7, CI green, ready | https://github.com/GEETANSH-9/DDOS-DETCTION-USING-ML-/pull/7
 2026-12-25 | Phase 4 | phase-4/presentation | Dockerfile + CI docker job (built and replayed locally, Docker 29.6.2); registered PCAP _0200; demo replays in results/v2/demo; docs/demo.md, docs/writeup.md, README (phases 2-3 results, diagram, limitations, docs index, 110 tests); waiting on user: screen recording, screenshot, 2b capture; release only on user's say | results/v2/demo/
+2026-12-25 | Phase 4 | phase-4/presentation | stacked PR #8, CI green incl. docker job, ready | https://github.com/GEETANSH-9/DDOS-DETCTION-USING-ML-/pull/8
