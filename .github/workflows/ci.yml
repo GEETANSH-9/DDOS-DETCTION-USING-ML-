@@ -41,3 +41,17 @@ jobs:
         run: |
           CLASSES=$(bash tools/cicflowmeter_reference/build.sh /tmp/ref | tail -1)
           python tools/cicflowmeter_reference/compare.py "$CLASSES" /tmp/out tests/fixtures/pcap/*.pcap tests/fixtures/pcap/*.pcapng
+
+  docker:
+    # Builds the image and replays one real fixture capture inside it with the shipped detector.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build
+        run: docker build -t ddos-detect .
+      - name: Replay a fixture capture in the container
+        run: |
+          docker run --rm -v "$PWD/tests/fixtures/pcap:/pcap:ro" ddos-detect \
+            replay /pcap/resp_1_benchmark.pcap --model /app/models/hgb_behavioural_01-12 > replay.json
+          cat replay.json
+          python3 -c "import json; r = json.load(open('replay.json')); assert r['packets'] == 150 and r['flows_scored'] == 30, r"

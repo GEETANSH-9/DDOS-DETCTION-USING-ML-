@@ -44,5 +44,8 @@
 
 ## Phase 4: presentation
 
-- [ ] Container image and a short demo: replay a capture, watch incidents open and close.
-- [ ] Two-page write-up of the findings.
+- [x] Container image (`Dockerfile`; CI builds it and replays a fixture capture in it) and a demo
+      ([demo.md](demo.md)): replay a CIC-DDoS2019 attack capture and open the incident dashboard.
+- [ ] Screen recording of the demo and the dashboard screenshot (to be recorded by the author).
+- [x] Two-page write-up of the findings ([writeup.md](writeup.md)); README updated with phases 2 and 3.
+- [ ] Release v2.0.0 with the model folder and its checksums, after the presentation PR is merged.

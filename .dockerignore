@@ -1,0 +1,8 @@
+# Only the package, its metadata and the shipped model go into the image.
+*
+!pyproject.toml
+!README.md
+!src/
+!models/
+**/__pycache__
+**/*.egg-info
