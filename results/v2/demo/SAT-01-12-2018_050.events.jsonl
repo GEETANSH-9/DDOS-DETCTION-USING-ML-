@@ -1,0 +1,3 @@
+{"destination": "192.168.50.1", "opened_us": 1543675087079932, "last_flagged_us": 1543675087084685, "flagged_flows": 20, "sources": 1, "max_score": 0.9999983742820824, "peak_packets_per_s": 147477, "event": "opened"}
+{"event": "flagged", "ts_us": 1543675089911192, "counts": {"192.168.50.1": 6313}}
+{"destination": "192.168.50.1", "opened_us": 1543675087079932, "last_flagged_us": 1543675089911090, "flagged_flows": 6313, "sources": 1, "max_score": 0.9999992911671336, "peak_packets_per_s": 147477, "event": "closed"}

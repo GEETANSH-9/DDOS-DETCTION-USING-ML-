@@ -1,0 +1,4 @@
+{"event": "flagged", "ts_us": 1543676778986278, "counts": {"192.168.50.1": 1}}
+{"destination": "192.168.50.1", "opened_us": 1543676778721527, "last_flagged_us": 1543676775987742, "flagged_flows": 20, "sources": 1, "max_score": 0.9999976676708345, "peak_packets_per_s": 48816, "event": "opened"}
+{"event": "flagged", "ts_us": 1543676779182757, "counts": {"192.168.50.1": 27452}}
+{"destination": "192.168.50.1", "opened_us": 1543676778721527, "last_flagged_us": 1543676779182746, "flagged_flows": 27453, "sources": 1, "max_score": 0.9999989503594164, "peak_packets_per_s": 48816, "event": "closed"}
